@@ -776,4 +776,91 @@ Our goal is to make useful educational information and digital tools easily acce
   <script src="js/main.js"></script>
     
   
+
+
+<!-- Image Clickable Calendar Popup Start -->
+<style>
+  #imgPopupOverlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(3px);
+    z-index: 99999;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+  #imgPopupBox {
+    position: relative;
+    max-width: 420px;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    animation: imgPopupFade 0.3s ease-out;
+  }
+  @keyframes imgPopupFade {
+    from { opacity: 0; transform: scale(0.92); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  #imgPopupBox img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    cursor: pointer;
+  }
+  #imgPopupClose {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    width: 32px;
+    height: 32px;
+    background: #ffffff;
+    color: #222;
+    border-radius: 50%;
+    font-size: 22px;
+    line-height: 30px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+  #imgPopupClose:hover {
+    background: #f44336;
+    color: #ffffff;
+  }
+</style>
+
+<div id="imgPopupOverlay" onclick="if(event.target === this) closeImgPopup()">
+  <div id="imgPopupBox">
+    <span id="imgPopupClose" onclick="closeImgPopup()">&times;</span>
+    <a href="https://calendar.google.com/calendar/u/0?cid=OTc3MzQwMDU0MDNlNTJlYWJmZDQ4ZDRmOTlmZTNmYzdjMmNmYTJmZWY2M2Y3Zjk2MjhhNDIxMzA1OGU1ZjFmNUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t" target="_blank" rel="noopener noreferrer" onclick="closeImgPopup()">
+      <img src="download/calendar.jpeg" alt="Bihar School Holiday Calendar 2027 - Click to Join">
+    </a>
+  </div>
+</div>
+
+<script>
+  window.addEventListener('load', function () {
+    if (!sessionStorage.getItem('homeImgPopupShown')) {
+      setTimeout(function () {
+        document.getElementById('imgPopupOverlay').style.display = 'flex';
+        sessionStorage.setItem('homeImgPopupShown', 'true');
+      }, 2000); // 2 second baad popup khulega
+    }
+  });
+
+  function closeImgPopup() {
+    document.getElementById('imgPopupOverlay').style.display = 'none';
+  }
+</script>
+<!-- Image Clickable Calendar Popup End -->	  
+  
+  
+  
 </body></html>
