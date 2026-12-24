@@ -1,0 +1,2521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bihar Teacher Arrear Calculator &amp; PDF Generator | Computer Science Teacher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #172033;
+      --navy-mid: #1e4b7a;
+      --primary: #1687e8;
+      --primary-dark: #106cc0;
+      --accent: #f96d00;
+      --success: #168653;
+      --danger: #d63031;
+      --warning-bg: #fff8eb;
+      --warning-border: #fcd9a0;
+      --tint: #eef6ff;
+      --bg: #f6f9fd;
+      --surface: #ffffff;
+      --border: #dfe8f3;
+      --ink: #1b2638;
+      --muted: #64748b;
+      --radius: 14px;
+      --shadow: 0 8px 26px rgba(23, 32, 51, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Work Sans", Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    /* Top Site Header */
+    .cst-topbar {
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 12.5px;
+      padding: 7px 0;
+    }
+    .cst-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    .cst-topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .cst-topbar a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .cst-topbar a:hover {
+      text-decoration: underline;
+    }
+
+    .cst-header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(23, 32, 51, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 900;
+    }
+    .cst-header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+    .cst-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+    }
+    .cst-brand-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--navy-mid));
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.5px;
+      flex-shrink: 0;
+    }
+    .cst-brand-text strong {
+      display: block;
+      font-size: 17px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--navy);
+    }
+    .cst-brand-text span {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .cst-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .cst-nav a {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .cst-nav a:hover {
+      background: var(--tint);
+      color: var(--primary);
+    }
+    .cst-nav a.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Hero Banner */
+    .cst-hero {
+      background: linear-gradient(120deg, var(--navy) 0%, var(--navy-mid) 65%, var(--primary) 130%);
+      color: #ffffff;
+      padding: 32px 0 36px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cst-hero:after {
+      content: "";
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      right: -60px;
+      top: -110px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      pointer-events: none;
+    }
+    .cst-hero-kicker {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 5px 13px;
+      border-radius: 30px;
+      margin-bottom: 10px;
+    }
+    .cst-hero h1 {
+      margin: 0 0 6px;
+      font-size: clamp(22px, 3.4vw, 34px);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+    .cst-hero h1 span {
+      color: #ffa95e;
+    }
+    .cst-hero p {
+      margin: 0;
+      color: #dcecff;
+      font-size: 14.5px;
+      max-width: 780px;
+    }
+
+    /* Main Content */
+    .cst-main {
+      padding: 24px 0 54px;
+    }
+
+    /* Cards */
+    .cst-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .cst-card.accent-top:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary), #4d94ff 65%, var(--accent));
+    }
+    .cst-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #edf2f8;
+    }
+    .cst-card-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .cst-step-pill {
+      display: inline-block;
+      background: var(--tint);
+      color: var(--primary);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 20px;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+    }
+
+    /* Instructions Card */
+    .cst-notes-box {
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+    .cst-notes-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .cst-notes-head h2 {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #8a4200;
+    }
+    .cst-notes-list {
+      margin: 10px 0 0;
+      padding-left: 20px;
+      color: #5c370b;
+      font-size: 13px;
+    }
+    .cst-notes-list li {
+      margin-bottom: 5px;
+    }
+    .cst-notes-list.collapsed {
+      display: none;
+    }
+
+    /* Form Grid */
+    .cst-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px 16px;
+    }
+    .cst-grid-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .cst-grid-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .cst-field label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #2c3e55;
+      margin-bottom: 5px;
+    }
+    .cst-field input,
+    .cst-field select {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid #cbd8e6;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 13.5px;
+      color: var(--ink);
+      background: #ffffff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .cst-field input:focus,
+    .cst-field select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(22, 135, 232, 0.14);
+    }
+
+    /* Transfer & Options Boxes */
+    .cst-sub-panel {
+      background: #f9fbfe;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 16px;
+    }
+    .cst-sub-panel-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cst-note-inline {
+      font-size: 12.5px;
+      color: #9a3412;
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+    .cst-transfer-item {
+      border: 1px solid #e2ebf5;
+      background: #ffffff;
+      border-radius: 9px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+    }
+    .cst-transfer-item:last-child {
+      margin-bottom: 0;
+    }
+    .cst-checkbox-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .cst-checkbox-label input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .cst-transfer-fields {
+      display: none;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed #d5e2f0;
+    }
+    .cst-transfer-fields.show {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .cst-options-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .cst-option-chip {
+      background: #ffffff;
+      border: 1px solid #dce7f3;
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+
+    /* Buttons */
+    .cst-btn-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-top: 18px;
+    }
+    .cst-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: 1px solid transparent;
+      border-radius: 9px;
+      padding: 9px 16px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.18s, transform 0.12s, border-color 0.18s;
+      white-space: nowrap;
+    }
+    .cst-btn:active {
+      transform: translateY(1px);
+    }
+    .cst-btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 5px 14px rgba(22, 135, 232, 0.22);
+    }
+    .cst-btn-primary:hover {
+      background: var(--accent);
+    }
+    .cst-btn-navy {
+      background: var(--navy);
+      color: #ffffff;
+    }
+    .cst-btn-navy:hover {
+      background: var(--navy-mid);
+    }
+    .cst-btn-success {
+      background: var(--success);
+      color: #ffffff;
+    }
+    .cst-btn-success:hover {
+      background: #116b41;
+    }
+    .cst-btn-outline {
+      background: var(--tint);
+      color: var(--navy-mid);
+      border-color: #c8def5;
+    }
+    .cst-btn-outline:hover {
+      background: #dcecff;
+    }
+    .cst-btn-warning {
+      background: #fff3e6;
+      color: #b45309;
+      border-color: #fbd38d;
+    }
+    .cst-btn-warning:hover {
+      background: #ffe8cc;
+    }
+    .cst-btn-danger {
+      background: #fff1f2;
+      color: #b91c1c;
+      border-color: #fecdd3;
+    }
+    .cst-btn-danger:hover {
+      background: #ffe4e6;
+    }
+    .cst-btn-xs {
+      padding: 4px 8px;
+      font-size: 11.5px;
+      border-radius: 6px;
+    }
+
+    /* Summary KPI Grid */
+    .cst-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .cst-kpi {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      box-shadow: 0 4px 14px rgba(23, 32, 51, 0.04);
+    }
+    .cst-kpi-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+    .cst-kpi-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .cst-kpi-sub {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .cst-kpi.kpi-highlight {
+      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+    .cst-kpi.kpi-highlight .cst-kpi-label,
+    .cst-kpi.kpi-highlight .cst-kpi-sub {
+      color: #c8e1ff;
+    }
+    .cst-kpi.kpi-highlight .cst-kpi-val {
+      color: #ffffff;
+    }
+    .cst-kpi.kpi-green {
+      border-left: 4px solid var(--success);
+    }
+    .cst-kpi.kpi-green .cst-kpi-val {
+      color: var(--success);
+    }
+
+    /* Main Arrear Table */
+    .cst-table-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .cst-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid #cfdceb;
+      border-radius: 10px;
+      background: #ffffff;
+    }
+    table.cst-arrear-table {
+      width: 100%;
+      min-width: 1180px;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    table.cst-arrear-table th,
+    table.cst-arrear-table td {
+      border: 1px solid #d7e2ee;
+      padding: 6px 5px;
+      text-align: right;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+    table.cst-arrear-table thead th {
+      text-align: center;
+      font-weight: 700;
+      font-size: 11.5px;
+      padding: 7px 5px;
+    }
+    .th-meta {
+      background: #172033;
+      color: #ffffff;
+    }
+    .th-claim {
+      background: #e8f3ff;
+      color: #104a8e;
+    }
+    .th-drawn {
+      background: #eefaf4;
+      color: #11623d;
+    }
+    .th-diff {
+      background: #fff4e8;
+      color: #9a3412;
+    }
+    .td-center {
+      text-align: center !important;
+    }
+    .td-left {
+      text-align: left !important;
+    }
+    .td-bold {
+      font-weight: 700;
+    }
+    .td-claim-net {
+      background: #f5faff;
+      font-weight: 700;
+      color: #104a8e;
+    }
+    .td-drawn-net {
+      background: #f4fcf7;
+      font-weight: 700;
+      color: #11623d;
+    }
+    .td-diff-pos {
+      background: #fff9f2;
+      font-weight: 700;
+      color: #b45309;
+    }
+    .td-diff-neg {
+      background: #fff1f2;
+      font-weight: 700;
+      color: #b91c1c;
+    }
+    .pct-tag {
+      display: block;
+      font-size: 10px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .days-badge {
+      display: inline-block;
+      font-size: 10px;
+      background: #fef3c7;
+      color: #92400e;
+      padding: 1px 5px;
+      border-radius: 4px;
+      margin-left: 3px;
+      font-weight: 600;
+    }
+    table.cst-arrear-table tbody tr:hover {
+      background: #f8fbff;
+    }
+    table.cst-arrear-table tfoot td {
+      background: #172033;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 8px 6px;
+    }
+    .quick-search-wrap {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .quick-search-input {
+      width: 74px;
+      padding: 4px 6px;
+      border: 1px solid #cbd8e6;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-family: inherit;
+      text-align: right;
+    }
+    .quick-search-input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    /* Received Arrear Table */
+    table.cst-simple-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    table.cst-simple-table th,
+    table.cst-simple-table td {
+      border: 1px solid #d7e2ee;
+      padding: 8px 10px;
+      text-align: left;
+    }
+    table.cst-simple-table th {
+      background: var(--tint);
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    /* Toast */
+    .cst-toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 2000;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 10px 28px rgba(23, 32, 51, 0.25);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.22s, transform 0.22s;
+    }
+    .cst-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Modal */
+    .cst-modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1500;
+      background: rgba(15, 23, 42, 0.65);
+      padding: 18px 12px;
+      overflow-y: auto;
+    }
+    .cst-modal-overlay.open {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+    }
+    .cst-modal {
+      background: #ffffff;
+      width: 100%;
+      max-width: 780px;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 22px 52px rgba(15, 23, 42, 0.35);
+      margin: 14px auto;
+    }
+    .cst-modal-header {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .cst-modal-header h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .cst-modal-close {
+      background: rgba(255, 255, 255, 0.16);
+      border: 0;
+      color: #ffffff;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .cst-modal-body {
+      padding: 18px 20px;
+    }
+    .cst-modal-cols {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .cst-modal-col {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      background: #fafcff;
+    }
+    .cst-modal-col h4 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      padding-bottom: 6px;
+      border-bottom: 1px solid #e2ebf5;
+    }
+    .cst-modal-col .cst-field {
+      margin-bottom: 9px;
+    }
+    .cst-modal-net-preview {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 7px;
+      background: var(--tint);
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      justify-content: space-between;
+    }
+    .cst-modal-footer {
+      padding: 12px 20px;
+      background: #f8fafc;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    /* Footer */
+    .cst-footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      padding: 28px 0;
+      font-size: 13px;
+    }
+    .cst-footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .cst-footer a {
+      color: #93c5fd;
+      text-decoration: none;
+    }
+    .cst-footer a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* Print-Only Bill Header & Signatures */
+    .print-only-header,
+    .print-only-summary,
+    .print-only-signatures {
+      display: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .cst-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .cst-kpi-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .cst-options-row {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .cst-grid,
+      .cst-grid-3,
+      .cst-grid-2,
+      .cst-transfer-fields.show,
+      .cst-modal-cols {
+        grid-template-columns: 1fr;
+      }
+      .cst-kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .cst-card {
+        padding: 15px 14px;
+      }
+      .cst-btn-bar .cst-btn {
+        flex: 1 1 auto;
+      }
+    }
+
+    /* =====================================================================
+       A4 Landscape Print / PDF Rules
+       ===================================================================== */
+    @media print {
+      @page {
+        size: A4 landscape;
+        margin: 10mm;
+      }
+      html, body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: 9pt !important;
+      }
+      .no-print,
+      .cst-topbar,
+      .cst-header,
+      .cst-hero,
+      .cst-notes-box,
+      .cst-form-section,
+      .cst-kpi-grid,
+      .cst-table-toolbar,
+      .cst-received-form-wrap,
+      .cst-footer,
+      .cst-modal-overlay,
+      .cst-toast,
+      .col-action,
+      .col-copy,
+      .col-search {
+        display: none !important;
+      }
+      .cst-container {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+      .cst-main {
+        padding: 0 !important;
+      }
+      .cst-card {
+        box-shadow: none !important;
+        border: 0 !important;
+        padding: 0 !important;
+        margin: 0 0 10px !important;
+      }
+      .cst-card.accent-top:before,
+      .cst-card-head {
+        display: none !important;
+      }
+      .print-only-header {
+        display: block !important;
+        margin-bottom: 10px;
+        border-bottom: 2px solid #000000;
+        padding-bottom: 8px;
+      }
+      .print-only-header h2 {
+        margin: 0 0 2px;
+        text-align: center;
+        font-size: 13pt;
+        text-transform: uppercase;
+      }
+      .print-only-header .p-sub {
+        text-align: center;
+        font-size: 9pt;
+        margin-bottom: 8px;
+      }
+      .print-meta-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 4px 12px;
+        font-size: 8.5pt;
+      }
+      .cst-table-wrap {
+        overflow: visible !important;
+        border: 0 !important;
+      }
+      table.cst-arrear-table {
+        min-width: 0 !important;
+        width: 100% !important;
+        font-size: 7.5pt !important;
+      }
+      table.cst-arrear-table th,
+      table.cst-arrear-table td {
+        border: 1px solid #333333 !important;
+        padding: 3px 3px !important;
+        color: #000000 !important;
+        background: #ffffff !important;
+      }
+      table.cst-arrear-table thead th {
+        background: #e9ecef !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      table.cst-arrear-table tfoot td {
+        background: #e9ecef !important;
+        color: #000000 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .pct-tag {
+        font-size: 6.5pt !important;
+        color: #333333 !important;
+      }
+      .print-only-summary {
+        display: block !important;
+        margin-top: 10px;
+        border: 1px solid #333333;
+        padding: 8px 10px;
+        font-size: 8.8pt;
+      }
+      .print-only-signatures {
+        display: flex !important;
+        justify-content: space-between;
+        margin-top: 34px;
+        gap: 16px;
+        page-break-inside: avoid;
+      }
+      .print-sign-box {
+        flex: 1;
+        text-align: center;
+        border-top: 1px solid #000000;
+        padding-top: 5px;
+        font-size: 8.5pt;
+        font-weight: 700;
+      }
+      .hide-in-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="cst-topbar no-print">
+    <div class="cst-container cst-topbar-inner">
+      <div>Patna, Bihar &nbsp;&middot;&nbsp; Teacher Digital Tools</div>
+      <div><a href="mailto:info@computerscienceteacher.in">info@computerscienceteacher.in</a></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="cst-header no-print">
+    <div class="cst-container cst-header-inner">
+      <a class="cst-brand" href="#top">
+        <div class="cst-brand-badge">CST</div>
+        <div class="cst-brand-text">
+          <strong>Computer Science Teacher</strong>
+          <span>Bihar Teacher Arrear Calculator &amp; PDF Utility</span>
+        </div>
+      </a>
+      <nav class="cst-nav" aria-label="Page sections">
+        <a href="#teacher-section" class="active">Teacher Details</a>
+        <a href="#arrear-table-section">Salary &amp; Arrear Table</a>
+        <a href="#received-arrear-section">Received Arrear</a>
+        <a href="#export-section">Print / PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="cst-hero no-print" id="top">
+    <div class="cst-container">
+      <div class="cst-hero-kicker">Free Online Utility &middot; Bihar Teachers</div>
+      <h1>Bihar Teacher <span>Arrear Calculator</span> &amp; Bill Generator</h1>
+      <p>Claim vs Drawn monthly salary arrear calculate karein (TRE-1 / TRE-2 / TRE-3 / Niyojit / Exclusive Teachers ke liye) — auto 3% increment, DA% timeline, Transfer HRA%, partial days pro-rata, aur instant free A4 PDF bill ke saath.</p>
+    </div>
+  </section>
+
+  <!-- Main Workspace -->
+  <main class="cst-main">
+    <div class="cst-container">
+
+      <!-- Print-Only Official Arrear Statement Header -->
+      <div class="print-only-header" id="printHeader"></div>
+
+      <!-- Important Instructions -->
+      <div class="cst-notes-box no-print">
+        <div class="cst-notes-head" id="notesToggle">
+          <h2>महत्वपूर्ण निर्देश (Important Notes to Fill the Arrear Form)</h2>
+          <button type="button" class="cst-btn cst-btn-xs cst-btn-warning" id="notesToggleBtn">Hide</button>
+        </div>
+        <ol class="cst-notes-list" id="notesList">
+          <li><strong>Step 1 (Teacher Details &amp; Dates):</strong> Apna School/Teacher detail, <em>Arrear Start Date</em>, <em>Last Date</em>, <em>First Month Basic Pay</em>, aur <em>HRA%</em> bharein (wahi HRA dar bharein jo aapko milna chahiye).</li>
+          <li><strong>Step 2 (Calculate Arrear):</strong> <strong>Calculate / Generate Arrear Sheet</strong> par click karein. Har mahine ka Claim Amount (pro-rata days, July/January 3% increment, Bihar DA% rate aur Transfer HRA% ke saath) apne aap ban jayega.</li>
+          <li><strong>Step 3 (Drawn Amount Update):</strong> Pehli baar Drawn Amount mein <code>0</code> dikhta hai. Aap <strong>Copy Claim &rarr; Drawn</strong> button se ya har row ke <strong>Copy</strong> / <strong>Quick Drawn Basic</strong> / <strong>Edit</strong> button se apna prapt vetan (Drawn Salary) update kar sakte hain.</li>
+          <li><strong>Step 4 (Claim Update):</strong> Agar Drawn Amount sahi bhara hai aur baad mein sirf Claim Basic Pay, DA% ya HRA% sudharna ho, to <strong>Claim Update</strong> button use karein (Drawn data safe rahega).</li>
+          <li><strong>Step 5 (Received Arrear &amp; Free PDF):</strong> Agar pehle se koi DA ya Automatic Arrear mil chuka hai to neeche <strong>Add Received Arrear</strong> mein jodein, aur bilkul free mein <strong>Print / Download A4 PDF</strong> ya <strong>Excel (CSV)</strong> export karein. Sabhi data sirf aapke browser mein safe rehta hai.</li>
+        </ol>
+      </div>
+
+      <!-- Section 1: Teacher & School Details + Arrear Settings -->
+      <section class="cst-card accent-top cst-form-section no-print" id="teacher-section">
+        <div class="cst-card-head">
+          <h2 class="cst-card-title"><span class="cst-step-pill">Step 1</span> Teacher Details &amp; Arrear Settings</h2>
+          <span id="saveBadge" style="font-size:12px;color:#168653;font-weight:600;">Auto-saved locally</span>
+        </div>
+
+        <form id="teacherForm">
+          <!-- Teacher & School Info -->
+          <div class="cst-grid">
+            <div class="cst-field">
+              <label for="udise">UDISE Code</label>
+              <input id="udise" name="udise" type="text" placeholder="e.g. 10090205203">
+            </div>
+            <div class="cst-field">
+              <label for="schoolName">School Name</label>
+              <input id="schoolName" name="schoolName" type="text" placeholder="e.g. UCHH MADHYAMIK VIDYALAYA">
+            </div>
+            <div class="cst-field">
+              <label for="block">Block</label>
+              <input id="block" name="block" type="text" placeholder="Block name">
+            </div>
+            <div class="cst-field">
+              <label for="district">District</label>
+              <input id="district" name="district" type="text" placeholder="District name">
+            </div>
+
+            <div class="cst-field">
+              <label for="teacherName">Teacher Name</label>
+              <input id="teacherName" name="teacherName" type="text" placeholder="Full Name as per HRMS">
+            </div>
+            <div class="cst-field">
+              <label for="mobile">Mobile Number</label>
+              <input id="mobile" name="mobile" type="tel" placeholder="10-digit mobile">
+            </div>
+            <div class="cst-field">
+              <label for="pran">PRAN / HRMS / GPF No.</label>
+              <input id="pran" name="pran" type="text" placeholder="PRAN Number">
+            </div>
+            <div class="cst-field">
+              <label for="teacherClass">Class / Pay Category</label>
+              <select id="teacherClass" name="teacherClass">
+                <option value="">Choose Class</option>
+                <option value="1-5">1-5 (Basic ₹25,000)</option>
+                <option value="6-8">6-8 (Basic ₹28,000)</option>
+                <option value="9-10">9-10 (Basic ₹31,000)</option>
+                <option value="11-12" selected>11-12 (Basic ₹32,000)</option>
+                <option value="Lec_9A">Lec_9A</option>
+                <option value="Lec_10">Lec_10</option>
+                <option value="Level_1">Level_1</option>
+                <option value="Level_2">Level_2</option>
+              </select>
+            </div>
+
+            <div class="cst-field">
+              <label for="teacherType">Teacher Type</label>
+              <select id="teacherType" name="teacherType">
+                <option value="">Choose Teacher Type</option>
+                <option value="Headmaster">Headmaster</option>
+                <option value="Head Teacher">Head Teacher</option>
+                <option value="Exclusive Teacher">Exclusive Teacher</option>
+                <option value="School Teacher" selected>School Teacher</option>
+                <option value="Assistant Teacher">Assistant Teacher</option>
+                <option value="Librarian (9-10)">Librarian (9-10)</option>
+                <option value="Lecturer">Lecturer</option>
+                <option value="Office Attendant">Office Attendant</option>
+                <option value="Niyojit Teacher">Niyojit Teacher</option>
+              </select>
+            </div>
+            <div class="cst-field">
+              <label for="teacherSubType">Teacher Sub Type</label>
+              <select id="teacherSubType" name="teacherSubType">
+                <option value="">Choose Sub Type</option>
+                <option value="TRE1" selected>TRE1</option>
+                <option value="TRE2">TRE2</option>
+                <option value="TRE3">TRE3</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="cst-field">
+              <label for="doj">Date of Joining</label>
+              <input id="doj" name="doj" type="date" value="2023-11-17">
+            </div>
+            <div class="cst-field">
+              <label for="incrementMonth">Annual Increment Month (3%)</label>
+              <select id="incrementMonth" name="incrementMonth">
+                <option value="None">No Auto Increment</option>
+                <option value="January">January</option>
+                <option value="July" selected>July</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Arrear Period & Pay Settings -->
+          <div class="cst-sub-panel">
+            <div class="cst-sub-panel-title">Arrear Period, Basic Pay &amp; Allowance Settings</div>
+            <div class="cst-note-inline">
+              नोट :- नीचे आप सभी जगह HRA दर वही भरें जो आपको <strong>मिलना चाहिए (Claim HRA%)</strong>, वह न भरें जो आपको मिला है।
+            </div>
+            <div class="cst-grid">
+              <div class="cst-field">
+                <label for="arrearStartDate">आपको किस तिथि से एरिअर चाहिए? (Start Date)</label>
+                <input id="arrearStartDate" name="arrearStartDate" type="date" value="2024-02-23">
+              </div>
+              <div class="cst-field">
+                <label for="arrearEndDate">एरिअर प्राप्त करने की अंतिम तिथि (End Date)</label>
+                <input id="arrearEndDate" name="arrearEndDate" type="date" value="2026-05-31">
+              </div>
+              <div class="cst-field">
+                <label for="firstBasicPay">प्रथम माह का देय Basic Pay (₹)</label>
+                <input id="firstBasicPay" name="firstBasicPay" type="number" min="0" step="10" value="32000">
+              </div>
+              <div class="cst-field">
+                <label for="firstHraPer">प्रथम माह का देय HRA %</label>
+                <select id="firstHraPer" name="firstHraPer">
+                  <option value="4" selected>4%</option>
+                  <option value="5">5%</option>
+                  <option value="6">6%</option>
+                  <option value="7.5">7.5%</option>
+                  <option value="8">8%</option>
+                  <option value="10">10%</option>
+                  <option value="15">15%</option>
+                  <option value="16">16%</option>
+                  <option value="20">20%</option>
+                </select>
+              </div>
+              <div class="cst-field">
+                <label for="defaultMedical">Medical Allowance (₹ / month)</label>
+                <input id="defaultMedical" name="defaultMedical" type="number" min="0" value="1000">
+              </div>
+              <div class="cst-field">
+                <label for="defaultNpsPer">NPS Deduction (% of Basic + DA)</label>
+                <input id="defaultNpsPer" name="defaultNpsPer" type="number" min="0" max="20" step="0.5" value="10">
+              </div>
+              <div class="cst-field">
+                <label for="defaultGis">GIS Deduction (₹ / month)</label>
+                <input id="defaultGis" name="defaultGis" type="number" min="0" value="30">
+              </div>
+              <div class="cst-field">
+                <label for="da2026Rate">Jan–Jun 2026 DA %</label>
+                <select id="da2026Rate" name="da2026Rate">
+                  <option value="58">58%</option>
+                  <option value="60" selected>60%</option>
+                  <option value="61">61%</option>
+                  <option value="62">62%</option>
+                  <option value="63">63%</option>
+                </select>
+              </div>
+              <div class="cst-field">
+                <label for="daJul2026Rate">Jul 2026 Onwards DA %</label>
+                <select id="daJul2026Rate" name="daJul2026Rate">
+                  <option value="60">60%</option>
+                  <option value="61">61%</option>
+                  <option value="62">62%</option>
+                  <option value="63" selected>63%</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Transfer HRA Settings (3 Transfers) -->
+          <div class="cst-sub-panel">
+            <div class="cst-sub-panel-title">Transfer HRA Settings (स्थानांतरण के बाद HRA दर परिवर्तन)</div>
+
+            <div class="cst-transfer-item">
+              <label class="cst-checkbox-label">
+                <input type="checkbox" id="isFirstTransfer" name="isFirstTransfer">
+                <span>क्या प्रथम स्थानांतरण के बाद आपके नए विद्यालय का HRA दर अलग है? (1st Transfer)</span>
+              </label>
+              <div class="cst-transfer-fields" id="firstTransferBox">
+                <div class="cst-field">
+                  <label for="firstTransferDate">प्रथम स्थानांतरण के बाद नए विद्यालय से वेतन प्राप्त करने की तिथि</label>
+                  <input type="date" id="firstTransferDate" name="firstTransferDate">
+                </div>
+                <div class="cst-field">
+                  <label for="firstTransferHra">प्रथम स्थानांतरण के बाद नए विद्यालय का देय HRA दर</label>
+                  <select id="firstTransferHra" name="firstTransferHra">
+                    <option value="">Choose HRA%</option>
+                    <option value="4">4%</option>
+                    <option value="5">5%</option>
+                    <option value="6">6%</option>
+                    <option value="7.5">7.5%</option>
+                    <option value="8">8%</option>
+                    <option value="10">10%</option>
+                    <option value="15">15%</option>
+                    <option value="16">16%</option>
+                    <option value="20">20%</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="cst-transfer-item">
+              <label class="cst-checkbox-label">
+                <input type="checkbox" id="isSecondTransfer" name="isSecondTransfer">
+                <span>क्या द्वितीय स्थानांतरण के बाद आपके नए विद्यालय का HRA दर अलग है? (2nd Transfer)</span>
+              </label>
+              <div class="cst-transfer-fields" id="secondTransferBox">
+                <div class="cst-field">
+                  <label for="secondTransferDate">द्वितीय स्थानांतरण के बाद नए विद्यालय से वेतन प्राप्त करने की तिथि</label>
+                  <input type="date" id="secondTransferDate" name="secondTransferDate">
+                </div>
+                <div class="cst-field">
+                  <label for="secondTransferHra">द्वितीय स्थानांतरण के बाद नए विद्यालय का देय HRA दर</label>
+                  <select id="secondTransferHra" name="secondTransferHra">
+                    <option value="">Choose HRA%</option>
+                    <option value="4">4%</option>
+                    <option value="5">5%</option>
+                    <option value="6">6%</option>
+                    <option value="7.5">7.5%</option>
+                    <option value="8">8%</option>
+                    <option value="10">10%</option>
+                    <option value="15">15%</option>
+                    <option value="16">16%</option>
+                    <option value="20">20%</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="cst-transfer-item">
+              <label class="cst-checkbox-label">
+                <input type="checkbox" id="isThirdTransfer" name="isThirdTransfer">
+                <span>क्या तृतीय स्थानांतरण के बाद आपके नए विद्यालय का HRA दर अलग है? (3rd Transfer)</span>
+              </label>
+              <div class="cst-transfer-fields" id="thirdTransferBox">
+                <div class="cst-field">
+                  <label for="thirdTransferDate">तृतीय स्थानांतरण के बाद नए विद्यालय से वेतन प्राप्त करने की तिथि</label>
+                  <input type="date" id="thirdTransferDate" name="thirdTransferDate">
+                </div>
+                <div class="cst-field">
+                  <label for="thirdTransferHra">तृतीय स्थानांतरण के बाद नए विद्यालय का देय HRA दर</label>
+                  <select id="thirdTransferHra" name="thirdTransferHra">
+                    <option value="">Choose HRA%</option>
+                    <option value="4">4%</option>
+                    <option value="5">5%</option>
+                    <option value="6">6%</option>
+                    <option value="7.5">7.5%</option>
+                    <option value="8">8%</option>
+                    <option value="10">10%</option>
+                    <option value="15">15%</option>
+                    <option value="16">16%</option>
+                    <option value="20">20%</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Extra Checkboxes -->
+          <div class="cst-options-row">
+            <div class="cst-option-chip">
+              <label class="cst-checkbox-label">
+                <input type="checkbox" id="onlyDaArrear" name="onlyDaArrear">
+                <span>क्या आप केवल DA का एरियर बनाना चाहते हैं? (Only DA Arrear)</span>
+              </label>
+            </div>
+            <div class="cst-option-chip">
+              <label class="cst-checkbox-label">
+                <input type="checkbox" id="onlyHraArrear" name="onlyHraArrear">
+                <span>क्या आप केवल HRA का एरियर बनाना चाहते हैं? (Only HRA Arrear)</span>
+              </label>
+            </div>
+            <div class="cst-option-chip">
+              <label class="cst-checkbox-label">
+                <input type="checkbox" id="isPaymakerSign" name="isPaymakerSign">
+                <span>क्या एरियर फॉर्मेट में नीचे पे-मेकर का साइन चाहिए? (Pay-Maker Sign)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Main Form Buttons -->
+          <div class="cst-btn-bar">
+            <button type="button" class="cst-btn cst-btn-primary" id="generateBtn">Calculate / Generate Arrear Sheet</button>
+            <button type="button" class="cst-btn cst-btn-navy" id="claimUpdateBtn">Claim Update (Keep Drawn)</button>
+            <button type="button" class="cst-btn cst-btn-warning" id="updateDa60Btn">Update DA 60% (From Jan 2026)</button>
+            <button type="button" class="cst-btn cst-btn-warning" id="updateDa63Btn">Update DA 63% (From Jul 2026)</button>
+            <button type="button" class="cst-btn cst-btn-outline" id="addNextMonthBtn">+ Add Next Arrear Month</button>
+            <button type="button" class="cst-btn cst-btn-danger" id="resetAllBtn">Reset All</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Live Summary KPIs -->
+      <section class="cst-kpi-grid no-print" aria-label="Arrear Summary">
+        <div class="cst-kpi">
+          <div class="cst-kpi-label">Total Claim (NET)</div>
+          <div class="cst-kpi-val" id="kpiClaimNet">₹0</div>
+          <div class="cst-kpi-sub" id="kpiMonthCount">0 months</div>
+        </div>
+        <div class="cst-kpi">
+          <div class="cst-kpi-label">Total Drawn (NET)</div>
+          <div class="cst-kpi-val" id="kpiDrawnNet">₹0</div>
+          <div class="cst-kpi-sub">Already received salary</div>
+        </div>
+        <div class="cst-kpi">
+          <div class="cst-kpi-label">Gross Arrear (NET Diff)</div>
+          <div class="cst-kpi-val" id="kpiDiffNet">₹0</div>
+          <div class="cst-kpi-sub" id="kpiDiffNps">NPS Diff: ₹0</div>
+        </div>
+        <div class="cst-kpi">
+          <div class="cst-kpi-label">Received Arrear</div>
+          <div class="cst-kpi-val" id="kpiRecNet">₹0</div>
+          <div class="cst-kpi-sub" id="kpiRecNps">NPS Rec: ₹0</div>
+        </div>
+        <div class="cst-kpi kpi-highlight">
+          <div class="cst-kpi-label">Final Payable Arrear</div>
+          <div class="cst-kpi-val" id="kpiPayableNet">₹0</div>
+          <div class="cst-kpi-sub" id="kpiPayableNps">Payable NPS: ₹0</div>
+        </div>
+      </section>
+
+      <!-- Section 2: Salary Details (Claim vs Drawn Table) -->
+      <section class="cst-card accent-top" id="arrear-table-section">
+        <div class="cst-card-head no-print">
+          <h2 class="cst-card-title"><span class="cst-step-pill">Step 2</span> Salary Details &amp; Monthly Arrear Calculation</h2>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="cst-btn cst-btn-xs cst-btn-outline" id="copyAllClaimBtn">Copy Claim &rarr; Drawn (All)</button>
+            <button type="button" class="cst-btn cst-btn-xs cst-btn-danger" id="zeroAllDrawnBtn">Set All Drawn = 0</button>
+          </div>
+        </div>
+
+        <div class="cst-table-toolbar no-print">
+          <div style="font-size:12.5px;color:#475569;">
+            Tip: Kisi bhi mahine ka <strong>Drawn Amount</strong> turant bharne ke liye <strong>Copy</strong> dabaye ya <strong>Quick Drawn Basic</strong> mein Basic Pay likh kar <strong>Apply</strong> karein, ya <strong>Edit</strong> se har column badlein.
+          </div>
+        </div>
+
+        <div class="cst-table-wrap">
+          <table class="cst-arrear-table" id="arrearTable">
+            <thead>
+              <tr>
+                <th rowspan="2" class="th-meta col-action">Action</th>
+                <th rowspan="2" class="th-meta">SN</th>
+                <th rowspan="2" class="th-meta">Month</th>
+                <th colspan="7" class="th-claim">Claim Amount (देय राशि)</th>
+                <th rowspan="2" class="th-meta col-copy">Copy</th>
+                <th colspan="7" class="th-drawn">Drawn Amount (प्राप्त राशि)</th>
+                <th colspan="2" class="th-diff">Arrear (अंतर)</th>
+                <th rowspan="2" class="th-meta col-search">Quick Drawn Basic</th>
+              </tr>
+              <tr>
+                <th class="th-claim">Basic</th>
+                <th class="th-claim">DA</th>
+                <th class="th-claim">HRA</th>
+                <th class="th-claim">Med</th>
+                <th class="th-claim">NPS</th>
+                <th class="th-claim">GIS</th>
+                <th class="th-claim">NET</th>
+                <th class="th-drawn">Basic</th>
+                <th class="th-drawn">DA</th>
+                <th class="th-drawn">HRA</th>
+                <th class="th-drawn">Med</th>
+                <th class="th-drawn">NPS</th>
+                <th class="th-drawn">GIS</th>
+                <th class="th-drawn">NET</th>
+                <th class="th-diff">NET Diff</th>
+                <th class="th-diff">NPS Diff</th>
+              </tr>
+            </thead>
+            <tbody id="arrearTbody"></tbody>
+            <tfoot id="arrearTfoot"></tfoot>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 3: Received Arrear Details -->
+      <section class="cst-card accent-top" id="received-arrear-section">
+        <div class="cst-card-head no-print">
+          <h2 class="cst-card-title"><span class="cst-step-pill">Step 3</span> Received Arrear (पहले से प्राप्त एरियर जोड़ें)</h2>
+        </div>
+
+        <div class="cst-received-form-wrap no-print" style="margin-bottom:16px;">
+          <p style="margin:0 0 12px;font-size:13px;color:#475569;">अगर आपको इस अवधि के दौरान पहले से कोई DA Arrear या Automatic Arrear मिल चुका है, तो नीचे जोड़ें ताकि Final Payable Arrear में से वह घट सके:</p>
+          <form id="addArrearForm" class="cst-grid">
+            <div class="cst-field">
+              <label for="arrearPaymentType">Arrear Type</label>
+              <select id="arrearPaymentType" required>
+                <option value="">Choose Type</option>
+                <option value="DA Arrear">DA Arrear</option>
+                <option value="Automatic Arrear">Automatic Arrear</option>
+                <option value="HRA Arrear">HRA Arrear</option>
+                <option value="Other Arrear">Other Arrear</option>
+              </select>
+            </div>
+            <div class="cst-field">
+              <label for="arrearMonth">Month</label>
+              <input type="month" id="arrearMonth" required>
+            </div>
+            <div class="cst-field">
+              <label for="arrearNet">Net Arrear Received (₹)</label>
+              <input type="number" id="arrearNet" min="0" placeholder="e.g. 5400" required>
+            </div>
+            <div class="cst-field">
+              <label for="arrearNps">Arrear in NPS (₹)</label>
+              <input type="number" id="arrearNps" min="0" value="0" placeholder="e.g. 600">
+            </div>
+            <div style="grid-column: 1 / -1;">
+              <button type="submit" class="cst-btn cst-btn-success">+ Add Received Arrear</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="receivedTableContainer">
+          <div class="cst-table-wrap">
+            <table class="cst-simple-table">
+              <thead>
+                <tr>
+                  <th style="width:50px;">SN</th>
+                  <th>Arrear Type</th>
+                  <th>Month</th>
+                  <th>Gross (₹)</th>
+                  <th>NPS (₹)</th>
+                  <th>NET (₹)</th>
+                  <th class="no-print" style="width:120px;">Action</th>
+                </tr>
+              </thead>
+              <tbody id="receivedTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Print-Only Final Summary & Signature Block -->
+      <div class="print-only-summary" id="printSummary"></div>
+      <div class="print-only-signatures" id="printSignatures"></div>
+
+      <!-- Section 4: Export & Print -->
+      <section class="cst-card accent-top no-print" id="export-section">
+        <div class="cst-card-head">
+          <h2 class="cst-card-title"><span class="cst-step-pill">Step 4</span> Generate Free A4 PDF / Excel Export</h2>
+        </div>
+        <p style="margin:0 0 14px;font-size:13.5px;color:#475569;">
+          PDF download karne ke liye <strong>Print / Save A4 PDF</strong> button par click karein, Printer mein <strong>Save as PDF</strong> chunein aur Layout <strong>Landscape (A4)</strong> rakhein. Sabhi calculation 100% free aur local browser mein hoti hai.
+        </p>
+        <div class="cst-btn-bar" style="margin-top:0;">
+          <button type="button" class="cst-btn cst-btn-primary" id="printPdfBtn">Print / Download A4 PDF (Free)</button>
+          <button type="button" class="cst-btn cst-btn-success" id="exportCsvBtn">Download Excel (CSV)</button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="cst-footer no-print">
+    <div class="cst-container cst-footer-inner">
+      <div>&copy; <span id="footerYear"></span> <strong>Computer Science Teacher</strong> (computerscienceteacher.in) &middot; Independent Educational Utility</div>
+      <div>All arrear calculations run locally in your browser. No personal data is sent to any server.</div>
+    </div>
+  </footer>
+
+  <!-- Edit Month Salary Modal -->
+  <div class="cst-modal-overlay no-print" id="editSalaryModal" role="dialog" aria-modal="true" aria-labelledby="editModalTitle">
+    <div class="cst-modal">
+      <div class="cst-modal-header">
+        <h3 id="editModalTitle">Update Arrear Salary</h3>
+        <button type="button" class="cst-modal-close" id="closeEditModalBtn" aria-label="Close">&times;</button>
+      </div>
+      <div class="cst-modal-body">
+        <div class="cst-grid cst-grid-2">
+          <div class="cst-field">
+            <label for="editWorkingDays">Select Working Days in this Month (Partial Salary)</label>
+            <select id="editWorkingDays"></select>
+          </div>
+          <div class="cst-field">
+            <label for="editRemark">Remark (Optional)</label>
+            <input type="text" id="editRemark" placeholder="e.g. Partial month / Increment / Transfer">
+          </div>
+        </div>
+
+        <div class="cst-modal-cols">
+          <div class="cst-modal-col">
+            <h4>Claimed Amount (देय राशि)</h4>
+            <div class="cst-grid cst-grid-2">
+              <div class="cst-field"><label for="edClaimBasic">Basic Pay</label><input type="number" id="edClaimBasic" min="0"></div>
+              <div class="cst-field"><label for="edClaimDa">DA</label><input type="number" id="edClaimDa" min="0"></div>
+              <div class="cst-field"><label for="edClaimHra">HRA</label><input type="number" id="edClaimHra" min="0"></div>
+              <div class="cst-field"><label for="edClaimMed">Medical</label><input type="number" id="edClaimMed" min="0"></div>
+              <div class="cst-field"><label for="edClaimCta">CTA / Other</label><input type="number" id="edClaimCta" min="0"></div>
+              <div class="cst-field"><label for="edClaimNps">NPS</label><input type="number" id="edClaimNps" min="0"></div>
+              <div class="cst-field"><label for="edClaimGis">GIS</label><input type="number" id="edClaimGis" min="0"></div>
+            </div>
+            <div class="cst-modal-net-preview">
+              <span>Claim NET:</span>
+              <span id="edClaimNetPreview">₹0</span>
+            </div>
+          </div>
+
+          <div class="cst-modal-col">
+            <h4>Drawn Amount (प्राप्त राशि)</h4>
+            <div class="cst-grid cst-grid-2">
+              <div class="cst-field"><label for="edDrawnBasic">Basic Pay</label><input type="number" id="edDrawnBasic" min="0"></div>
+              <div class="cst-field"><label for="edDrawnDa">DA</label><input type="number" id="edDrawnDa" min="0"></div>
+              <div class="cst-field"><label for="edDrawnHra">HRA</label><input type="number" id="edDrawnHra" min="0"></div>
+              <div class="cst-field"><label for="edDrawnMed">Medical</label><input type="number" id="edDrawnMed" min="0"></div>
+              <div class="cst-field"><label for="edDrawnCta">CTA / Other</label><input type="number" id="edDrawnCta" min="0"></div>
+              <div class="cst-field"><label for="edDrawnNps">NPS</label><input type="number" id="edDrawnNps" min="0"></div>
+              <div class="cst-field"><label for="edDrawnGis">GIS</label><input type="number" id="edDrawnGis" min="0"></div>
+            </div>
+            <div class="cst-modal-net-preview" style="background:#eefaf4;color:#11623d;">
+              <span>Drawn NET:</span>
+              <span id="edDrawnNetPreview">₹0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cst-modal-footer">
+        <button type="button" class="cst-btn cst-btn-outline" id="cancelEditModalBtn">Close</button>
+        <button type="button" class="cst-btn cst-btn-primary" id="saveEditModalBtn">Update Month</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="cst-toast no-print" id="cstToast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'cst_bihar_arrear_calculator_v1';
+      const MONTHS_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      const CLASS_DEFAULT_BASIC = {
+        '1-5': 25000,
+        '6-8': 28000,
+        '9-10': 31000,
+        '11-12': 32000,
+        'Lec_9A': 56100,
+        'Lec_10': 57700,
+        'Level_1': 18000,
+        'Level_2': 19900
+      };
+
+      let state = {
+        details: {},
+        rows: [],
+        received: []
+      };
+      let editingIndex = -1;
+
+      const $ = (id) => document.getElementById(id);
+      const form = $('teacherForm');
+
+      $('footerYear').textContent = new Date().getFullYear();
+
+      function showToast(msg) {
+        const el = $('cstToast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => el.classList.remove('show'), 2600);
+      }
+
+      function fmtINR(num) {
+        const n = Math.round(Number(num) || 0);
+        return '₹' + n.toLocaleString('en-IN');
+      }
+
+      function fmtNum(num) {
+        return Math.round(Number(num) || 0).toLocaleString('en-IN');
+      }
+
+      function escapeHtml(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function daysInMonth(year, monthIdx) {
+        return new Date(year, monthIdx + 1, 0).getDate();
+      }
+
+      function getDaRate(year, monthIdx, da2026, daJul2026) {
+        const ym = year * 100 + (monthIdx + 1);
+        if (ym >= 202607) return Number(daJul2026) || 63;
+        if (ym >= 202601) return Number(da2026) || 60;
+        if (ym >= 202507) return 58;
+        if (ym >= 202501) return 55;
+        if (ym >= 202407) return 53;
+        if (ym >= 202401) return 50;
+        if (ym >= 202307) return 46;
+        if (ym >= 202301) return 42;
+        if (ym >= 202207) return 38;
+        if (ym >= 202201) return 34;
+        return 31;
+      }
+
+      function calcNet(obj) {
+        return Math.round(
+          (Number(obj.basic) || 0) +
+          (Number(obj.da) || 0) +
+          (Number(obj.hra) || 0) +
+          (Number(obj.med) || 0) +
+          (Number(obj.cta) || 0) -
+          (Number(obj.nps) || 0) -
+          (Number(obj.gis) || 0)
+        );
+      }
+
+      function readFormDetails() {
+        return {
+          udise: $('udise').value.trim(),
+          schoolName: $('schoolName').value.trim(),
+          block: $('block').value.trim(),
+          district: $('district').value.trim(),
+          teacherName: $('teacherName').value.trim(),
+          mobile: $('mobile').value.trim(),
+          pran: $('pran').value.trim(),
+          teacherClass: $('teacherClass').value,
+          teacherType: $('teacherType').value,
+          teacherSubType: $('teacherSubType').value,
+          doj: $('doj').value,
+          incrementMonth: $('incrementMonth').value,
+          arrearStartDate: $('arrearStartDate').value,
+          arrearEndDate: $('arrearEndDate').value,
+          firstBasicPay: Number($('firstBasicPay').value) || 0,
+          firstHraPer: Number($('firstHraPer').value) || 4,
+          defaultMedical: Number($('defaultMedical').value) || 0,
+          defaultNpsPer: Number($('defaultNpsPer').value) || 0,
+          defaultGis: Number($('defaultGis').value) || 0,
+          da2026Rate: Number($('da2026Rate').value) || 60,
+          daJul2026Rate: Number($('daJul2026Rate').value) || 63,
+          isFirstTransfer: $('isFirstTransfer').checked,
+          firstTransferDate: $('firstTransferDate').value,
+          firstTransferHra: $('firstTransferHra').value,
+          isSecondTransfer: $('isSecondTransfer').checked,
+          secondTransferDate: $('secondTransferDate').value,
+          secondTransferHra: $('secondTransferHra').value,
+          isThirdTransfer: $('isThirdTransfer').checked,
+          thirdTransferDate: $('thirdTransferDate').value,
+          thirdTransferHra: $('thirdTransferHra').value,
+          onlyDaArrear: $('onlyDaArrear').checked,
+          onlyHraArrear: $('onlyHraArrear').checked,
+          isPaymakerSign: $('isPaymakerSign').checked
+        };
+      }
+
+      function applyFormDetails(d) {
+        if (!d) return;
+        const fields = [
+          'udise', 'schoolName', 'block', 'district', 'teacherName', 'mobile', 'pran',
+          'teacherClass', 'teacherType', 'teacherSubType', 'doj', 'incrementMonth',
+          'arrearStartDate', 'arrearEndDate', 'firstBasicPay', 'firstHraPer',
+          'defaultMedical', 'defaultNpsPer', 'defaultGis', 'da2026Rate', 'daJul2026Rate',
+          'firstTransferDate', 'firstTransferHra', 'secondTransferDate', 'secondTransferHra',
+          'thirdTransferDate', 'thirdTransferHra'
+        ];
+        fields.forEach(k => {
+          if (d[k] !== undefined && $(k)) $(k).value = d[k];
+        });
+        ['isFirstTransfer', 'isSecondTransfer', 'isThirdTransfer', 'onlyDaArrear', 'onlyHraArrear', 'isPaymakerSign'].forEach(k => {
+          if (d[k] !== undefined && $(k)) $(k).checked = !!d[k];
+        });
+        syncTransferVisibility();
+      }
+
+      function syncTransferVisibility() {
+        $('firstTransferBox').classList.toggle('show', $('isFirstTransfer').checked);
+        $('secondTransferBox').classList.toggle('show', $('isSecondTransfer').checked);
+        $('thirdTransferBox').classList.toggle('show', $('isThirdTransfer').checked);
+      }
+
+      function getEffectiveHra(year, monthIdx, d) {
+        let hra = Number(d.firstHraPer) || 4;
+        const monthEnd = new Date(year, monthIdx + 1, 0);
+        const transfers = [
+          { active: d.isFirstTransfer, date: d.firstTransferDate, rate: d.firstTransferHra },
+          { active: d.isSecondTransfer, date: d.secondTransferDate, rate: d.secondTransferHra },
+          { active: d.isThirdTransfer, date: d.thirdTransferDate, rate: d.thirdTransferHra }
+        ];
+        transfers.forEach(t => {
+          if (t.active && t.date && t.rate) {
+            const td = new Date(t.date + 'T00:00:00');
+            if (!isNaN(td) && monthEnd >= td) {
+              hra = Number(t.rate);
+            }
+          }
+        });
+        return hra;
+      }
+
+      function buildClaimForMonth(year, monthIdx, workingDays, fullBasic, d) {
+        const totalDays = daysInMonth(year, monthIdx);
+        const ratio = workingDays / totalDays;
+        const daPer = getDaRate(year, monthIdx, d.da2026Rate, d.daJul2026Rate);
+        const hraPer = getEffectiveHra(year, monthIdx, d);
+
+        const basic = Math.round(fullBasic * ratio);
+        const da = Math.round(basic * daPer / 100);
+        const hra = Math.round(basic * hraPer / 100);
+        const med = Math.round((Number(d.defaultMedical) || 0) * ratio);
+        const cta = 0;
+        const nps = Math.round((basic + da) * (Number(d.defaultNpsPer) || 0) / 100);
+        const gis = Math.round((Number(d.defaultGis) || 0) * ratio);
+        return {
+          basic, da, daPer, hra, hraPer, med, cta, nps, gis,
+          net: calcNet({ basic, da, hra, med, cta, nps, gis })
+        };
+      }
+
+      function emptyDrawn() {
+        return { basic: 0, da: 0, daPer: 0, hra: 0, hraPer: 0, med: 0, cta: 0, nps: 0, gis: 0, net: 0 };
+      }
+
+      function applySpecialModeToDrawn(row, d) {
+        if (d.onlyDaArrear) {
+          // Drawn matches Claim except DA stays as entered (or 0 if fresh)
+          const prevDa = row.drawn.da || 0;
+          const prevDaPer = row.drawn.daPer || 0;
+          const basic = row.claim.basic;
+          const hra = row.claim.hra;
+          const med = row.claim.med;
+          const cta = row.claim.cta || 0;
+          const gis = row.claim.gis;
+          const nps = Math.round((basic + prevDa) * (Number(d.defaultNpsPer) || 0) / 100);
+          row.drawn = {
+            basic, da: prevDa, daPer: prevDaPer, hra, hraPer: row.claim.hraPer,
+            med, cta, nps, gis,
+            net: calcNet({ basic, da: prevDa, hra, med, cta, nps, gis })
+          };
+        } else if (d.onlyHraArrear) {
+          const prevHra = row.drawn.hra || 0;
+          const prevHraPer = row.drawn.hraPer || 0;
+          const basic = row.claim.basic;
+          const da = row.claim.da;
+          const med = row.claim.med;
+          const cta = row.claim.cta || 0;
+          const nps = row.claim.nps;
+          const gis = row.claim.gis;
+          row.drawn = {
+            basic, da, daPer: row.claim.daPer, hra: prevHra, hraPer: prevHraPer,
+            med, cta, nps, gis,
+            net: calcNet({ basic, da, hra: prevHra, med, cta, nps, gis })
+          };
+        }
+      }
+
+      function generateMonths(preserveDrawn) {
+        const d = readFormDetails();
+        if (!d.arrearStartDate || !d.arrearEndDate) {
+          showToast('Please select both Start Date and End Date.');
+          return;
+        }
+        const start = new Date(d.arrearStartDate + 'T00:00:00');
+        const end = new Date(d.arrearEndDate + 'T00:00:00');
+        if (isNaN(start) || isNaN(end) || start > end) {
+          showToast('Start Date must be earlier than or equal to End Date.');
+          return;
+        }
+
+        const oldByKey = {};
+        if (preserveDrawn) {
+          state.rows.forEach(r => { oldByKey[r.key] = r; });
+        }
+
+        const rows = [];
+        let curYear = start.getFullYear();
+        let curMonth = start.getMonth();
+        const endYear = end.getFullYear();
+        const endMonth = end.getMonth();
+
+        let runningBasic = Number(d.firstBasicPay) || 0;
+        let isFirst = true;
+        const incTargetMonth = d.incrementMonth === 'January' ? 0 : (d.incrementMonth === 'July' ? 6 : -1);
+
+        let safety = 0;
+        while ((curYear < endYear || (curYear === endYear && curMonth <= endMonth)) && safety < 240) {
+          safety++;
+          if (!isFirst && incTargetMonth === curMonth && runningBasic > 0) {
+            runningBasic = Math.round((runningBasic * 1.03) / 10) * 10;
+          }
+
+          const totalDays = daysInMonth(curYear, curMonth);
+          let startDay = 1;
+          let endDay = totalDays;
+          if (curYear === start.getFullYear() && curMonth === start.getMonth()) {
+            startDay = start.getDate();
+          }
+          if (curYear === endYear && curMonth === endMonth) {
+            endDay = Math.min(end.getDate(), totalDays);
+          }
+          const workingDays = Math.max(1, endDay - startDay + 1);
+
+          const key = `${curYear}-${String(curMonth + 1).padStart(2, '0')}`;
+          const label = `${MONTHS_SHORT[curMonth]}-${curYear}`;
+          const claim = buildClaimForMonth(curYear, curMonth, workingDays, runningBasic, d);
+
+          let drawn = emptyDrawn();
+          let remark = '';
+          if (preserveDrawn && oldByKey[key]) {
+            drawn = Object.assign({}, oldByKey[key].drawn);
+            remark = oldByKey[key].remark || '';
+          }
+
+          const row = {
+            key,
+            year: curYear,
+            monthIdx: curMonth,
+            label,
+            totalDays,
+            workingDays,
+            fullBasic: runningBasic,
+            claim,
+            drawn,
+            remark
+          };
+          if (d.onlyDaArrear || d.onlyHraArrear) {
+            applySpecialModeToDrawn(row, d);
+          }
+          rows.push(row);
+
+          isFirst = false;
+          curMonth++;
+          if (curMonth > 11) {
+            curMonth = 0;
+            curYear++;
+          }
+        }
+
+        state.details = d;
+        state.rows = rows;
+        saveState();
+        renderAll();
+        showToast(preserveDrawn
+          ? `Claim updated for ${rows.length} months (Drawn data preserved).`
+          : `Arrear sheet generated for ${rows.length} months.`);
+      }
+
+      function addNextMonth() {
+        const d = readFormDetails();
+        if (state.rows.length === 0) {
+          generateMonths(false);
+          return;
+        }
+        const last = state.rows[state.rows.length - 1];
+        let nextYear = last.year;
+        let nextMonth = last.monthIdx + 1;
+        if (nextMonth > 11) {
+          nextMonth = 0;
+          nextYear++;
+        }
+        const incTargetMonth = d.incrementMonth === 'January' ? 0 : (d.incrementMonth === 'July' ? 6 : -1);
+        let fullBasic = last.fullBasic || d.firstBasicPay || 0;
+        if (incTargetMonth === nextMonth && fullBasic > 0) {
+          fullBasic = Math.round((fullBasic * 1.03) / 10) * 10;
+        }
+        const totalDays = daysInMonth(nextYear, nextMonth);
+        const key = `${nextYear}-${String(nextMonth + 1).padStart(2, '0')}`;
+        const label = `${MONTHS_SHORT[nextMonth]}-${nextYear}`;
+        const claim = buildClaimForMonth(nextYear, nextMonth, totalDays, fullBasic, d);
+        const row = {
+          key,
+          year: nextYear,
+          monthIdx: nextMonth,
+          label,
+          totalDays,
+          workingDays: totalDays,
+          fullBasic,
+          claim,
+          drawn: emptyDrawn(),
+          remark: ''
+        };
+        if (d.onlyDaArrear || d.onlyHraArrear) {
+          applySpecialModeToDrawn(row, d);
+        }
+        state.rows.push(row);
+        $('arrearEndDate').value = `${nextYear}-${String(nextMonth + 1).padStart(2, '0')}-${String(totalDays).padStart(2, '0')}`;
+        state.details = readFormDetails();
+        saveState();
+        renderAll();
+        showToast(`Added ${label} to arrear table.`);
+      }
+
+      function updateDa60FromJan2026() {
+        $('da2026Rate').value = '60';
+        const d = readFormDetails();
+        let updated = 0;
+        state.rows.forEach(r => {
+          const ym = r.year * 100 + (r.monthIdx + 1);
+          if (ym >= 202601) {
+            r.claim.daPer = 60;
+            r.claim.da = Math.round(r.claim.basic * 0.60);
+            r.claim.nps = Math.round((r.claim.basic + r.claim.da) * (Number(d.defaultNpsPer) || 0) / 100);
+            r.claim.net = calcNet(r.claim);
+            updated++;
+          }
+        });
+        state.details = d;
+        saveState();
+        renderAll();
+        showToast(updated > 0 ? `Updated DA to 60% for ${updated} months (Jan 2026 onwards).` : 'DA 60% selected for Jan 2026 onwards.');
+      }
+
+      function updateDa63FromJul2026() {
+        $('daJul2026Rate').value = '63';
+        const d = readFormDetails();
+        let updated = 0;
+        state.rows.forEach(r => {
+          const ym = r.year * 100 + (r.monthIdx + 1);
+          if (ym >= 202607) {
+            r.claim.daPer = 63;
+            r.claim.da = Math.round(r.claim.basic * 0.63);
+            r.claim.nps = Math.round((r.claim.basic + r.claim.da) * (Number(d.defaultNpsPer) || 0) / 100);
+            r.claim.net = calcNet(r.claim);
+            updated++;
+          }
+        });
+        state.details = d;
+        saveState();
+        renderAll();
+        showToast(updated > 0 ? `Updated DA to 63% for ${updated} months (Jul 2026 onwards).` : 'DA 63% selected for Jul 2026 onwards.');
+      }
+
+      function saveState() {
+        try {
+          state.details = readFormDetails();
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+          $('saveBadge').textContent = 'Auto-saved · ' + new Date().toLocaleTimeString();
+        } catch (err) {
+          $('saveBadge').textContent = 'Local storage unavailable';
+        }
+      }
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return false;
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            state.details = parsed.details || {};
+            state.rows = Array.isArray(parsed.rows) ? parsed.rows : [];
+            state.received = Array.isArray(parsed.received) ? parsed.received : [];
+            applyFormDetails(state.details);
+            return true;
+          }
+        } catch (err) {}
+        return false;
+      }
+
+      function numberToWordsIndian(num) {
+        const n = Math.round(Math.abs(Number(num) || 0));
+        if (n === 0) return 'Zero Rupees Only';
+        const ones = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten',
+          'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen'];
+        const tens = ['', '', 'Twenty', 'Thirty', 'Forty', 'Fifty', 'Sixty', 'Seventy', 'Eighty', 'Ninety'];
+        function twoDigit(v) {
+          return v < 20 ? ones[v] : tens[Math.floor(v / 10)] + (v % 10 ? ' ' + ones[v % 10] : '');
+        }
+        function threeDigit(v) {
+          const h = Math.floor(v / 100);
+          const rem = v % 100;
+          return (h ? ones[h] + ' Hundred' + (rem ? ' ' : '') : '') + (rem ? twoDigit(rem) : '');
+        }
+        let res = '';
+        const crore = Math.floor(n / 10000000);
+        const lakh = Math.floor((n % 10000000) / 100000);
+        const thousand = Math.floor((n % 100000) / 1000);
+        const rest = n % 1000;
+        if (crore) res += twoDigit(crore) + ' Crore ';
+        if (lakh) res += twoDigit(lakh) + ' Lakh ';
+        if (thousand) res += twoDigit(thousand) + ' Thousand ';
+        if (rest) res += threeDigit(rest);
+        return (num < 0 ? 'Minus ' : '') + res.trim() + ' Rupees Only';
+      }
+
+      function renderAll() {
+        const tbody = $('arrearTbody');
+        const tfoot = $('arrearTfoot');
+
+        const totals = {
+          cBasic: 0, cDa: 0, cHra: 0, cMed: 0, cNps: 0, cGis: 0, cNet: 0,
+          dBasic: 0, dDa: 0, dHra: 0, dMed: 0, dNps: 0, dGis: 0, dNet: 0,
+          diffNet: 0, diffNps: 0
+        };
+
+        if (state.rows.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="21" class="td-center" style="padding:24px;color:#64748b;">No months generated yet. Click <strong>Calculate / Generate Arrear Sheet</strong> above.</td></tr>';
+        } else {
+          tbody.innerHTML = state.rows.map((r, idx) => {
+            const c = r.claim;
+            const dr = r.drawn;
+            const netDiff = (c.net || 0) - (dr.net || 0);
+            const npsDiff = (c.nps || 0) - (dr.nps || 0);
+
+            totals.cBasic += c.basic || 0;
+            totals.cDa += c.da || 0;
+            totals.cHra += c.hra || 0;
+            totals.cMed += c.med || 0;
+            totals.cNps += c.nps || 0;
+            totals.cGis += c.gis || 0;
+            totals.cNet += c.net || 0;
+
+            totals.dBasic += dr.basic || 0;
+            totals.dDa += dr.da || 0;
+            totals.dHra += dr.hra || 0;
+            totals.dMed += dr.med || 0;
+            totals.dNps += dr.nps || 0;
+            totals.dGis += dr.gis || 0;
+            totals.dNet += dr.net || 0;
+
+            totals.diffNet += netDiff;
+            totals.diffNps += npsDiff;
+
+            const daysBadge = r.workingDays < r.totalDays
+              ? `<span class="days-badge">${r.workingDays}/${r.totalDays}d</span>`
+              : '';
+            const diffClass = netDiff >= 0 ? 'td-diff-pos' : 'td-diff-neg';
+
+            return `<tr>
+              <td class="td-center col-action">
+                <button type="button" class="cst-btn cst-btn-xs cst-btn-outline" data-action="edit" data-idx="${idx}">Edit</button>
+                <button type="button" class="cst-btn cst-btn-xs cst-btn-danger" data-action="delete" data-idx="${idx}" title="Remove month">&times;</button>
+              </td>
+              <td class="td-center">${idx + 1}</td>
+              <td class="td-left td-bold">${escapeHtml(r.label)}${daysBadge}</td>
+              <td>${fmtNum(c.basic)}</td>
+              <td>${fmtNum(c.da)}<span class="pct-tag">(${c.daPer || 0}%)</span></td>
+              <td>${fmtNum(c.hra)}<span class="pct-tag">(${c.hraPer || 0}%)</span></td>
+              <td>${fmtNum(c.med)}</td>
+              <td>${fmtNum(c.nps)}</td>
+              <td>${fmtNum(c.gis)}</td>
+              <td class="td-claim-net">${fmtNum(c.net)}</td>
+              <td class="td-center col-copy">
+                <button type="button" class="cst-btn cst-btn-xs cst-btn-success" data-action="copy" data-idx="${idx}" title="Copy Claim to Drawn">&rarr;</button>
+              </td>
+              <td>${fmtNum(dr.basic)}</td>
+              <td>${fmtNum(dr.da)}${dr.daPer ? `<span class="pct-tag">(${dr.daPer}%)</span>` : ''}</td>
+              <td>${fmtNum(dr.hra)}${dr.hraPer ? `<span class="pct-tag">(${dr.hraPer}%)</span>` : ''}</td>
+              <td>${fmtNum(dr.med)}</td>
+              <td>${fmtNum(dr.nps)}</td>
+              <td>${fmtNum(dr.gis)}</td>
+              <td class="td-drawn-net">${fmtNum(dr.net)}</td>
+              <td class="${diffClass}">${fmtNum(netDiff)}</td>
+              <td class="${npsDiff >= 0 ? 'td-diff-pos' : 'td-diff-neg'}">${fmtNum(npsDiff)}</td>
+              <td class="col-search">
+                <div class="quick-search-wrap">
+                  <input type="number" class="quick-search-input" data-quick-idx="${idx}" placeholder="Basic" value="${dr.basic || ''}">
+                  <button type="button" class="cst-btn cst-btn-xs cst-btn-primary" data-action="apply-quick" data-idx="${idx}">Apply</button>
+                </div>
+              </td>
+            </tr>`;
+          }).join('');
+        }
+
+        tfoot.innerHTML = `<tr>
+          <td class="col-action"></td>
+          <td colspan="2" class="td-center">GRAND TOTAL</td>
+          <td>${fmtNum(totals.cBasic)}</td>
+          <td>${fmtNum(totals.cDa)}</td>
+          <td>${fmtNum(totals.cHra)}</td>
+          <td>${fmtNum(totals.cMed)}</td>
+          <td>${fmtNum(totals.cNps)}</td>
+          <td>${fmtNum(totals.cGis)}</td>
+          <td>${fmtNum(totals.cNet)}</td>
+          <td class="col-copy"></td>
+          <td>${fmtNum(totals.dBasic)}</td>
+          <td>${fmtNum(totals.dDa)}</td>
+          <td>${fmtNum(totals.dHra)}</td>
+          <td>${fmtNum(totals.dMed)}</td>
+          <td>${fmtNum(totals.dNps)}</td>
+          <td>${fmtNum(totals.dGis)}</td>
+          <td>${fmtNum(totals.dNet)}</td>
+          <td>${fmtNum(totals.diffNet)}</td>
+          <td>${fmtNum(totals.diffNps)}</td>
+          <td class="col-search"></td>
+        </tr>`;
+
+        // Received Arrears
+        let recNet = 0;
+        let recNps = 0;
+        const recTbody = $('receivedTbody');
+        if (state.received.length === 0) {
+          recTbody.innerHTML = '<tr><td colspan="7" class="td-center" style="color:#64748b;padding:14px;">No previously received arrear added.</td></tr>';
+        } else {
+          recTbody.innerHTML = state.received.map((item, idx) => {
+            const net = Number(item.net) || 0;
+            const nps = Number(item.nps) || 0;
+            const gross = net + nps;
+            recNet += net;
+            recNps += nps;
+            return `<tr>
+              <td>${idx + 1}</td>
+              <td>${escapeHtml(item.type)}</td>
+              <td>${escapeHtml(item.month)}</td>
+              <td>${fmtINR(gross)}</td>
+              <td>${fmtINR(nps)}</td>
+              <td><strong>${fmtINR(net)}</strong></td>
+              <td class="no-print">
+                <button type="button" class="cst-btn cst-btn-xs cst-btn-danger" data-rec-delete="${idx}">Delete</button>
+              </td>
+            </tr>`;
+          }).join('');
+        }
+
+        const payableNet = totals.diffNet - recNet;
+        const payableNps = totals.diffNps - recNps;
+
+        // Update KPIs
+        $('kpiClaimNet').textContent = fmtINR(totals.cNet);
+        $('kpiMonthCount').textContent = `${state.rows.length} month${state.rows.length === 1 ? '' : 's'}`;
+        $('kpiDrawnNet').textContent = fmtINR(totals.dNet);
+        $('kpiDiffNet').textContent = fmtINR(totals.diffNet);
+        $('kpiDiffNps').textContent = `NPS Diff: ${fmtINR(totals.diffNps)}`;
+        $('kpiRecNet').textContent = fmtINR(recNet);
+        $('kpiRecNps').textContent = `NPS Rec: ${fmtINR(recNps)}`;
+        $('kpiPayableNet').textContent = fmtINR(payableNet);
+        $('kpiPayableNps').textContent = `Payable NPS: ${fmtINR(payableNps)}`;
+
+        // Update Print-Only Header, Summary & Signatures
+        const d = readFormDetails();
+        $('received-arrear-section').classList.toggle('hide-in-print', state.received.length === 0);
+        $('printHeader').innerHTML = `
+          <h2>Government of Bihar &mdash; Teacher Salary Arrear Statement</h2>
+          <div class="p-sub">Arrear Period: <strong>${escapeHtml(d.arrearStartDate || '—')}</strong> to <strong>${escapeHtml(d.arrearEndDate || '—')}</strong> &nbsp;|&nbsp; Category: ${escapeHtml(d.teacherType || 'Teacher')} (${escapeHtml(d.teacherSubType || '—')}, Class ${escapeHtml(d.teacherClass || '—')})</div>
+          <div class="print-meta-grid">
+            <div><strong>Teacher Name:</strong> ${escapeHtml(d.teacherName || '________________')}</div>
+            <div><strong>PRAN / HRMS:</strong> ${escapeHtml(d.pran || '________________')}</div>
+            <div><strong>Mobile:</strong> ${escapeHtml(d.mobile || '________________')}</div>
+            <div><strong>DOJ:</strong> ${escapeHtml(d.doj || '________________')}</div>
+            <div><strong>School Name:</strong> ${escapeHtml(d.schoolName || '________________')}</div>
+            <div><strong>UDISE Code:</strong> ${escapeHtml(d.udise || '________________')}</div>
+            <div><strong>Block:</strong> ${escapeHtml(d.block || '________________')}</div>
+            <div><strong>District:</strong> ${escapeHtml(d.district || '________________')}</div>
+          </div>
+        `;
+
+        $('printSummary').innerHTML = `
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+            <div><strong>Total Claim (NET):</strong> ${fmtINR(totals.cNet)}</div>
+            <div><strong>Total Drawn (NET):</strong> ${fmtINR(totals.dNet)}</div>
+            <div><strong>Gross Arrear (NET):</strong> ${fmtINR(totals.diffNet)}</div>
+            <div><strong>Less Received Arrear:</strong> ${fmtINR(recNet)}</div>
+            <div><strong>Final Payable NET Arrear:</strong> ${fmtINR(payableNet)}</div>
+            <div><strong>Payable NPS Arrear:</strong> ${fmtINR(payableNps)}</div>
+          </div>
+          <div style="margin-top:5px;"><strong>Amount in Words (Net Payable):</strong> ${escapeHtml(numberToWordsIndian(payableNet))}</div>
+        `;
+
+        $('printSignatures').innerHTML = `
+          <div class="print-sign-box">Signature of Teacher</div>
+          <div class="print-sign-box">Signature of Headmaster / Principal</div>
+          ${d.isPaymakerSign ? '<div class="print-sign-box">Signature of Pay-Maker</div>' : ''}
+          <div class="print-sign-box">Signature of DDO / BEO</div>
+        `;
+      }
+
+      // Edit Modal Logic
+      function openEditModal(idx) {
+        const r = state.rows[idx];
+        if (!r) return;
+        editingIndex = idx;
+        $('editModalTitle').textContent = `Update Arrear Salary — ${r.label}`;
+
+        const daysSel = $('editWorkingDays');
+        let opts = `<option value="${r.totalDays}">Full Month (${r.totalDays} days)</option>`;
+        for (let day = 1; day < r.totalDays; day++) {
+          opts += `<option value="${day}">${day} day${day > 1 ? 's' : ''}</option>`;
+        }
+        daysSel.innerHTML = opts;
+        daysSel.value = String(r.workingDays);
+
+        $('editRemark').value = r.remark || '';
+        $('edClaimBasic').value = r.claim.basic || 0;
+        $('edClaimDa').value = r.claim.da || 0;
+        $('edClaimHra').value = r.claim.hra || 0;
+        $('edClaimMed').value = r.claim.med || 0;
+        $('edClaimCta').value = r.claim.cta || 0;
+        $('edClaimNps').value = r.claim.nps || 0;
+        $('edClaimGis').value = r.claim.gis || 0;
+
+        $('edDrawnBasic').value = r.drawn.basic || 0;
+        $('edDrawnDa').value = r.drawn.da || 0;
+        $('edDrawnHra').value = r.drawn.hra || 0;
+        $('edDrawnMed').value = r.drawn.med || 0;
+        $('edDrawnCta').value = r.drawn.cta || 0;
+        $('edDrawnNps').value = r.drawn.nps || 0;
+        $('edDrawnGis').value = r.drawn.gis || 0;
+
+        updateModalNetPreviews();
+        $('editSalaryModal').classList.add('open');
+      }
+
+      function updateModalNetPreviews() {
+        const cNet = calcNet({
+          basic: $('edClaimBasic').value,
+          da: $('edClaimDa').value,
+          hra: $('edClaimHra').value,
+          med: $('edClaimMed').value,
+          cta: $('edClaimCta').value,
+          nps: $('edClaimNps').value,
+          gis: $('edClaimGis').value
+        });
+        const dNet = calcNet({
+          basic: $('edDrawnBasic').value,
+          da: $('edDrawnDa').value,
+          hra: $('edDrawnHra').value,
+          med: $('edDrawnMed').value,
+          cta: $('edDrawnCta').value,
+          nps: $('edDrawnNps').value,
+          gis: $('edDrawnGis').value
+        });
+        $('edClaimNetPreview').textContent = fmtINR(cNet);
+        $('edDrawnNetPreview').textContent = fmtINR(dNet);
+      }
+
+      function closeEditModal() {
+        $('editSalaryModal').classList.remove('open');
+        editingIndex = -1;
+      }
+
+      $('editWorkingDays').addEventListener('change', () => {
+        if (editingIndex < 0) return;
+        const r = state.rows[editingIndex];
+        const d = readFormDetails();
+        const days = Number($('editWorkingDays').value) || r.totalDays;
+        const recomputed = buildClaimForMonth(r.year, r.monthIdx, days, r.fullBasic || d.firstBasicPay, d);
+        $('edClaimBasic').value = recomputed.basic;
+        $('edClaimDa').value = recomputed.da;
+        $('edClaimHra').value = recomputed.hra;
+        $('edClaimMed').value = recomputed.med;
+        $('edClaimNps').value = recomputed.nps;
+        $('edClaimGis').value = recomputed.gis;
+        updateModalNetPreviews();
+      });
+
+      ['edClaimBasic', 'edClaimDa', 'edClaimHra', 'edClaimMed', 'edClaimCta', 'edClaimNps', 'edClaimGis',
+       'edDrawnBasic', 'edDrawnDa', 'edDrawnHra', 'edDrawnMed', 'edDrawnCta', 'edDrawnNps', 'edDrawnGis'].forEach(id => {
+        $(id).addEventListener('input', updateModalNetPreviews);
+      });
+
+      $('saveEditModalBtn').addEventListener('click', () => {
+        if (editingIndex < 0) return;
+        const r = state.rows[editingIndex];
+        r.workingDays = Number($('editWorkingDays').value) || r.totalDays;
+        r.remark = $('editRemark').value.trim();
+
+        const cBasic = Number($('edClaimBasic').value) || 0;
+        const cDa = Number($('edClaimDa').value) || 0;
+        const cHra = Number($('edClaimHra').value) || 0;
+        r.claim = {
+          basic: cBasic,
+          da: cDa,
+          daPer: cBasic > 0 ? Math.round((cDa / cBasic) * 100) : 0,
+          hra: cHra,
+          hraPer: cBasic > 0 ? Number(((cHra / cBasic) * 100).toFixed(1)) : 0,
+          med: Number($('edClaimMed').value) || 0,
+          cta: Number($('edClaimCta').value) || 0,
+          nps: Number($('edClaimNps').value) || 0,
+          gis: Number($('edClaimGis').value) || 0
+        };
+        r.claim.net = calcNet(r.claim);
+
+        const dBasic = Number($('edDrawnBasic').value) || 0;
+        const dDa = Number($('edDrawnDa').value) || 0;
+        const dHra = Number($('edDrawnHra').value) || 0;
+        r.drawn = {
+          basic: dBasic,
+          da: dDa,
+          daPer: dBasic > 0 ? Math.round((dDa / dBasic) * 100) : 0,
+          hra: dHra,
+          hraPer: dBasic > 0 ? Number(((dHra / dBasic) * 100).toFixed(1)) : 0,
+          med: Number($('edDrawnMed').value) || 0,
+          cta: Number($('edDrawnCta').value) || 0,
+          nps: Number($('edDrawnNps').value) || 0,
+          gis: Number($('edDrawnGis').value) || 0
+        };
+        r.drawn.net = calcNet(r.drawn);
+
+        saveState();
+        renderAll();
+        closeEditModal();
+        showToast(`Updated ${r.label} successfully.`);
+      });
+
+      $('closeEditModalBtn').addEventListener('click', closeEditModal);
+      $('cancelEditModalBtn').addEventListener('click', closeEditModal);
+      $('editSalaryModal').addEventListener('click', (e) => {
+        if (e.target === $('editSalaryModal')) closeEditModal();
+      });
+
+      // Table delegated actions
+      $('arrearTbody').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+        const action = btn.dataset.action;
+        const idx = Number(btn.dataset.idx);
+        const r = state.rows[idx];
+        if (!r) return;
+
+        if (action === 'edit') {
+          openEditModal(idx);
+        } else if (action === 'delete') {
+          state.rows.splice(idx, 1);
+          saveState();
+          renderAll();
+          showToast(`Removed ${r.label}.`);
+        } else if (action === 'copy') {
+          r.drawn = Object.assign({}, r.claim);
+          saveState();
+          renderAll();
+          showToast(`Copied Claim to Drawn for ${r.label}.`);
+        } else if (action === 'apply-quick') {
+          const inp = $('arrearTbody').querySelector(`input[data-quick-idx="${idx}"]`);
+          const basic = Math.max(0, Number(inp ? inp.value : 0) || 0);
+          const d = readFormDetails();
+          if (basic === 0) {
+            r.drawn = emptyDrawn();
+          } else {
+            const daPer = r.claim.daPer || getDaRate(r.year, r.monthIdx, d.da2026Rate, d.daJul2026Rate);
+            const hraPer = r.claim.hraPer || Number(d.firstHraPer) || 4;
+            const da = Math.round(basic * daPer / 100);
+            const hra = Math.round(basic * hraPer / 100);
+            const med = r.claim.med;
+            const nps = Math.round((basic + da) * (Number(d.defaultNpsPer) || 0) / 100);
+            const gis = r.claim.gis;
+            r.drawn = {
+              basic, da, daPer, hra, hraPer, med, cta: 0, nps, gis,
+              net: calcNet({ basic, da, hra, med, cta: 0, nps, gis })
+            };
+          }
+          saveState();
+          renderAll();
+          showToast(`Updated Drawn salary for ${r.label}.`);
+        }
+      });
+
+      // Copy All / Zero All Drawn
+      $('copyAllClaimBtn').addEventListener('click', () => {
+        state.rows.forEach(r => { r.drawn = Object.assign({}, r.claim); });
+        saveState();
+        renderAll();
+        showToast('Copied Claim Amount to Drawn Amount for all months.');
+      });
+      $('zeroAllDrawnBtn').addEventListener('click', () => {
+        state.rows.forEach(r => { r.drawn = emptyDrawn(); });
+        saveState();
+        renderAll();
+        showToast('Set Drawn Amount to 0 for all months.');
+      });
+
+      // Received Arrear Form
+      $('addArrearForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const type = $('arrearPaymentType').value;
+        const month = $('arrearMonth').value;
+        const net = Number($('arrearNet').value) || 0;
+        const nps = Number($('arrearNps').value) || 0;
+        if (!type || !month) return;
+        state.received.push({ type, month, net, nps });
+        $('addArrearForm').reset();
+        $('arrearNps').value = 0;
+        saveState();
+        renderAll();
+        showToast('Added received arrear entry.');
+      });
+
+      $('receivedTbody').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-rec-delete]');
+        if (!btn) return;
+        const idx = Number(btn.dataset.recDelete);
+        state.received.splice(idx, 1);
+        saveState();
+        renderAll();
+        showToast('Removed received arrear entry.');
+      });
+
+      // CSV Export
+      $('exportCsvBtn').addEventListener('click', () => {
+        if (state.rows.length === 0) {
+          showToast('Generate the arrear sheet first.');
+          return;
+        }
+        const headers = [
+          'SN', 'Month', 'Days',
+          'Claim Basic', 'Claim DA', 'Claim DA%', 'Claim HRA', 'Claim HRA%', 'Claim Med', 'Claim NPS', 'Claim GIS', 'Claim NET',
+          'Drawn Basic', 'Drawn DA', 'Drawn HRA', 'Drawn Med', 'Drawn NPS', 'Drawn GIS', 'Drawn NET',
+          'Arrear NET Diff', 'Arrear NPS Diff'
+        ];
+        const lines = [headers.join(',')];
+        state.rows.forEach((r, i) => {
+          const c = r.claim, dr = r.drawn;
+          lines.push([
+            i + 1, `"${r.label}"`, `${r.workingDays}/${r.totalDays}`,
+            c.basic, c.da, c.daPer, c.hra, c.hraPer, c.med, c.nps, c.gis, c.net,
+            dr.basic, dr.da, dr.hra, dr.med, dr.nps, dr.gis, dr.net,
+            c.net - dr.net, c.nps - dr.nps
+          ].join(','));
+        });
+        const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'bihar-teacher-arrear-statement.csv';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('Excel CSV downloaded.');
+      });
+
+      // Print PDF
+      $('printPdfBtn').addEventListener('click', () => {
+        renderAll();
+        window.print();
+      });
+
+      // Notes Toggle
+      $('notesToggle').addEventListener('click', () => {
+        const list = $('notesList');
+        const collapsed = list.classList.toggle('collapsed');
+        $('notesToggleBtn').textContent = collapsed ? 'Show' : 'Hide';
+      });
+
+      // Class auto-fill Basic Pay helper
+      $('teacherClass').addEventListener('change', () => {
+        const val = $('teacherClass').value;
+        if (CLASS_DEFAULT_BASIC[val]) {
+          $('firstBasicPay').value = CLASS_DEFAULT_BASIC[val];
+        }
+        saveState();
+      });
+
+      // Transfer checkboxes & auto-save
+      ['isFirstTransfer', 'isSecondTransfer', 'isThirdTransfer'].forEach(id => {
+        $(id).addEventListener('change', () => {
+          syncTransferVisibility();
+          saveState();
+        });
+      });
+
+      // Mutually exclusive DA-only / HRA-only checkboxes
+      $('onlyDaArrear').addEventListener('change', () => {
+        if ($('onlyDaArrear').checked) $('onlyHraArrear').checked = false;
+        saveState();
+      });
+      $('onlyHraArrear').addEventListener('change', () => {
+        if ($('onlyHraArrear').checked) $('onlyDaArrear').checked = false;
+        saveState();
+      });
+
+      form.addEventListener('input', saveState);
+      form.addEventListener('change', () => { saveState(); renderAll(); });
+
+      // Main Action Buttons
+      $('generateBtn').addEventListener('click', () => generateMonths(false));
+      $('claimUpdateBtn').addEventListener('click', () => generateMonths(true));
+      $('updateDa60Btn').addEventListener('click', updateDa60FromJan2026);
+      $('updateDa63Btn').addEventListener('click', updateDa63FromJul2026);
+      $('addNextMonthBtn').addEventListener('click', addNextMonth);
+
+      $('resetAllBtn').addEventListener('click', () => {
+        try { localStorage.removeItem(STORAGE_KEY); } catch (err) {}
+        form.reset();
+        syncTransferVisibility();
+        state.rows = [];
+        state.received = [];
+        generateMonths(false);
+        showToast('Form and arrear table reset.');
+      });
+
+      // Escape key closes modal
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && $('editSalaryModal').classList.contains('open')) {
+          closeEditModal();
+        }
+      });
+
+      // Initialize
+      const restored = loadState();
+      if (!restored || state.rows.length === 0) {
+        generateMonths(false);
+      } else {
+        renderAll();
+      }
+    })();
+  </script>
+</body>
+</html>
