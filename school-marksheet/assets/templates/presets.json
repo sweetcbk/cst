@@ -1,0 +1,10 @@
+{
+  "brand": "Computer Science Teacher Marksheet Pro",
+  "website": "https://computerscienceteacher.in",
+  "portalUrl": "https://computerscienceteacher.in/marksheet-pro/",
+  "orientations": [
+    { "id": "portrait",  "label": "A4 Portrait",  "widthMm": 210, "heightMm": 297 },
+    { "id": "landscape", "label": "A4 Landscape", "widthMm": 297, "heightMm": 210 }
+  ],
+  "themes": ["royal-navy", "board-cream", "emerald-academic", "hindi-ankpatra"]
+}
