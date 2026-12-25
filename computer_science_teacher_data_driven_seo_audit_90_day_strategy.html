@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computer Science Teacher — Data-Driven SEO Audit &amp; 90-Day Strategy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Utilitarian · Technical SEO & GSC Audit · compact answer-first hero · verdict -> GSC analytics -> priority pages -> keyword clusters -> technical & mobile audit -> 90-day plan -> implementation & test report · Inter + IBM Plex Mono · crisp white #FFFFFF + cool technical grey band #F4F6F8 + cobalt #1D4ED8 / deep #1E3A8A · 0px radius · emphasis metric 72px · 2 static inline SVG charts */
+:root {
+  --paper: #FFFFFF;
+  --band: #F4F6F8;
+  --ink: #0F172A;
+  --ink2: #334155;
+  --mute: #475569;
+  --hair: #CBD5E1;
+  --accent: #1D4ED8;
+  --accent-text: #1E3A8A;
+  --accent-2: #0F766E;
+  --accent-2-text: #115E59;
+  --pad-x: clamp(24px, 10.4vw, 112px);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+body { padding: 56px var(--pad-x) 84px; }
+main { max-width: 1200px; margin: 0 auto; }
+
+h1 { font-size: clamp(36px, 4.4vw, 52px); font-weight: 800; line-height: 1.12; letter-spacing: -0.025em; margin: 0 0 18px; color: var(--ink); text-wrap: pretty; }
+h2 { font-size: clamp(24px, 2.5vw, 30px); font-weight: 700; line-height: 1.22; letter-spacing: -0.015em; margin: 0 0 16px; color: var(--ink); text-wrap: pretty; }
+h3 { font-size: 18px; font-weight: 700; line-height: 1.3; margin: 0 0 8px; color: var(--ink); }
+p { margin: 0 0 14px; color: var(--ink2); max-width: 68ch; }
+p strong { color: var(--ink); }
+a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+code { font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--accent-text); }
+
+.deck { font-size: 18px; line-height: 1.55; color: var(--ink2); max-width: 72ch; margin-bottom: 28px; }
+
+/* Answer-first hero split */
+.hero-split { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 36px; align-items: end; padding-bottom: 36px; border-bottom: 2px solid var(--ink); }
+.hero-stat { border-left: 3px solid var(--accent); padding-left: 20px; }
+.hero-num { font-family: 'Inter', sans-serif; font-size: clamp(52px, 6vw, 72px); font-weight: 800; line-height: 1; letter-spacing: -0.03em; color: var(--accent-text); margin: 0 0 8px; }
+.hero-stat p { font-size: 14px; line-height: 1.5; margin: 0; color: var(--mute); max-width: 34ch; }
+
+/* Open metric strip (0 cards) */
+.kpi-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--hair); }
+.kpi-val { font-family: 'IBM Plex Mono', monospace; font-size: 26px; font-weight: 600; color: var(--ink); line-height: 1.15; white-space: nowrap; }
+.kpi-lbl { font-size: 13px; color: var(--mute); margin-top: 4px; }
+
+.sec { margin-top: 64px; }
+.sec-s { margin-top: 48px; }
+
+/* Single Full-Bleed Band */
+.band { background: var(--band); margin-inline: calc(-1 * var(--pad-x)); padding: 48px var(--pad-x); border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
+.band-inner { max-width: 1200px; margin: 0 auto; }
+
+/* Open multi-column grids (0 boxes) */
+.cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; }
+.cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.col-rule { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+/* Asymmetric split: heading left, prose right */
+.asym { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 32px; align-items: start; border-top: 1px solid var(--hair); padding-top: 28px; }
+
+/* Figures & Charts */
+figure { margin: 28px 0 0; padding: 0; }
+.fig-title { font-size: 20px; font-weight: 700; line-height: 1.3; color: var(--ink); margin: 0 0 12px; text-wrap: pretty; }
+figcaption { font-size: 12px; color: var(--mute); margin-top: 10px; line-height: 1.5; }
+.svg-chart { width: 100%; height: auto; display: block; }
+.svg-chart .bar-g { transition: opacity 0.15s ease; }
+.svg-chart:hover .bar-g { opacity: 0.45; }
+.svg-chart .bar-g:hover { opacity: 1; }
+
+/* Open tables (max 3) */
+.table-wrap { width: 100%; overflow-x: auto; margin-top: 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; text-align: left; color: var(--ink); border-bottom: 2px solid var(--ink); padding: 10px 10px 10px 0; vertical-align: bottom; }
+td { padding: 11px 10px 11px 0; border-bottom: 1px solid var(--hair); vertical-align: top; color: var(--ink2); line-height: 1.48; }
+td.num, th.num { text-align: right; font-family: 'IBM Plex Mono', monospace; white-space: nowrap; font-size: 13px; color: var(--ink); }
+td strong { color: var(--ink); }
+
+/* Clean lists */
+ul.clean, ol.clean { margin: 8px 0 0; padding-left: 20px; max-width: 68ch; }
+ul.clean li, ol.clean li { margin-bottom: 9px; color: var(--ink2); }
+ul.clean li strong, ol.clean li strong { color: var(--ink); }
+
+/* Pull quote / verdict callout */
+blockquote { margin: 28px 0 0; padding: 8px 0 8px 22px; border-left: 3px solid var(--accent-2); font-size: 21px; font-weight: 600; line-height: 1.42; color: var(--ink); max-width: 58ch; }
+
+.tag-safe { font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: var(--accent-2-text); white-space: nowrap; }
+.tag-ask { font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #991B1B; white-space: nowrap; }
+
+@media screen and (max-width: 860px) {
+  .hero-split, .asym, .cols-2, .cols-3 { grid-template-columns: 1fr; }
+  .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media print {
+  @page { size: A4; margin: 12mm 8mm; background: var(--paper, #fff); }
+  :root { --pad-x: 4mm; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0 !important; padding: 0 var(--pad-x) !important; }
+  *:not(.img-wrap) { overflow: visible !important; }
+  * { white-space: normal !important; }
+  section, .sec, .sec-s { margin-top: 32px !important; }
+  table { display: table !important; width: 100% !important; max-width: 100% !important; table-layout: auto !important; border-collapse: collapse; font-size: 12px; }
+  thead { display: table-header-group; }
+  tfoot { display: table-row-group; }
+  th, td { overflow-wrap: break-word; padding: 6px 8px !important; }
+  img, svg { max-width: 100% !important; max-height: 185mm; height: auto; }
+  pre, code { white-space: pre-wrap !important; overflow-wrap: break-word; }
+  tr, li, dt, dd, img, svg, figure, blockquote, pre, article, section > div > div, section > div:has(> h2:last-child, > h3:last-child) { break-inside: avoid; }
+  h1, h2, h3, h4, h5, h6, dt, :first-child:has(+ h2, + h3, + h4) { break-after: avoid; break-inside: avoid; }
+  p { orphans: 3; widows: 3; }
+  main > :last-child, section:last-child, ol:last-child, ul:last-child, li:last-child { margin-bottom: 0 !important; }
+}
+</style>
+</head>
+<body>
+<main>
+
+  <!-- HERO: ANSWER-FIRST -->
+  <header class="hero-split">
+    <div>
+      <h1>PDF files drive 80.1% of clicks on computerscienceteacher.in, leaving massive untapped CTR on UDISE and Eco Club searches</h1>
+      <p class="deck">Sixteen-month Google Search Console audit (24 August 2025 to 23 December 2026) paired with a non-visual technical SEO implementation for <strong>Computer Science Teacher</strong>. Every visible design element, layout, color, and sentence on <code>index.html</code> remains 100% preserved.</p>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-num">80.1%</div>
+      <p>Share of total organic clicks captured by 54 indexed PDF files (18,085 of 22,573 clicks), while 55 HTML pages capture 4,732 clicks.</p>
+    </div>
+  </header>
+
+  <div class="kpi-strip">
+    <div>
+      <div class="kpi-val">22,573</div>
+      <div class="kpi-lbl">Total Clicks (16 months)</div>
+    </div>
+    <div>
+      <div class="kpi-val">276,976</div>
+      <div class="kpi-lbl">Total Impressions</div>
+    </div>
+    <div>
+      <div class="kpi-val">8.15%</div>
+      <div class="kpi-lbl">Overall CTR (Pos 6.13)</div>
+    </div>
+    <div>
+      <div class="kpi-val">76.4%</div>
+      <div class="kpi-lbl">Mobile Click Share (17,236)</div>
+    </div>
+  </div>
+
+  <!-- SECTION 1: GSC PERFORMANCE & MONTHLY GROWTH -->
+  <section class="sec">
+    <h2>Organic demand accelerated from near-zero in late 2025 to 4,156 clicks in December 2026</h2>
+    <p>Across the 487-day reporting window, <strong>India accounts for 99.77% of clicks (22,521) and 98.34% of impressions (272,382)</strong>, confirming strong topical authority in Bihar government school administration and BSEB Computer Science. Mobile dominates with 17,236 clicks (8.44% CTR, average position 5.69), outperforming Desktop (4,955 clicks, 7.26% CTR, position 7.48) and Tablet (382 clicks, 8.48% CTR, position 5.88).</p>
+    <p>Within the exported top 1,000 query rows (which represent a capped sample, not all Google queries), <strong>non-branded searches generate 8,357 clicks across 108,893 impressions (7.67% CTR)</strong> versus 9 branded queries generating 1,371 clicks (39.26% CTR). Bilingual demand is a major moat: 130 Devanagari Hindi queries (1,134 clicks, 12,366 impressions) and 174 Romanized Hinglish queries (3,936 clicks, 20,343 impressions, 19.35% CTR) outperform pure English government-form queries on click-through rate. Google also served 805 impressions and 24 clicks via Translated Results.</p>
+
+    <figure>
+      <div class="fig-title">Monthly organic clicks climbed 55x between December 2025 and December 2026</div>
+      <svg class="svg-chart" viewBox="0 0 700 390" width="100%" role="img" aria-label="Monthly organic clicks from August 2025 to December 2026">
+        <!-- Gridlines -->
+        <line x1="68" y1="40" x2="676" y2="40" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="68" y1="110" x2="676" y2="110" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="68" y1="180" x2="676" y2="180" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="68" y1="250" x2="676" y2="250" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="68" y1="320" x2="676" y2="320" stroke="#0F172A" stroke-width="1.5"/>
+
+        <!-- Y-axis ticks (max 4,500) -->
+        <text x="58" y="45" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#475569">4,500</text>
+        <text x="58" y="115" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#475569">3,375</text>
+        <text x="58" y="185" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#475569">2,250</text>
+        <text x="58" y="255" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#475569">1,125</text>
+        <text x="58" y="325" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#475569">0</text>
+
+        <!-- 17 monthly bars (x step 35, bar width 22, y = 320 - (clicks/4500)*280) -->
+        <g class="bar-g"><title>2025-08: 0 clicks, 27 impressions</title><rect x="76" y="319" width="22" height="1" fill="#94A3B8"/></g>
+        <g class="bar-g"><title>2025-09: 3 clicks, 83 impressions</title><rect x="111" y="318" width="22" height="2" fill="#94A3B8"/></g>
+        <g class="bar-g"><title>2025-10: 2 clicks, 103 impressions</title><rect x="146" y="318" width="22" height="2" fill="#94A3B8"/></g>
+        <g class="bar-g"><title>2025-11: 0 clicks, 84 impressions</title><rect x="181" y="319" width="22" height="1" fill="#94A3B8"/></g>
+        <g class="bar-g"><title>2025-12: 75 clicks, 570 impressions (CTR 13.16%)</title><rect x="216" y="315" width="22" height="5" fill="#64748B"/></g>
+        <g class="bar-g"><title>2026-01: 1,594 clicks, 11,267 impressions (CTR 14.15%)</title><rect x="251" y="221" width="22" height="99" fill="#1D4ED8"/><text x="262" y="213" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E3A8A">1.6k</text></g>
+        <g class="bar-g"><title>2026-02: 213 clicks, 3,841 impressions</title><rect x="286" y="307" width="22" height="13" fill="#64748B"/></g>
+        <g class="bar-g"><title>2026-03: 119 clicks, 1,698 impressions</title><rect x="321" y="313" width="22" height="7" fill="#64748B"/></g>
+        <g class="bar-g"><title>2026-04: 253 clicks, 3,073 impressions</title><rect x="356" y="304" width="22" height="16" fill="#64748B"/></g>
+        <g class="bar-g"><title>2026-05: 816 clicks, 8,597 impressions</title><rect x="391" y="269" width="22" height="51" fill="#3B82F6"/></g>
+        <g class="bar-g"><title>2026-06: 1,227 clicks, 17,953 impressions</title><rect x="426" y="244" width="22" height="76" fill="#3B82F6"/></g>
+        <g class="bar-g"><title>2026-07: 2,497 clicks, 37,003 impressions</title><rect x="461" y="165" width="22" height="155" fill="#1D4ED8"/><text x="472" y="157" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1E3A8A">2.5k</text></g>
+        <g class="bar-g"><title>2026-08: 797 clicks, 14,819 impressions</title><rect x="496" y="270" width="22" height="50" fill="#64748B"/></g>
+        <g class="bar-g"><title>2026-09: 3,022 clicks, 39,708 impressions</title><rect x="531" y="132" width="22" height="188" fill="#1D4ED8"/></g>
+        <g class="bar-g"><title>2026-10: 4,053 clicks, 44,200 impressions (CTR 9.17%)</title><rect x="566" y="68" width="22" height="252" fill="#1D4ED8"/></g>
+        <g class="bar-g"><title>2026-11: 3,746 clicks, 42,360 impressions (Pos 5.60)</title><rect x="601" y="87" width="22" height="233" fill="#1D4ED8"/></g>
+        <g class="bar-g"><title>2026-12: 4,156 clicks, 51,590 impressions (Pos 5.44)</title><rect x="636" y="61" width="22" height="259" fill="#0F766E"/><text x="647" y="53" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="#115E59">4,156</text></g>
+
+        <!-- X-axis labels (spaced to prevent collision) -->
+        <text x="87" y="344" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#475569">Aug 25</text>
+        <text x="227" y="344" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#475569">Dec 25</text>
+        <text x="367" y="344" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#475569">Apr 26</text>
+        <text x="472" y="344" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#475569">Jul 26</text>
+        <text x="577" y="344" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#475569">Oct 26</text>
+        <text x="647" y="344" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" fill="#115E59">Dec 26</text>
+        <text x="372" y="376" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#475569">Month (clicks per calendar month; Dec 2026 covers Dec 1–23)</text>
+      </svg>
+      <figcaption>Source: Google Search Console Chart.csv export (24 Aug 2025 – 23 Dec 2026). Seasonal spikes align with Bihar practical exams (Jan), school admissions/UDISE (Jul), and annual service/form cycles (Sep–Dec).</figcaption>
+    </figure>
+  </section>
+
+  <!-- SECTION 2: PRIORITY PAGES & CTR GAP (FULL-BLEED BAND) -->
+  <section class="sec band">
+    <div class="band-inner">
+      <h2>UDISE and Eco Club PDFs generate 91,981 impressions but lose clicks to low CTR</h2>
+      <p>The biggest immediate traffic opportunity is not inventing new topics—it is capturing clicks already showing up in Google Search. <code>udiseform.pdf</code> receives <strong>64,236 impressions</strong> (the highest on the entire domain) at position 8.30, yet converts only 1.60% (1,030 clicks). Similarly, <code>ecoclub.pdf</code> draws 27,745 impressions at position 6.10 with a 2.36% CTR. Because raw PDFs lack custom HTML meta descriptions, structured FAQ markup, and rich internal navigation, they underperform on CTR compared to HTML guides like <code>study-material.html</code> (18.41% CTR).</p>
+
+      <figure>
+        <div class="fig-title">Impressions versus CTR across the eight highest-visibility URLs</div>
+        <svg class="svg-chart" viewBox="0 0 700 430" width="100%" role="img" aria-label="Horizontal bar chart comparing impressions and CTR across top 8 pages">
+          <!-- Left margin 210, plot width 380 (x=215 to 595), right margin 105 for labels -->
+          <line x1="215" y1="24" x2="215" y2="392" stroke="#0F172A" stroke-width="1.5"/>
+          <line x1="342" y1="24" x2="342" y2="392" stroke="#CBD5E1" stroke-width="1"/>
+          <line x1="468" y1="24" x2="468" y2="392" stroke="#CBD5E1" stroke-width="1"/>
+          <line x1="595" y1="24" x2="595" y2="392" stroke="#CBD5E1" stroke-width="1"/>
+
+          <!-- 8 rows, 46 units per row -->
+          <g class="bar-g"><title>udiseform.pdf: 64,236 impressions, 1,030 clicks, 1.60% CTR, Pos 8.30</title>
+            <text x="205" y="52" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">udiseform.pdf</text>
+            <rect x="215" y="34" width="380" height="24" fill="#991B1B"/>
+            <text x="603" y="51" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="#991B1B">64.2k (1.6%)</text>
+          </g>
+          <g class="bar-g"><title>biharsevasanhita.pdf: 46,978 impressions, 8,017 clicks, 17.07% CTR, Pos 4.11</title>
+            <text x="205" y="98" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">biharsevasanhita.pdf</text>
+            <rect x="215" y="80" width="278" height="24" fill="#0F766E"/>
+            <text x="501" y="97" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="#115E59">47.0k (17.1%)</text>
+          </g>
+          <g class="bar-g"><title>leaverule.pdf: 42,695 impressions, 4,384 clicks, 10.27% CTR, Pos 4.15</title>
+            <text x="205" y="144" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">leaverule.pdf</text>
+            <rect x="215" y="126" width="253" height="24" fill="#0F766E"/>
+            <text x="476" y="143" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="#115E59">42.7k (10.3%)</text>
+          </g>
+          <g class="bar-g"><title>ecoclub.pdf: 27,745 impressions, 656 clicks, 2.36% CTR, Pos 6.10</title>
+            <text x="205" y="190" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">ecoclub.pdf</text>
+            <rect x="215" y="172" width="164" height="24" fill="#991B1B"/>
+            <text x="387" y="189" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="#991B1B">27.7k (2.4%)</text>
+          </g>
+          <g class="bar-g"><title>COMPUTERSCIENCEPRACTICALCOPY.pdf: 14,531 impressions, 1,681 clicks, 11.57% CTR, Pos 5.44</title>
+            <text x="205" y="236" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">CSPracticalCopy.pdf</text>
+            <rect x="215" y="218" width="86" height="24" fill="#1D4ED8"/>
+            <text x="309" y="235" font-family="IBM Plex Mono, monospace" font-size="13" fill="#1E3A8A">14.5k (11.6%)</text>
+          </g>
+          <g class="bar-g"><title>frssolution.pdf: 14,365 impressions, 584 clicks, 4.07% CTR, Pos 6.44</title>
+            <text x="205" y="282" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">frssolution.pdf</text>
+            <rect x="215" y="264" width="85" height="24" fill="#991B1B"/>
+            <text x="308" y="281" font-family="IBM Plex Mono, monospace" font-size="13" fill="#991B1B">14.4k (4.1%)</text>
+          </g>
+          <g class="bar-g"><title>teacher-salary-calculator-bihar.html: 11,547 impressions, 1,149 clicks, 9.95% CTR, Pos 7.02</title>
+            <text x="205" y="328" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">salary-calculator.html</text>
+            <rect x="215" y="310" width="68" height="24" fill="#1D4ED8"/>
+            <text x="291" y="327" font-family="IBM Plex Mono, monospace" font-size="13" fill="#1E3A8A">11.5k (10.0%)</text>
+          </g>
+          <g class="bar-g"><title>Homepage /: 10,004 impressions, 1,772 clicks, 17.71% CTR, Pos 4.84</title>
+            <text x="205" y="374" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">Homepage (/)</text>
+            <rect x="215" y="356" width="59" height="24" fill="#0F766E"/>
+            <text x="282" y="373" font-family="IBM Plex Mono, monospace" font-size="13" fill="#115E59">10.0k (17.7%)</text>
+          </g>
+
+          <text x="215" y="414" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">0</text>
+          <text x="342" y="414" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">21.4k</text>
+          <text x="468" y="414" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">42.8k</text>
+          <text x="595" y="414" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">64.2k impr</text>
+        </svg>
+        <figcaption>Red bars highlight high-impression pages below 5% CTR; teal bars show top-performing CTR leaders. Source: GSC Pages.csv.</figcaption>
+      </figure>
+
+      <div class="table-wrap" style="margin-top: 28px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Priority URL</th>
+              <th class="num">Clicks</th>
+              <th class="num">Impr.</th>
+              <th class="num">CTR</th>
+              <th class="num">Pos.</th>
+              <th>Source Status &amp; SEO Opportunity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>/download/biharsevasanhita.pdf</code></td>
+              <td class="num">8,017</td><td class="num">46,978</td><td class="num">17.07%</td><td class="num">4.11</td>
+              <td>Do not alter PDF. Included in <code>sitemap.xml</code>; strengthen descriptive anchor text from <code>download.html</code> (permission required for companion HTML guide).</td>
+            </tr>
+            <tr>
+              <td><code>/download/leaverule.pdf</code></td>
+              <td class="num">4,384</td><td class="num">42,695</td><td class="num">10.27%</td><td class="num">4.15</td>
+              <td>Do not alter PDF. Ranks #1–#2 for Hindi/English leave rule queries; reinforce internal linking from <code>download.html</code> &amp; <code>importantlink.html</code>.</td>
+            </tr>
+            <tr>
+              <td><code>/</code> (Homepage <code>index.html</code>)</td>
+              <td class="num">1,772</td><td class="num">10,004</td><td class="num">17.71%</td><td class="num">4.84</td>
+              <td><strong>Inspected &amp; Updated:</strong> Fixed broken duplicate <code>og:url</code>, 7 duplicate keyword tags, missing <code>alt</code> attributes, and added <code>Organization</code>/<code>WebSite</code> schema.</td>
+            </tr>
+            <tr>
+              <td><code>/download/COMPUTERSCIENCEPRACTICALCOPY.pdf</code></td>
+              <td class="num">1,681</td><td class="num">14,531</td><td class="num">11.57%</td><td class="num">5.44</td>
+              <td>High seasonal demand (Jan/Feb). Keep filename intact to preserve rankings; link clearly from <code>study-material.html</code> and <code>download.html</code>.</td>
+            </tr>
+            <tr>
+              <td><code>/study-material.html</code></td>
+              <td class="num">1,340</td><td class="num">7,280</td><td class="num">18.41%</td><td class="num">4.56</td>
+              <td>Not uploaded yet. Highest HTML CTR on site; add unique <code>EducationalResource</code> schema, canonical, and Class 11–12 BSEB metadata once uploaded.</td>
+            </tr>
+            <tr>
+              <td><code>/teacher-salary-calculator-bihar.html</code></td>
+              <td class="num">1,149</td><td class="num">11,547</td><td class="num">9.95%</td><td class="num">7.02</td>
+              <td>Not uploaded yet. Striking distance (pos 5.7–7.4) on BPSC &amp; Bihar Teacher Salary queries; add <code>WebApplication</code> schema + DA/HRA title optimization once uploaded.</td>
+            </tr>
+            <tr>
+              <td><code>/download/udiseform.pdf</code></td>
+              <td class="num">1,030</td><td class="num">64,236</td><td class="num">1.60%</td><td class="num">8.30</td>
+              <td>Largest impression gap (SO2/S02 form queries). Keep PDF untouched; propose an optional dedicated HTML landing page explaining SO2/SO3 with direct PDF link.</td>
+            </tr>
+            <tr>
+              <td><code>/download/ecoclub.pdf</code></td>
+              <td class="num">656</td><td class="num">27,745</td><td class="num">2.36%</td><td class="num">6.10</td>
+              <td>High Hindi demand ("इको क्लब गठन का प्रारूप pdf", 2,113 impr at pos 3.55). Preserve PDF URL; strengthen Hindi/Hinglish anchor context on <code>download.html</code>.</td>
+            </tr>
+            <tr>
+              <td><code>/download/frssolution.pdf</code></td>
+              <td class="num">584</td><td class="num">14,365</td><td class="num">4.07%</td><td class="num">6.44</td>
+              <td>Strong teacher troubleshooting intent (FRS attendance). Pair with <code>frsmanual.pdf</code> (506 impr) via clear internal cross-links on <code>download.html</code>.</td>
+            </tr>
+            <tr>
+              <td><code>/importantlink.html</code></td>
+              <td class="num">93</td><td class="num">4,548</td><td class="num">2.04%</td><td class="num">10.02</td>
+              <td>Not uploaded yet. Page-2 threshold (pos 10.02); optimize <code>&lt;title&gt;</code>, meta description, and <code>CollectionPage</code> schema once HTML file is supplied.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: 10 KEYWORD CLUSTERS (PART 4) -->
+  <section class="sec">
+    <h2>Ten non-cannibalizing keyword clusters mapped directly to verified URLs</h2>
+    <p>Each cluster below maps real GSC queries to a single primary destination URL so pages never compete against each other. External third-party search volumes are <strong>not verified</strong>; historical GSC impressions from the 16-month export serve as verified directional demand.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Cluster</th>
+            <th>Primary &amp; Secondary Keywords</th>
+            <th>Hindi / Hinglish &amp; Long-Tail Variations</th>
+            <th>Intent &amp; Target URL</th>
+            <th>GSC Evidence &amp; Priority</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>A. Bihar Govt Teachers</strong></td>
+            <td><strong>computer science teacher bihar</strong>; bihar teacher resources, cst bihar, bpsc tre computer science</td>
+            <td>बिहार कंप्यूटर साइंस टीचर, teacher seniority letter bihar, bihar teacher mutual transfer pdf</td>
+            <td>Informational / Hub<br><code>/</code> &amp; <code>/deo.html</code></td>
+            <td><code>computer science teacher</code>: 754 clicks, 2,517 impr (Pos 3.61). <strong>P1</strong></td>
+          </tr>
+          <tr>
+            <td><strong>B. Teacher Salary Calculator</strong></td>
+            <td><strong>bihar teacher salary calculator</strong>; salary calculator bihar, bpsc teacher salary calculator</td>
+            <td>bpsc tre 3 salary calculator bihar, bihar niyojit teacher salary calculator, bihar teacher pay matrix</td>
+            <td>Transactional / Tool<br><code>/teacher-salary-calculator-bihar.html</code></td>
+            <td>1,149 clicks, 11,547 impr (Pos 7.02); striking distance on top 4 salary queries. <strong>P1</strong></td>
+          </tr>
+          <tr>
+            <td><strong>C. Leave Rules &amp; Service Code</strong></td>
+            <td><strong>bihar seva sanhita pdf</strong>; bihar service code pdf, bihar teacher leave rules pdf</td>
+            <td>बिहार सेवा संहिता अवकाश नियम pdf, bihar sewa sanhita pdf, क्षतिपूर्ति अवकाश के नियम बिहार सरकार pdf</td>
+            <td>Informational / Download<br><code>/download/biharsevasanhita.pdf</code> &amp; <code>/download/leaverule.pdf</code></td>
+            <td>12,401 combined clicks, 89,673 impr (Pos 4.1). Defend &amp; interlink. <strong>P1</strong></td>
+          </tr>
+          <tr>
+            <td><strong>D. CS Class 11 &amp; 12</strong></td>
+            <td><strong>bihar board class 12 computer science notes</strong>; bseb computer science syllabus, class 11 cs notes</td>
+            <td>bihar board 12th computer science question paper pdf, python notes class 12 bseb</td>
+            <td>Educational / Study<br><code>/study-material.html</code></td>
+            <td>1,340 clicks, 7,280 impr (18.41% CTR, Pos 4.56). <strong>P1</strong></td>
+          </tr>
+          <tr>
+            <td><strong>E. BSEB CS Practical</strong></td>
+            <td><strong>computer science practical class 12 bihar board</strong>; bseb 12th cs practical copy pdf</td>
+            <td>computer science practical copy class 11 pdf, bseb computer science practical syllabus 2026-27</td>
+            <td>Download / Exam<br><code>/download/COMPUTERSCIENCEPRACTICALCOPY.pdf</code></td>
+            <td>1,681 clicks, 14,531 impr (11.57% CTR, Pos 5.44) + <code>cspractical27.pdf</code> (133 clicks). <strong>P1</strong></td>
+          </tr>
+          <tr>
+            <td><strong>F. School Admin &amp; Govt Forms</strong></td>
+            <td><strong>eco club ka gathan</strong>; school account management letter, assets and liabilities form bihar</td>
+            <td>इको क्लब गठन का प्रारूप pdf, यूथ एवं इको क्लब pdf, eco club for mission life in hindi pdf</td>
+            <td>Administrative / Download<br><code>/download/ecoclub.pdf</code> &amp; <code>/download/accountmgmt.pdf</code></td>
+            <td><code>ecoclub.pdf</code>: 27,745 impr (2.36% CTR); <code>accountmgmt.pdf</code>: 6,136 impr. <strong>P1</strong></td>
+          </tr>
+          <tr>
+            <td><strong>G. UDISE &amp; e-Shikshakosh</strong></td>
+            <td><strong>udise so2 form pdf download</strong>; so2 form pdf, e shikshakosh dcf form pdf, frs solution</td>
+            <td>s02 form udise, udise so2 form pdf download in hindi, frs attendance problem solution pdf</td>
+            <td>Administrative / Form<br><code>/download/udiseform.pdf</code>, <code>EshikshaRegistrationForm.pdf</code>, <code>frssolution.pdf</code></td>
+            <td>89,050 combined impr across 3 PDFs; CTR 1.6%–4.1%. Highest upside. <strong>P1</strong></td>
+          </tr>
+          <tr>
+            <td><strong>H. Notices &amp; Important Links</strong></td>
+            <td><strong>bihar school notice board</strong>; bseb important links, bihar education portal links</td>
+            <td>bihar school holiday calendar 2027 pdf, bseb matric inter registration link, deo rdd directory bihar</td>
+            <td>Navigational / Directory<br><code>/importantlink.html</code> &amp; <code>/noticeboard.html</code></td>
+            <td><code>importantlink.html</code>: 4,548 impr (Pos 10.02); <code>noticeboard.html</code>: 786 impr. <strong>P2</strong></td>
+          </tr>
+          <tr>
+            <td><strong>I. Student Resources</strong></td>
+            <td><strong>bihar board student fee structure</strong>; computer quiz test, class 9-12 study pdf</td>
+            <td>bihar government school fee structure class 9 to 12 pdf, computer fundamental book pdf</td>
+            <td>Educational<br><code>/download/StudentfeeStructure9-12.pdf</code> &amp; <code>/test.html</code></td>
+            <td>Fee PDF: 53 clicks (20.23% CTR, Pos 3.13); <code>test.html</code>: 30 clicks. <strong>P2</strong></td>
+          </tr>
+          <tr>
+            <td><strong>J. School Tools &amp; Downloads</strong></td>
+            <td><strong>free school marksheet maker</strong>; bulk student certificate generator, school id card maker</td>
+            <td>excel to marksheet pdf, hindi ank-patra maker, school student id card maker online free</td>
+            <td>Utility / Tool<br>Staged: <code>/idcard-pro/</code>, <code>/certificate-pro/</code>, <code>/marksheet-pro/</code></td>
+            <td>Not yet in GSC (new tools). Search volume not verified; high school utility fit. <strong>P2</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 4: TECHNICAL SEO & MOBILE-FIRST AUDIT (PARTS 5, 6, 7, 8) -->
+  <section class="sec">
+    <h2>Technical audit of index.html and GSC uncovered four critical crawl leaks and mobile bottlenecks</h2>
+    <div class="cols-2">
+      <div class="col-rule">
+        <h3>Implemented Safe Non-Visual Fixes (Zero Visual Change)</h3>
+        <ul class="clean">
+          <li><strong>Broken duplicate <code>og:url</code> removed:</strong> Original <code>index.html</code> contained a second <code>og:url</code> pointing to a Google Search URL (<code>google.com/search?q=computerscienceteacher.IN...</code>), corrupting social scrapers and canonical signals. Removed and standardized to <code>https://computerscienceteacher.in/</code>.</li>
+          <li><strong>Duplicate head metadata consolidated:</strong> Removed duplicate <code>&lt;meta charset&gt;</code>, duplicate <code>&lt;meta name="viewport"&gt;</code>, and 7 separate <code>&lt;meta name="keywords"&gt;</code> tags; fixed wrong <code>image/svg+xml</code> MIME type on <code>favicon.png</code>.</li>
+          <li><strong>Open Graph, Twitter Card &amp; Schema added:</strong> Deployed <code>assets/social-preview.jpg</code> (1200x630, 141.8 KB JPEG) plus valid <code>Organization</code>, <code>WebSite</code>, and <code>WebPage</code> JSON-LD (zero fake ratings or reviews).</li>
+          <li><strong>Accessibility &amp; HTML syntax repaired:</strong> Added missing <code>alt</code> attributes to all 6 live <code>&lt;img&gt;</code> tags (<code>elogo.png</code> and <code>New.gif</code>) and fixed malformed comma attribute <code>href="disclaimer.html", style=...</code>.</li>
+          <li><strong>GitHub Pages crawl infrastructure created:</strong> Generated root <code>robots.txt</code> and validated <code>sitemap.xml</code> containing 73 canonical HTTPS non-www HTML and PDF URLs from GSC.</li>
+        </ul>
+      </div>
+      <div class="col-rule">
+        <h3>Approval-Required Findings (Untouched Per Preservation Rule)</h3>
+        <ul class="clean">
+          <li><strong>Protocol &amp; WWW duplication in GSC:</strong> <code>http://www.</code> (43 clicks), <code>https://www.</code> (34 clicks), and <code>http://</code> (2 clicks) are indexed alongside <code>https://computerscienceteacher.in/</code>. Enable <em>Enforce HTTPS</em> in GitHub Pages settings and confirm apex DNS redirect.</li>
+          <li><strong>Multiple <code>&lt;h1&gt;</code> tags on homepage:</strong> The hero Owl Carousel renders 5 separate <code>&lt;h1&gt;</code> tags. Converting slides 2–5 to <code>&lt;h2&gt;</code> would improve heading hierarchy but touches visible markup—awaiting approval.</li>
+          <li><strong>Mobile loading weight (76.4% of clicks):</strong> <code>index.html</code> loads 10 CSS files, 17 JS files, an unused Google Maps API script (exposing an API key in client HTML), and an external visitor counter. Deferring unused scripts would improve mobile LCP/INP without altering layout, pending your sign-off.</li>
+          <li><strong>Copy/DevTools blocker &amp; deprecated <code>&lt;marquee&gt;</code>:</strong> <code>oncontextmenu="return false;"</code>, <code>onselectstart="return false;"</code>, and an obfuscated keydown blocker can hinder mobile accessibility and teacher copy-paste workflows.</li>
+          <li><strong>Un-uploaded subpages:</strong> <code>study-material.html</code>, <code>teacher-salary-calculator-bihar.html</code>, <code>importantlink.html</code>, <code>download.html</code>, <code>noticeboard.html</code>, <code>deo.html</code>, <code>rdd.html</code>, and <code>about.html</code> were not in the upload—supply them to apply identical non-visual head SEO upgrades.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="asym" style="margin-top: 32px;">
+      <div><h3>Existing Live Tools vs. Staged New Tools</h3></div>
+      <div>
+        <p><strong>Verified Live in GSC:</strong> <code>teacher-salary-calculator-bihar.html</code> (1,149 clicks, 11,547 impressions), <code>test.html</code> (30 clicks, 533 impressions), and <code>image-tool.html</code> (0 clicks, 183 impressions at pos 2.29—needs title/meta CTR fix). <code>bihar-teacher-assets-liabilities.html</code> is linked in the homepage ticker but not yet in GSC.</p>
+        <p><strong>Built &amp; Staged (Not Yet Live in GSC):</strong> <code>/idcard-pro/</code> (School Student &amp; Teacher ID Card Maker), <code>/certificate-pro/</code> (Bulk School Certificate Pro), and <code>/marksheet-pro/</code> (Bulk School Marksheet Pro). Each already has isolated relative paths, unique titles/descriptions, <code>WebApplication</code> JSON-LD, and <code>assets/social-preview.jpg</code>. Once deployed to GitHub Pages, append their URLs to <code>sitemap.xml</code> and link them from the existing Online Tools section only with your permission.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: PRIORITIZED 90-DAY SEO ACTION PLAN (PART 9) -->
+  <section class="sec">
+    <h2>Prioritized 90-day roadmap sequenced by impact, effort, and preservation safety</h2>
+    <p>Every action below separates zero-risk non-visual changes from edits that require your approval before touching visible HTML or subpages. No ranking guarantee is implied; priorities reflect verified GSC impression volume and current striking-distance positions.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Phase &amp; Window</th>
+            <th>Exact Page / File</th>
+            <th>Issue &amp; GSC / Code Evidence</th>
+            <th>Recommended Change &amp; Expected Benefit</th>
+            <th>Risk &amp; Safety</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Phase 1</strong><br>Days 1–14<br>Critical Technical</td>
+            <td><code>index.html</code>, <code>robots.txt</code>, <code>sitemap.xml</code>, GitHub Pages DNS</td>
+            <td>Duplicate <code>og:url</code> (Google Search), 7 duplicate keyword tags, missing <code>robots.txt</code>/<code>sitemap.xml</code>, <code>http://</code> &amp; <code>www.</code> duplicates (79 split clicks).</td>
+            <td>Deploy updated <code>index.html</code>, <code>robots.txt</code>, <code>sitemap.xml</code>, and enable GitHub Pages Enforce HTTPS. Consolidates crawl signals and fixes social previews.</td>
+            <td><span class="tag-safe">SAFE · DONE</span><br>Zero visible risk</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 2</strong><br>Days 15–30<br>High-Impr Low-CTR</td>
+            <td><code>importantlink.html</code>, <code>deo.html</code>, <code>about.html</code>, <code>noticeboard.html</code>, <code>image-tool.html</code></td>
+            <td>11,246 combined impressions at 0.0%–2.04% CTR despite positions 2.29–10.02.</td>
+            <td>Inspect uploaded HTML files and upgrade only <code>&lt;title&gt;</code>, <code>&lt;meta description&gt;</code>, canonical, OG tags, and <code>WebPage</code> schema to lift SERP CTR.</td>
+            <td><span class="tag-safe">SAFE · READY</span><br>Needs HTML upload</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 3</strong><br>Days 31–50<br>Striking Distance (Pos 4–15)</td>
+            <td><code>teacher-salary-calculator-bihar.html</code>, <code>study-material.html</code></td>
+            <td>Salary calculator ranks pos 5.78–7.36 across 6,977 impressions on top 4 salary queries; <code>study-material.html</code> sits at pos 4.56 (18.41% CTR).</td>
+            <td>Add <code>WebApplication</code> schema (Salary Calculator) and <code>EducationalResource</code> schema (Study Material) plus refined head titles targeting DA/HRA/BPSC &amp; Class 11–12 BSEB.</td>
+            <td><span class="tag-safe">SAFE · READY</span><br>Needs HTML upload</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 4</strong><br>Days 51–70<br>PDF Discoverability &amp; Internal Linking</td>
+            <td><code>download.html</code> + optional companion pages for <code>udiseform.pdf</code> &amp; <code>ecoclub.pdf</code></td>
+            <td><code>udiseform.pdf</code> (64,236 impr, 1.6% CTR) &amp; <code>ecoclub.pdf</code> (27,745 impr, 2.36% CTR) lack HTML metadata and Hindi/English context snippets.</td>
+            <td>Keep PDF URLs untouched. With your permission, add descriptive anchor text on <code>download.html</code> or create dedicated HTML wrapper guides linking to each PDF.</td>
+            <td><span class="tag-ask">ASK FIRST</span><br>Visible content</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 5</strong><br>Days 71–85<br>New Tools &amp; Mobile Speed</td>
+            <td><code>/idcard-pro/</code>, <code>/certificate-pro/</code>, <code>/marksheet-pro/</code> + unused JS on <code>index.html</code></td>
+            <td>3 new school tools ready to deploy; homepage loads unused Google Maps API script &amp; 17 JS files on 76.4% mobile traffic.</td>
+            <td>Publish the 3 tool folders, add them to <code>sitemap.xml</code>, and (with approval) remove unused <code>maps.googleapis.com</code> script on homepage to cut mobile load time.</td>
+            <td><span class="tag-ask">ASK FIRST</span><br>Script/nav touch</td>
+          </tr>
+          <tr>
+            <td><strong>Phase 6</strong><br>Days 86–90<br>Monitoring &amp; Measurement</td>
+            <td>Google Search Console &amp; Core Web Vitals</td>
+            <td>Baseline: 4,156 clicks/mo, 8.15% CTR, pos 6.13, 109 indexed URLs.</td>
+            <td>Submit <code>sitemap.xml</code> in GSC, track indexing of all 73+ URLs, compare 28-day CTR on updated HTML pages, and inspect Mobile PageSpeed Insights.</td>
+            <td><span class="tag-safe">SAFE · ONGOING</span><br>Read-only audit</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 6: IMPLEMENTATION INVENTORY & FINAL TESTING REPORT -->
+  <section class="sec">
+    <h2>Source file inventory, before-and-after verification, and GitHub Pages test results</h2>
+    <p>In strict compliance with Part 10, an unmodified backup (<code>backup/index.original.html</code>) was created before editing. Automated verification confirmed zero regressions on <code>index.html</code> and strict XML/JSON-LD compliance across all packaged files.</p>
+
+    <div class="cols-3" style="margin-top: 20px;">
+      <div class="col-rule">
+        <h3>Files Modified or Created</h3>
+        <ul class="clean">
+          <li><code>index.html</code> (updated head metadata, <code>alt</code> attributes, malformed comma fix)</li>
+          <li><code>backup/index.original.html</code> (exact original backup)</li>
+          <li><code>robots.txt</code> (new root crawl directive)</li>
+          <li><code>sitemap.xml</code> (new, 73 canonical HTTPS URLs)</li>
+          <li><code>assets/social-preview.jpg</code> (1200x630 JPEG, 141.8 KB)</li>
+        </ul>
+      </div>
+      <div class="col-rule">
+        <h3>Automated Verification Passed</h3>
+        <ul class="clean">
+          <li><strong>Visual Preservation:</strong> 0 visible text, CSS, layout, slider, ticker, ad, or JS behavior altered.</li>
+          <li><strong>Metadata Audit:</strong> 0 duplicate <code>charset</code>, <code>viewport</code>, <code>og:url</code>, or <code>keywords</code> tags.</li>
+          <li><strong>Structured Data:</strong> Valid JSON-LD (<code>Organization</code>, <code>WebSite</code>, <code>WebPage</code>).</li>
+          <li><strong>Sitemap &amp; Images:</strong> Strict XML parse passed; 0 missing <code>alt</code> tags on live images.</li>
+        </ul>
+      </div>
+      <div class="col-rule">
+        <h3>GitHub Pages Deployment Steps</h3>
+        <ol class="clean">
+          <li>Upload <code>index.html</code>, <code>robots.txt</code>, <code>sitemap.xml</code>, and <code>assets/social-preview.jpg</code> to repo root.</li>
+          <li>Confirm <strong>Enforce HTTPS</strong> is checked in GitHub Pages settings.</li>
+          <li>Submit <code>sitemap.xml</code> in Google Search Console.</li>
+          <li>Upload remaining subpage HTML files whenever you want Phase 2–3 applied.</li>
+        </ol>
+      </div>
+    </div>
+
+    <blockquote>Preserve first, optimize second: fixing protocol duplication, sitemap coverage, and subpage head metadata unlocks the biggest organic gains without changing a single pixel of your existing site.</blockquote>
+  </section>
+
+</main>
+</body>
+</html>
