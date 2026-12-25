@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f294a"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 8 L104 24 V58 C104 86 84 104 60 112 C36 104 16 86 16 58 V24 Z" fill="url(#shield)" stroke="#d97706" stroke-width="4"/>
+  <path d="M60 16 L96 29 V57 C96 80 79 95 60 103 C41 95 24 80 24 57 V29 Z" fill="none" stroke="#f59e0b" stroke-width="1.5" opacity="0.7"/>
+  <!-- Open book -->
+  <path d="M34 62 Q47 56 60 63 Q73 56 86 62 V79 Q73 73 60 80 Q47 73 34 79 Z" fill="#ffffff"/>
+  <line x1="60" y1="63" x2="60" y2="80" stroke="#1e3a8a" stroke-width="2"/>
+  <!-- Torch / Star -->
+  <polygon points="60,26 63.5,36 74,36 65.5,42.5 68.5,52.5 60,46.5 51.5,52.5 54.5,42.5 46,36 56.5,36" fill="#fbbf24"/>
+</svg>

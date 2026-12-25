@@ -1,0 +1,1 @@
+Excel templates (blank and demo data) are dynamically generated in the browser via js/excel.js using SheetJS (xlsx-js-style) so they are always up to date with zero server dependency. You may also place custom reference .xlsx templates here if desired.
