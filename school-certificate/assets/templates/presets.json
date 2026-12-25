@@ -1,0 +1,17 @@
+{
+  "brand": "Computer Science Teacher Certificate Pro",
+  "website": "https://computerscienceteacher.in",
+  "portalUrl": "https://computerscienceteacher.in/certificate-pro/",
+  "orientations": [
+    { "id": "landscape", "label": "A4 Landscape", "widthMm": 297, "heightMm": 210 },
+    { "id": "portrait",  "label": "A4 Portrait",  "widthMm": 210, "heightMm": 297 }
+  ],
+  "templates": [
+    "royal-gold",
+    "modern-navy",
+    "heritage-maroon",
+    "emerald-excellence",
+    "official-school",
+    "hindi-samman"
+  ]
+}
