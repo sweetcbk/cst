@@ -27,14 +27,14 @@
   ];
 
   const DEMO_STUDENTS = [
-    ['ADM2026001', 'Aarav Kumar Sharma', 'Rajesh Kumar Sharma', 'Sunita Sharma', '2012-04-15', 'Male', 'VIII', 'A', '01', 'B+', '9835012341', '12 Boring Canal Road, Patna, Bihar', '9835012349', ''],
-    ['ADM2026002', 'Ananya Kumari', 'Manoj Kumar Singh', 'Kavita Singh', '2012-08-22', 'Female', 'VIII', 'A', '02', 'O+', '9835022342', '45 Kankarbagh Main Road, Patna, Bihar', '9835022348', ''],
-    ['ADM2026003', 'Rohan Raj', 'Sanjay Prasad', 'Meena Devi', '2011-11-05', 'Male', 'IX', 'B', '07', 'A+', '9835032343', '78 Rajendra Nagar, Patna, Bihar', '9835032347', ''],
-    ['ADM2026004', 'Priya Verma', 'Alok Verma', 'Neha Verma', '2011-02-19', 'Female', 'IX', 'B', '12', 'AB+', '9835042344', '23 Fraser Road, Patna, Bihar', '9835042346', ''],
-    ['ADM2026005', 'Ishaan Sinha', 'Vivek Sinha', 'Pooja Sinha', '2013-06-30', 'Male', 'VII', 'A', '05', 'O-', '9835052345', '19 Bailey Road, Sheikhpura, Patna', '9835052341', ''],
-    ['ADM2026006', 'Diya Kumari', 'Rameshwar Jha', 'Rekha Jha', '2013-09-14', 'Female', 'VII', 'A', '09', 'A-', '9835062346', '56 Ashiana Digha Road, Patna, Bihar', '9835062342', ''],
-    ['ADM2026007', 'Aditya Narayan', 'Dinesh Narayan', 'Anita Narayan', '2010-12-03', 'Male', 'X', 'A', '03', 'B-', '9835072347', '88 Patliputra Colony, Patna, Bihar', '9835072343', ''],
-    ['ADM2026008', 'Sanya Mishra', 'Prakash Mishra', 'Ritu Mishra', '2010-07-27', 'Female', 'X', 'B', '14', 'B+', '9835082348', '31 Kurji More, Patna, Bihar', '9835082344', '']
+    ['ADM2026001', 'Aarav Kumar Sharma', 'Rajesh Kumar Sharma', 'Sunita Sharma', '2012-04-15', 'Male', 'VIII', 'A', '01', 'B+', '9000000001', 'House No. 12, Sample Colony, Demo City', '9000000009', ''],
+    ['ADM2026002', 'Ananya Kumari', 'Manoj Kumar Singh', 'Kavita Singh', '2012-08-22', 'Female', 'VIII', 'A', '02', 'O+', '9000000002', 'House No. 24, Model Nagar, Demo City', '9000000010', ''],
+    ['ADM2026003', 'Rohan Raj', 'Sanjay Prasad', 'Meena Devi', '2011-11-05', 'Male', 'IX', 'B', '07', 'A+', '9000000003', 'House No. 35, Green Park, Demo City', '9000000011', ''],
+    ['ADM2026004', 'Priya Kumari', 'Alok Kumar', 'Neha Devi', '2011-02-19', 'Female', 'IX', 'B', '12', 'AB+', '9000000004', 'House No. 41, Central Avenue, Demo City', '9000000012', ''],
+    ['ADM2026005', 'Ishaan Sinha', 'Vivek Sinha', 'Pooja Sinha', '2013-06-30', 'Male', 'VII', 'A', '05', 'O-', '9000000005', 'House No. 19, Lake View Road, Demo City', '9000000013', ''],
+    ['ADM2026006', 'Diya Kumari', 'Rameshwar Jha', 'Rekha Jha', '2013-09-14', 'Female', 'VII', 'A', '09', 'A-', '9000000006', 'House No. 56, Sunrise Lane, Demo City', '9000000014', ''],
+    ['ADM2026007', 'Aditya Narayan', 'Dinesh Narayan', 'Anita Narayan', '2010-12-03', 'Male', 'X', 'A', '03', 'B-', '9000000007', 'House No. 68, Station Road, Demo City', '9000000015', ''],
+    ['ADM2026008', 'Sanya Mishra', 'Prakash Mishra', 'Ritu Mishra', '2010-07-27', 'Female', 'X', 'B', '14', 'B+', '9000000008', 'House No. 72, Garden Street, Demo City', '9000000016', '']
   ];
 
   const INSTRUCTIONS_ROWS = [

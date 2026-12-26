@@ -14,16 +14,16 @@
   const SETTINGS_KEY = 'school_id_portal_settings_v1';
 
   const DEFAULT_SCHOOL_PROFILE = {
-    schoolName: 'ST. XAVIER PUBLIC ACADEMY',
-    schoolAddress: '14 Knowledge Park, Boring Road, Patna, Bihar - 800001',
-    udiseCode: '10280100101',
-    phone: '+91 612-2548900',
-    email: 'office@stxavieracademy.edu.in',
-    website: 'www.stxavieracademy.edu.in',
+    schoolName: 'DEMO PUBLIC SCHOOL',
+    schoolAddress: '123 Sample Road, Model Town, Demo City - 000000',
+    udiseCode: '00000000000',
+    phone: '+91 00000-00000',
+    email: 'info@demoschool.example',
+    website: 'www.demoschool.example',
     academicSession: '2026-2027',
-    principalName: 'Dr. R. K. Verma',
+    principalName: 'Sample Principal',
     validity: 'Valid up to March 2027',
-    emergencyContact: '+91 98350-11223',
+    emergencyContact: '+91 00000-00001',
     motto: 'Excellence Through Knowledge & Discipline',
     footerText: 'Student Identity Card — Carry Daily Inside Campus',
     schoolRules: [

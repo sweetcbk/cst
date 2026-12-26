@@ -149,9 +149,9 @@
       section: 'A',
       rollNo: '01',
       bloodGroup: 'B+',
-      mobile: '9835012341',
-      address: '12 Boring Canal Road, Patna, Bihar',
-      emergencyContact: '9835012349',
+      mobile: '9000000001',
+      address: 'House No. 12, Sample Colony, Demo City',
+      emergencyContact: '9000000009',
       photo: ''
     };
   }
