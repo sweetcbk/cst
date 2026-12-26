@@ -1394,22 +1394,47 @@
 
                   <div class="btlg-field">
                     <label for="btlgDistrict">जिला (District) <span class="btlg-req">*</span></label>
-                    <input type="text" id="btlgDistrict" class="btlg-input" list="btlgBiharDistricts" placeholder="उदा. पटना" />
-                    <datalist id="btlgBiharDistricts">
-                      <option value="अररिया"></option><option value="अरवल"></option><option value="औरंगाबाद"></option>
-                      <option value="कटिहार"></option><option value="किशनगंज"></option><option value="कैमूर"></option>
-                      <option value="खगड़िया"></option><option value="गया"></option><option value="गोपालगंज"></option>
-                      <option value="जमुई"></option><option value="जहानाबाद"></option><option value="दरभंगा"></option>
-                      <option value="नवादा"></option><option value="नालंदा"></option><option value="पटना"></option>
-                      <option value="पश्चिम चंपारण"></option><option value="पूर्णिया"></option><option value="पूर्वी चंपारण"></option>
-                      <option value="बक्सर"></option><option value="बांका"></option><option value="बेगूसराय"></option>
-                      <option value="भागलपुर"></option><option value="भोजपुर"></option><option value="मधुबनी"></option>
-                      <option value="मधेपुरा"></option><option value="मुंगेर"></option><option value="मुजफ्फरपुर"></option>
-                      <option value="रोहतास"></option><option value="लखीसराय"></option><option value="वैशाली"></option>
-                      <option value="शिवहर"></option><option value="शेखपुरा"></option><option value="समस्तीपुर"></option>
-                      <option value="सहरसा"></option><option value="सारण"></option><option value="सीतामढ़ी"></option>
-                      <option value="सीवान"></option><option value="सुपौल"></option>
-                    </datalist>
+                    <select id="btlgDistrict" class="btlg-select">
+                      <option value="">जिला चुनें</option>
+                      <option value="अररिया">अररिया</option>
+                      <option value="अरवल">अरवल</option>
+                      <option value="औरंगाबाद">औरंगाबाद</option>
+                      <option value="बांका">बांका</option>
+                      <option value="बेगूसराय">बेगूसराय</option>
+                      <option value="भागलपुर">भागलपुर</option>
+                      <option value="भोजपुर">भोजपुर</option>
+                      <option value="बक्सर">बक्सर</option>
+                      <option value="दरभंगा">दरभंगा</option>
+                      <option value="पूर्वी चंपारण">पूर्वी चंपारण</option>
+                      <option value="गया">गया</option>
+                      <option value="गोपालगंज">गोपालगंज</option>
+                      <option value="जमुई">जमुई</option>
+                      <option value="जहानाबाद">जहानाबाद</option>
+                      <option value="कैमूर">कैमूर</option>
+                      <option value="कटिहार">कटिहार</option>
+                      <option value="खगड़िया">खगड़िया</option>
+                      <option value="किशनगंज">किशनगंज</option>
+                      <option value="लखीसराय">लखीसराय</option>
+                      <option value="मधेपुरा">मधेपुरा</option>
+                      <option value="मधुबनी">मधुबनी</option>
+                      <option value="मुंगेर">मुंगेर</option>
+                      <option value="मुजफ्फरपुर">मुजफ्फरपुर</option>
+                      <option value="नालंदा">नालंदा</option>
+                      <option value="नवादा">नवादा</option>
+                      <option value="पटना">पटना</option>
+                      <option value="पूर्णिया">पूर्णिया</option>
+                      <option value="रोहतास">रोहतास</option>
+                      <option value="सहरसा">सहरसा</option>
+                      <option value="समस्तीपुर">समस्तीपुर</option>
+                      <option value="सारण">सारण</option>
+                      <option value="शेखपुरा">शेखपुरा</option>
+                      <option value="शिवहर">शिवहर</option>
+                      <option value="सीतामढ़ी">सीतामढ़ी</option>
+                      <option value="सीवान">सीवान</option>
+                      <option value="सुपौल">सुपौल</option>
+                      <option value="वैशाली">वैशाली</option>
+                      <option value="पश्चिम चंपारण">पश्चिम चंपारण</option>
+                    </select>
                   </div>
 
                   <div class="btlg-field">
@@ -1840,7 +1865,7 @@
         }
 
         // ===== LIVE ENGLISH/HINGLISH TO HINDI TRANSLATION =====
-        var TRANS_FIELDS = ['fullName', 'schoolName', 'block', 'district', 'customRecipient', 'customSubject', 'contextText', 'reason', 'additional'];
+        var TRANS_FIELDS = ['fullName', 'schoolName', 'block', 'customRecipient', 'customSubject', 'contextText', 'reason', 'additional'];
         var OFFLINE_DICT = {
           'school': 'स्कूल', 'middle': 'मध्य', 'high': 'उच्च', 'primary': 'प्राथमिक',
           'upgraded': 'उत्क्रमित', 'govt': 'सरकारी', 'government': 'सरकारी', 'vidyalaya': 'विद्यालय',
@@ -2565,7 +2590,7 @@
           var name = getHiVal('fullName', '[आवेदक का पूरा नाम]');
           var school = getHiVal('schoolName', '[विद्यालय का नाम]');
           var block = getHiVal('block', '[प्रखंड का नाम]');
-          var district = getHiVal('district', '[जिला का नाम]');
+          var district = (state.district || '').trim() || '[जिला का नाम]';
           var mobile = (state.mobile || '').trim();
           var reason = getHiVal('reason', cat.reasons[0] || 'आवश्यक कार्य');
           var context = getHiVal('contextText', '');
@@ -2921,7 +2946,7 @@
           ['designation', 'change'],
           ['schoolName', 'input'],
           ['block', 'input'],
-          ['district', 'input'],
+          ['district', 'change'],
           ['mobile', 'input'],
           ['recipient', 'change'],
           ['customRecipient', 'input'],
@@ -3083,7 +3108,11 @@
           els.designation.value = state.designation;
           els.schoolName.value = state.schoolName;
           els.block.value = state.block;
-          els.district.value = state.district;
+          els.district.value = state.district || '';
+          if (els.district.value !== (state.district || '')) {
+            state.district = '';
+            els.district.value = '';
+          }
           els.mobile.value = state.mobile;
           els.customRecipient.value = state.customRecipient;
           els.appDate.value = state.appDate || todayISO();
