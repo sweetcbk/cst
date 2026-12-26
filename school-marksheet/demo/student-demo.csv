@@ -1,11 +1,11 @@
 ﻿Serial Number,Student Name,Father's Name,Mother's Name,School Name,School UDISE Code,Class,Section,Roll Number,Registration Number,Date of Birth,Academic Session,Examination Name,Hindi (Theory),English (Theory),Mathematics (Theory),Science (Theory),Science (Practical),Social Science (Theory),Computer Science (Theory),Computer Science (Practical),Computer Science (Internal)
-1,Aarav Kumar Sharma,Rajesh Kumar Sharma,Sunita Devi,"Govt. Senior Secondary School, Patna",10280104502,Class 10,A,101,REG-2026-1001,2011-04-12,2026-27,Annual Examination 2026-27,88,91,95,74,19,89,58,24,8
-2,Ananya Kumari,Manoj Kumar Singh,Kavita Singh,"Govt. Senior Secondary School, Patna",10280104502,Class 10,A,102,REG-2026-1002,2011-08-19,2026-27,Annual Examination 2026-27,84,86,89,70,18,82,57,24,9
-3,आरव कुमार वर्मा,संजय कुमार वर्मा,मीना देवी,"राजकीय उच्च माध्यमिक विद्यालय, पटना",10280104502,कक्षा 10,अ,103,REG-2026-1003,2011-02-25,2026-27,वार्षिक परीक्षा 2026-27,78,72,81,61,17,74,50,21,7
-4,प्रिया कुमारी,अशोक कुमार मिश्रा,रेखा मिश्रा,"राजकीय उच्च माध्यमिक विद्यालय, पटना",10280104502,कक्षा 10,अ,104,REG-2026-1004,2011-06-14,2026-27,वार्षिक परीक्षा 2026-27,62,55,54,42,15,58,38,16,4
-5,Rohan Raj,Dinesh Prasad,Poonam Devi,"Govt. Senior Secondary School, Patna",10280104502,Class 10,B,105,REG-2026-1005,2011-11-03,2026-27,Annual Examination 2026-27,41,38,36,26,12,42,24,13,5
-6,Vikram Kumar,Suresh Prasad,Geeta Devi,"Govt. Senior Secondary School, Patna",10280104502,Class 10,B,106,REG-2026-1006,2011-09-21,2026-27,Annual Examination 2026-27,72,68,24,58,17,69,48,20,6
-7,Sneha Bharti,Vinod Kumar,Suman Kumari,"Govt. Senior Secondary School, Patna",10280104502,Class 10,A,107,REG-2026-1007,2011-01-18,2026-27,Annual Examination 2026-27,82,85,92,76,20,84,60,25,6
-8,Md. Zeeshan Alam,Md. Irfan Alam,Shabana Parveen,"Govt. Senior Secondary School, Patna",10280104502,Class 10,B,108,REG-2026-1008,2011-05-30,2026-27,Annual Examination 2026-27,65,64,70,52,AB,66,44,19,6
-9,Kritika Sinha,Alok Kumar Sinha,Neha Sinha,"Govt. Senior Secondary School, Patna",10280104502,Class 10,A,109,REG-2026-1009,2011-07-09,2026-27,Annual Examination 2026-27,EX,82,86,68,18,79,54,22,8
-10,शुभम कुमार झा,पंकज कुमार झा,अनिता झा,"राजकीय उच्च माध्यमिक विद्यालय, पटना",10280104502,कक्षा 10,अ,110,REG-2026-1010,2011-03-15,2026-27,वार्षिक परीक्षा 2026-27,92,89,96,75,20,91,61,24,9
+1,Aarav Kumar Sharma,Rajesh Kumar Sharma,Sunita Devi,Demo Public School,00000000000,Class 10,A,101,REG-2026-1001,2011-04-12,2026-27,Annual Examination 2026-27,88,91,95,74,19,89,58,24,8
+2,Ananya Kumari,Manoj Kumar Singh,Kavita Singh,Demo Public School,00000000000,Class 10,A,102,REG-2026-1002,2011-08-19,2026-27,Annual Examination 2026-27,84,86,89,70,18,82,57,24,9
+3,आरव कुमार वर्मा,संजय कुमार वर्मा,मीना देवी,आदर्श डेमो विद्यालय,00000000000,कक्षा 10,अ,103,REG-2026-1003,2011-02-25,2026-27,वार्षिक परीक्षा 2026-27,78,72,81,61,17,74,50,21,7
+4,प्रिया कुमारी,अशोक कुमार मिश्रा,रेखा मिश्रा,आदर्श डेमो विद्यालय,00000000000,कक्षा 10,अ,104,REG-2026-1004,2011-06-14,2026-27,वार्षिक परीक्षा 2026-27,62,55,54,42,15,58,38,16,4
+5,Rohan Raj,Dinesh Prasad,Poonam Devi,Demo Public School,00000000000,Class 10,B,105,REG-2026-1005,2011-11-03,2026-27,Annual Examination 2026-27,41,38,36,26,12,42,24,13,5
+6,Vikram Kumar,Suresh Prasad,Geeta Devi,Demo Public School,00000000000,Class 10,B,106,REG-2026-1006,2011-09-21,2026-27,Annual Examination 2026-27,72,68,24,58,17,69,48,20,6
+7,Sneha Bharti,Vinod Kumar,Suman Kumari,Demo Public School,00000000000,Class 10,A,107,REG-2026-1007,2011-01-18,2026-27,Annual Examination 2026-27,82,85,92,76,20,84,60,25,6
+8,Md. Zeeshan Alam,Md. Irfan Alam,Shabana Parveen,Demo Public School,00000000000,Class 10,B,108,REG-2026-1008,2011-05-30,2026-27,Annual Examination 2026-27,65,64,70,52,AB,66,44,19,6
+9,Kritika Sinha,Alok Kumar Sinha,Neha Sinha,Demo Public School,00000000000,Class 10,A,109,REG-2026-1009,2011-07-09,2026-27,Annual Examination 2026-27,EX,82,86,68,18,79,54,22,8
+10,शुभम कुमार झा,पंकज कुमार झा,अनिता झा,आदर्श डेमो विद्यालय,00000000000,कक्षा 10,अ,110,REG-2026-1010,2011-03-15,2026-27,वार्षिक परीक्षा 2026-27,92,89,96,75,20,91,61,24,9

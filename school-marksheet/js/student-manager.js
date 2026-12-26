@@ -15,7 +15,7 @@
   const DEMO_STUDENTS = [
     {
       serialNumber: '1', studentName: 'Aarav Kumar Sharma', fatherName: 'Rajesh Kumar Sharma', motherName: 'Sunita Devi',
-      schoolName: 'Govt. Senior Secondary School, Patna', udiseCode: '10280104502', className: 'Class 10', section: 'A',
+      schoolName: 'Demo Public School', udiseCode: '00000000000', className: 'Class 10', section: 'A',
       rollNumber: '101', regNumber: 'REG-2026-1001', dob: '2011-04-12', academicSession: '2026-27', examName: 'Annual Examination 2026-27',
       marks: {
         hindi: { theory: '88' }, english: { theory: '91' }, mathematics: { theory: '95' },
@@ -25,7 +25,7 @@
     },
     {
       serialNumber: '2', studentName: 'Ananya Kumari', fatherName: 'Manoj Kumar Singh', motherName: 'Kavita Singh',
-      schoolName: 'Govt. Senior Secondary School, Patna', udiseCode: '10280104502', className: 'Class 10', section: 'A',
+      schoolName: 'Demo Public School', udiseCode: '00000000000', className: 'Class 10', section: 'A',
       rollNumber: '102', regNumber: 'REG-2026-1002', dob: '2011-08-19', academicSession: '2026-27', examName: 'Annual Examination 2026-27',
       marks: {
         hindi: { theory: '84' }, english: { theory: '86' }, mathematics: { theory: '89' },
@@ -35,7 +35,7 @@
     },
     {
       serialNumber: '3', studentName: 'आरव कुमार वर्मा', fatherName: 'संजय कुमार वर्मा', motherName: 'मीना देवी',
-      schoolName: 'राजकीय उच्च माध्यमिक विद्यालय, पटना', udiseCode: '10280104502', className: 'कक्षा 10', section: 'अ',
+      schoolName: 'आदर्श डेमो विद्यालय', udiseCode: '00000000000', className: 'कक्षा 10', section: 'अ',
       rollNumber: '103', regNumber: 'REG-2026-1003', dob: '2011-02-25', academicSession: '2026-27', examName: 'वार्षिक परीक्षा 2026-27',
       marks: {
         hindi: { theory: '78' }, english: { theory: '72' }, mathematics: { theory: '81' },
@@ -45,7 +45,7 @@
     },
     {
       serialNumber: '4', studentName: 'प्रिया कुमारी', fatherName: 'अशोक कुमार मिश्रा', motherName: 'रेखा मिश्रा',
-      schoolName: 'राजकीय उच्च माध्यमिक विद्यालय, पटना', udiseCode: '10280104502', className: 'कक्षा 10', section: 'अ',
+      schoolName: 'आदर्श डेमो विद्यालय', udiseCode: '00000000000', className: 'कक्षा 10', section: 'अ',
       rollNumber: '104', regNumber: 'REG-2026-1004', dob: '2011-06-14', academicSession: '2026-27', examName: 'वार्षिक परीक्षा 2026-27',
       marks: {
         hindi: { theory: '62' }, english: { theory: '55' }, mathematics: { theory: '54' },
@@ -55,7 +55,7 @@
     },
     {
       serialNumber: '5', studentName: 'Rohan Raj', fatherName: 'Dinesh Prasad', motherName: 'Poonam Devi',
-      schoolName: 'Govt. Senior Secondary School, Patna', udiseCode: '10280104502', className: 'Class 10', section: 'B',
+      schoolName: 'Demo Public School', udiseCode: '00000000000', className: 'Class 10', section: 'B',
       rollNumber: '105', regNumber: 'REG-2026-1005', dob: '2011-11-03', academicSession: '2026-27', examName: 'Annual Examination 2026-27',
       marks: {
         hindi: { theory: '41' }, english: { theory: '38' }, mathematics: { theory: '36' },
@@ -65,7 +65,7 @@
     },
     {
       serialNumber: '6', studentName: 'Vikram Kumar', fatherName: 'Suresh Prasad', motherName: 'Geeta Devi',
-      schoolName: 'Govt. Senior Secondary School, Patna', udiseCode: '10280104502', className: 'Class 10', section: 'B',
+      schoolName: 'Demo Public School', udiseCode: '00000000000', className: 'Class 10', section: 'B',
       rollNumber: '106', regNumber: 'REG-2026-1006', dob: '2011-09-21', academicSession: '2026-27', examName: 'Annual Examination 2026-27',
       marks: {
         hindi: { theory: '72' }, english: { theory: '68' }, mathematics: { theory: '24' },
@@ -75,7 +75,7 @@
     },
     {
       serialNumber: '7', studentName: 'Sneha Bharti', fatherName: 'Vinod Kumar', motherName: 'Suman Kumari',
-      schoolName: 'Govt. Senior Secondary School, Patna', udiseCode: '10280104502', className: 'Class 10', section: 'A',
+      schoolName: 'Demo Public School', udiseCode: '00000000000', className: 'Class 10', section: 'A',
       rollNumber: '107', regNumber: 'REG-2026-1007', dob: '2011-01-18', academicSession: '2026-27', examName: 'Annual Examination 2026-27',
       marks: {
         hindi: { theory: '82' }, english: { theory: '85' }, mathematics: { theory: '92' },
@@ -85,7 +85,7 @@
     },
     {
       serialNumber: '8', studentName: 'Md. Zeeshan Alam', fatherName: 'Md. Irfan Alam', motherName: 'Shabana Parveen',
-      schoolName: 'Govt. Senior Secondary School, Patna', udiseCode: '10280104502', className: 'Class 10', section: 'B',
+      schoolName: 'Demo Public School', udiseCode: '00000000000', className: 'Class 10', section: 'B',
       rollNumber: '108', regNumber: 'REG-2026-1008', dob: '2011-05-30', academicSession: '2026-27', examName: 'Annual Examination 2026-27',
       marks: {
         hindi: { theory: '65' }, english: { theory: '64' }, mathematics: { theory: '70' },
@@ -95,7 +95,7 @@
     },
     {
       serialNumber: '9', studentName: 'Kritika Sinha', fatherName: 'Alok Kumar Sinha', motherName: 'Neha Sinha',
-      schoolName: 'Govt. Senior Secondary School, Patna', udiseCode: '10280104502', className: 'Class 10', section: 'A',
+      schoolName: 'Demo Public School', udiseCode: '00000000000', className: 'Class 10', section: 'A',
       rollNumber: '109', regNumber: 'REG-2026-1009', dob: '2011-07-09', academicSession: '2026-27', examName: 'Annual Examination 2026-27',
       marks: {
         hindi: { theory: 'EX' }, english: { theory: '82' }, mathematics: { theory: '86' },
@@ -105,7 +105,7 @@
     },
     {
       serialNumber: '10', studentName: 'शुभम कुमार झा', fatherName: 'पंकज कुमार झा', motherName: 'अनिता झा',
-      schoolName: 'राजकीय उच्च माध्यमिक विद्यालय, पटना', udiseCode: '10280104502', className: 'कक्षा 10', section: 'अ',
+      schoolName: 'आदर्श डेमो विद्यालय', udiseCode: '00000000000', className: 'कक्षा 10', section: 'अ',
       rollNumber: '110', regNumber: 'REG-2026-1010', dob: '2011-03-15', academicSession: '2026-27', examName: 'वार्षिक परीक्षा 2026-27',
       marks: {
         hindi: { theory: '92' }, english: { theory: '89' }, mathematics: { theory: '96' },

@@ -34,9 +34,9 @@
   };
 
   const DEFAULT_EXAM_SETTINGS = {
-    schoolName: 'Govt. Senior Secondary School, Patna',
-    schoolAddress: 'Boring Road, Patna, Bihar — 800001',
-    udiseCode: '10280104502',
+    schoolName: 'Demo Public School',
+    schoolAddress: '123 Sample Road, Model Town, Demo City — 000000',
+    udiseCode: '00000000000',
     examName: 'Annual Examination 2026-27',
     academicSession: '2026-27',
     defaultClass: 'Class 10',

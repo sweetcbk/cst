@@ -1,11 +1,11 @@
 ﻿Serial Number,Student Name,Father's Name,Mother's Name,School Name,School UDISE Code,Class,Section,Roll Number,Date of Birth,Academic Session,Certificate Number,Achievement / Remarks
-1,Aarav Kumar Sharma,Rajesh Kumar Sharma,Sunita Devi,"Govt. Senior Secondary School, Patna",10280104502,Class 10,A,101,2011-04-12,2026-27,CST-2026-001,First Position in Annual Computer Science Olympiad
-2,Ananya Kumari,Manoj Kumar Singh,Kavita Singh,"Govt. Senior Secondary School, Patna",10280104502,Class 10,A,102,2011-08-19,2026-27,CST-2026-002,Outstanding Performance in Science & Robotics Exhibition
-3,आरव कुमार वर्मा,संजय कुमार वर्मा,मीना देवी,"राजकीय उच्च माध्यमिक विद्यालय, पटना",10280104502,कक्षा 10,अ,103,2011-02-25,2026-27,CST-2026-003,वार्षिक विज्ञान एवं कंप्यूटर प्रतियोगिता में प्रथम स्थान
-4,प्रिया कुमारी,अशोक कुमार मिश्रा,रेखा मिश्रा,"राजकीय उच्च माध्यमिक विद्यालय, पटना",10280104502,कक्षा 10,अ,104,2011-06-14,2026-27,CST-2026-004,उत्कृष्ट शैक्षणिक प्रदर्शन एवं अनुशासन हेतु विशेष सम्मान
-5,Rohan Raj,Dinesh Prasad,Poonam Devi,"Govt. Senior Secondary School, Patna",10280104502,Class 12,B,201,2009-11-03,2026-27,CST-2026-005,Best Coding Project Award in Python & Web Development
-6,Sneha Bharti,Vinod Kumar,Suman Kumari,"Govt. Senior Secondary School, Patna",10280104502,Class 12,B,202,2009-09-21,2026-27,CST-2026-006,100% Attendance & Academic Excellence Award
-7,आदित्य राज,रमेश प्रसाद यादव,सीता देवी,"राजकीय उच्च माध्यमिक विद्यालय, पटना",10280104502,कक्षा 9,ब,301,2012-01-18,2026-27,CST-2026-007,अंतर-विद्यालय वाद-विवाद एवं प्रश्नोत्तरी प्रतियोगिता में विजेता
-8,Md. Zeeshan Alam,Md. Irfan Alam,Shabana Parveen,"Govt. Senior Secondary School, Patna",10280104502,Class 11,A,401,2010-05-30,2026-27,CST-2026-008,Excellence in Mathematics & Logical Reasoning Challenge
-9,Kritika Sinha,Alok Kumar Sinha,Neha Sinha,"Govt. Senior Secondary School, Patna",10280104502,Class 11,A,402,2010-07-09,2026-27,CST-2026-009,First Runner-Up in District Digital Poster Design Contest
-10,शुभम कुमार झा,पंकज कुमार झा,अनिता झा,"राजकीय उच्च माध्यमिक विद्यालय, पटना",10280104502,कक्षा 12,अ,205,2009-03-15,2026-27,CST-2026-010,राज्य स्तरीय कंप्यूटर विज्ञान एवं नवाचार सम्मान
+1,Aarav Kumar Sharma,Rajesh Kumar Sharma,Sunita Devi,Demo Public School,00000000000,Class 10,A,101,2011-04-12,2026-27,CST-2026-001,First Position in Annual Computer Science Olympiad
+2,Ananya Kumari,Manoj Kumar Singh,Kavita Singh,Demo Public School,00000000000,Class 10,A,102,2011-08-19,2026-27,CST-2026-002,Outstanding Performance in Science & Robotics Exhibition
+3,आरव कुमार वर्मा,संजय कुमार वर्मा,मीना देवी,आदर्श डेमो विद्यालय,00000000000,कक्षा 10,अ,103,2011-02-25,2026-27,CST-2026-003,वार्षिक विज्ञान एवं कंप्यूटर प्रतियोगिता में प्रथम स्थान
+4,प्रिया कुमारी,अशोक कुमार मिश्रा,रेखा मिश्रा,आदर्श डेमो विद्यालय,00000000000,कक्षा 10,अ,104,2011-06-14,2026-27,CST-2026-004,उत्कृष्ट शैक्षणिक प्रदर्शन एवं अनुशासन हेतु विशेष सम्मान
+5,Rohan Raj,Dinesh Prasad,Poonam Devi,Demo Public School,00000000000,Class 12,B,201,2009-11-03,2026-27,CST-2026-005,Best Coding Project Award in Python & Web Development
+6,Sneha Bharti,Vinod Kumar,Suman Kumari,Demo Public School,00000000000,Class 12,B,202,2009-09-21,2026-27,CST-2026-006,100% Attendance & Academic Excellence Award
+7,आदित्य राज,रमेश प्रसाद यादव,सीता देवी,आदर्श डेमो विद्यालय,00000000000,कक्षा 9,ब,301,2012-01-18,2026-27,CST-2026-007,अंतर-विद्यालय वाद-विवाद एवं प्रश्नोत्तरी प्रतियोगिता में विजेता
+8,Md. Zeeshan Alam,Md. Irfan Alam,Shabana Parveen,Demo Public School,00000000000,Class 11,A,401,2010-05-30,2026-27,CST-2026-008,Excellence in Mathematics & Logical Reasoning Challenge
+9,Kritika Sinha,Alok Kumar Sinha,Neha Sinha,Demo Public School,00000000000,Class 11,A,402,2010-07-09,2026-27,CST-2026-009,First Runner-Up in District Digital Poster Design Contest
+10,शुभम कुमार झा,पंकज कुमार झा,अनिता झा,आदर्श डेमो विद्यालय,00000000000,कक्षा 12,अ,205,2009-03-15,2026-27,CST-2026-010,राज्य स्तरीय कंप्यूटर विज्ञान एवं नवाचार सम्मान
