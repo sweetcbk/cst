@@ -491,6 +491,56 @@
           cursor: not-allowed;
         }
 
+        /* Scoped FAQ Accordion Styles */
+        #pmcalcRoot .pmcalc-faq-list {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+        }
+        #pmcalcRoot details.pmcalc-faq-item {
+          border: 1px solid var(--pm-border);
+          border-radius: 10px;
+          background: #f8fafc;
+          overflow: hidden;
+          transition: border-color 0.15s ease;
+        }
+        #pmcalcRoot details.pmcalc-faq-item[open] {
+          border-color: var(--pm-primary);
+          background: #ffffff;
+        }
+        #pmcalcRoot details.pmcalc-faq-item summary {
+          list-style: none;
+          cursor: pointer;
+          padding: 12px 15px;
+          font-size: 14px;
+          font-weight: 700;
+          color: var(--pm-primary-dark);
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 12px;
+        }
+        #pmcalcRoot details.pmcalc-faq-item summary::-webkit-details-marker { display: none; }
+        #pmcalcRoot details.pmcalc-faq-item summary::after {
+          content: '+';
+          font-size: 18px;
+          font-weight: 700;
+          color: var(--pm-primary);
+          flex-shrink: 0;
+          line-height: 1;
+        }
+        #pmcalcRoot details.pmcalc-faq-item[open] summary::after {
+          content: '−';
+        }
+        #pmcalcRoot .pmcalc-faq-ans {
+          padding: 0 15px 13px;
+          font-size: 13.5px;
+          color: var(--pm-muted);
+          line-height: 1.6;
+          border-top: 1px solid #eef2f7;
+          padding-top: 10px;
+        }
+
         #pmcalcToastBox {
           position: fixed;
           bottom: 20px;
@@ -843,6 +893,120 @@
               </div>
             </div>
           </div>
+
+          <!-- FAQ SECTION (SEO + Teacher Help) -->
+          <div class="pmcalc-card" id="pmcalcFaqSection" style="margin-top:20px;">
+            <div class="pmcalc-card-header">
+              <h2 class="pmcalc-card-title">Frequently Asked Questions (FAQ) • अक्सर पूछे जाने वाले प्रश्न</h2>
+              <span class="pmcalc-badge pmcalc-badge-info">Bihar MDM / PM POSHAN Guide</span>
+            </div>
+            <div class="pmcalc-faq-list">
+              <details class="pmcalc-faq-item" open>
+                <summary>1. Bihar MDM / PM POSHAN Calculator kya hai aur ise kaun use kar sakta hai?</summary>
+                <div class="pmcalc-faq-ans">Yeh Computer Science Teacher (computerscienceteacher.in) dwara banaya gaya ek free, browser-based educational calculator hai. Bihar ke Government Schools ke Headmasters, Principals aur PM POSHAN In-charge Teachers isse Class 1–5 (Bal Vatika / Primary) aur Class 6–8 (Upper Primary) ke liye Rice, Dal, Sabji, Oil, Cooking Cost aur Friday Egg/Fruit ka calculation aasani se kar sakte hain. Note: Yeh ek independent educational tool hai, official Government of Bihar portal nahi.</div>
+              </details>
+              <details class="pmcalc-faq-item">
+                <summary>2. Bihar MDM me Class 1–5 aur Class 6–8 ke liye Rice (Chawal) aur Cooking Cost rate kitna hai?</summary>
+                <div class="pmcalc-faq-ans">Default Bihar PM POSHAN reference norms ke anusaar Class 1–5 (Primary) ke liye 100g Rice, 20g Dal, 50g Sabji, 5g Oil aur ₹6.78/student cooking cost set hai; jabki Class 6–8 (Upper Primary) ke liye 150g Rice, 30g Dal, 75g Sabji, 7.5g Oil aur ₹10.17/student set hai. Agar department ke naye circular me rate badalta hai, toh aap '3. Edit Rates & Menu' tab me jakar ise turant update kar sakte hain.</div>
+              </details>
+              <details class="pmcalc-faq-item">
+                <summary>3. Friday (शुक्रवार) ko Egg / Seasonal Fruit ka cost kaise calculate hota hai?</summary>
+                <div class="pmcalc-faq-ans">Jab aap Quick Calculator ya Custom Date-wise Calculator me koi bhi Friday (शुक्रवार) ki date select karte hain, toh tool automatic Egg / Seasonal Fruit (₹6/student default) ko sabhi present students ke liye total cost me jod deta hai. Aap Egg/Fruit rate ya students ki sankhya apni zaroorat ke hisab se edit bhi kar sakte hain.</div>
+              </details>
+              <details class="pmcalc-faq-item">
+                <summary>4. Custom Date-wise Calculator (Max 1 Month) kaise kaam karta hai?</summary>
+                <div class="pmcalc-faq-ans">Tab 2 ('Custom Date-wise Calculator') me aap kisi bhi ek mahine (maximum 1 month) ke andar ki working dates select kar sakte hain—Sunday (रविवार) apne-aap disabled aur blocked rehta hai. Har selected date ke samne Class 1–5 aur Class 6–8 students daalne par us din ke menu ke hisab se Rice, Dal, Sabji, Oil, Cooking Cost, Friday Egg/Fruit aur sabhi dino ka Grand Total turant calculate ho jata hai.</div>
+              </details>
+              <details class="pmcalc-faq-item">
+                <summary>5. Tuesday (मंगलवार) ko Dal (Pulses) 0.000 kg kyun dikhata hai?</summary>
+                <div class="pmcalc-faq-ans">Bihar PM POSHAN ke saptahik menu ke anusaar Tuesday (मंगलवार) ko Jeera Rice aur Soyabean-Aloo ki Sabji banti hai jisme Dal shamil nahi hoti. Isliye Tuesday select karne par Dal automatic 0.000 kg calculate hoti hai. Agar aapke school ka menu alag hai, toh aap '3. Edit Rates & Menu' tab me Tuesday ke liye Dal checkbox on/off kar sakte hain.</div>
+              </details>
+              <details class="pmcalc-faq-item">
+                <summary>6. A4 Landscape PDF aur Excel (CSV) sheet kaise download karein?</summary>
+                <div class="pmcalc-faq-ans">Upar diye gaye 'Print / Save PDF' button par click karein—Custom Date-wise tab me page automatic A4 Landscape mode me saare 13 columns, crisp gridlines, Grand Total aur signature block ke saath print/save hota hai (print dialog me 'Background graphics' ON rakhein). Excel me kholne ke liye 'Export CSV (Excel)' button par click karein.</div>
+              </details>
+              <details class="pmcalc-faq-item">
+                <summary>7. Kya mere edit kiye hue Rates aur Weekly Menu browser me save rahenge?</summary>
+                <div class="pmcalc-faq-ans">Haan, jab aap '3. Edit Rates & Menu' tab me 'Save Norms, Rates & Menu' par click karte hain, toh aapki settings aapke browser (localStorage) me save ho jati hain aur agali baar page kholne par wahi rates load hote hain. Aap kabhi bhi 'Reset to Bihar Defaults' se purane default values wapas la sakte hain.</div>
+              </details>
+              <details class="pmcalc-faq-item">
+                <summary>8. Kya mera school data kisi server par upload hota hai?</summary>
+                <div class="pmcalc-faq-ans">Nahi. Yeh calculator 100% aapke browser me locally kaam karta hai—koi login nahi chahiye aur aapka koi bhi student count ya school data kisi external server par upload nahi hota.</div>
+              </details>
+            </div>
+          </div>
+          <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Bihar MDM / PM POSHAN Calculator kya hai aur ise kaun use kar sakta hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yeh Computer Science Teacher (computerscienceteacher.in) dwara banaya gaya ek free, browser-based educational calculator hai. Bihar ke Government Schools ke Headmasters, Principals aur PM POSHAN In-charge Teachers isse Class 1–5 (Bal Vatika / Primary) aur Class 6–8 (Upper Primary) ke liye Rice, Dal, Sabji, Oil, Cooking Cost aur Friday Egg/Fruit ka calculation aasani se kar sakte hain. Note: Yeh ek independent educational tool hai, official Government of Bihar portal nahi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bihar MDM me Class 1–5 aur Class 6–8 ke liye Rice (Chawal) aur Cooking Cost rate kitna hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Default Bihar PM POSHAN reference norms ke anusaar Class 1–5 (Primary) ke liye 100g Rice, 20g Dal, 50g Sabji, 5g Oil aur ₹6.78/student cooking cost set hai; jabki Class 6–8 (Upper Primary) ke liye 150g Rice, 30g Dal, 75g Sabji, 7.5g Oil aur ₹10.17/student set hai. Agar department ke naye circular me rate badalta hai, toh aap '3. Edit Rates & Menu' tab me jakar ise turant update kar sakte hain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Friday (शुक्रवार) ko Egg / Seasonal Fruit ka cost kaise calculate hota hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jab aap Quick Calculator ya Custom Date-wise Calculator me koi bhi Friday (शुक्रवार) ki date select karte hain, toh tool automatic Egg / Seasonal Fruit (₹6/student default) ko sabhi present students ke liye total cost me jod deta hai. Aap Egg/Fruit rate ya students ki sankhya apni zaroorat ke hisab se edit bhi kar sakte hain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Custom Date-wise Calculator (Max 1 Month) kaise kaam karta hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tab 2 ('Custom Date-wise Calculator') me aap kisi bhi ek mahine (maximum 1 month) ke andar ki working dates select kar sakte hain—Sunday (रविवार) apne-aap disabled aur blocked rehta hai. Har selected date ke samne Class 1–5 aur Class 6–8 students daalne par us din ke menu ke hisab se Rice, Dal, Sabji, Oil, Cooking Cost, Friday Egg/Fruit aur sabhi dino ka Grand Total turant calculate ho jata hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tuesday (मंगलवार) ko Dal (Pulses) 0.000 kg kyun dikhata hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bihar PM POSHAN ke saptahik menu ke anusaar Tuesday (मंगलवार) ko Jeera Rice aur Soyabean-Aloo ki Sabji banti hai jisme Dal shamil nahi hoti. Isliye Tuesday select karne par Dal automatic 0.000 kg calculate hoti hai. Agar aapke school ka menu alag hai, toh aap '3. Edit Rates & Menu' tab me Tuesday ke liye Dal checkbox on/off kar sakte hain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A4 Landscape PDF aur Excel (CSV) sheet kaise download karein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Upar diye gaye 'Print / Save PDF' button par click karein—Custom Date-wise tab me page automatic A4 Landscape mode me saare 13 columns, crisp gridlines, Grand Total aur signature block ke saath print/save hota hai (print dialog me 'Background graphics' ON rakhein). Excel me kholne ke liye 'Export CSV (Excel)' button par click karein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya mere edit kiye hue Rates aur Weekly Menu browser me save rahenge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haan, jab aap '3. Edit Rates & Menu' tab me 'Save Norms, Rates & Menu' par click karte hain, toh aapki settings aapke browser (localStorage) me save ho jati hain aur agali baar page kholne par wahi rates load hote hain. Aap kabhi bhi 'Reset to Bihar Defaults' se purane default values wapas la sakte hain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya mera school data kisi server par upload hota hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nahi. Yeh calculator 100% aapke browser me locally kaam karta hai—koi login nahi chahiye aur aapka koi bhi student count ya school data kisi external server par upload nahi hota."
+      }
+    }
+  ]
+}
+          </script>
         </div>
       </div>
 
