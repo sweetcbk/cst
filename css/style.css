@@ -9689,3 +9689,20 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
+
+/* === Accessibility & Semantic Heading Parity (Added During Audit) === */
+:focus-visible {
+  outline: 2px solid #1eaaf1 !important;
+  outline-offset: 2px;
+}
+.owl-carousel.home-slider .slider-item .slider-text h2 {
+  font-size: 60px;
+  color: #fff;
+  line-height: 1.2;
+  font-weight: 600;
+}
+@media (max-width: 991.98px) {
+  .owl-carousel.home-slider .slider-item .slider-text h2 {
+    font-size: 40px;
+  }
+}

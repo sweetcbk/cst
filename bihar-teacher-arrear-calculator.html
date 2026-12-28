@@ -978,6 +978,23 @@
       }
     }
   </style>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <!-- SEO & Social Metadata (Audited & Added) -->
+    <meta name="description" content="Free browser-based Bihar Teacher Salary Arrear Calculator (BPSC TRE, Niyojit, Vishisht, HM/HT) with DA/HRA breakdown, received arrear deduction, CSV export, and A4 PDF print.">
+    <link rel="canonical" href="https://computerscienceteacher.in/bihar-teacher-arrear-calculator.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Computer Science Teacher">
+    <meta property="og:title" content="Bihar Teacher Arrear Calculator 2026 & PDF Generator | Computer Science Teacher">
+    <meta property="og:description" content="Free browser-based Bihar Teacher Salary Arrear Calculator (BPSC TRE, Niyojit, Vishisht, HM/HT) with DA/HRA breakdown, received arrear deduction, CSV export, and A4 PDF print.">
+    <meta property="og:url" content="https://computerscienceteacher.in/bihar-teacher-arrear-calculator.html">
+    <meta property="og:image" content="https://computerscienceteacher.in/images/og-preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bihar Teacher Arrear Calculator 2026 & PDF Generator | Computer Science Teacher">
+    <meta name="twitter:description" content="Free browser-based Bihar Teacher Salary Arrear Calculator (BPSC TRE, Niyojit, Vishisht, HM/HT) with DA/HRA breakdown, received arrear deduction, CSV export, and A4 PDF print.">
+    <meta name="twitter:image" content="https://computerscienceteacher.in/images/og-preview.png">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://computerscienceteacher.in/bihar-teacher-arrear-calculator.html#webpage", "url": "https://computerscienceteacher.in/bihar-teacher-arrear-calculator.html", "name": "Bihar Teacher Arrear Calculator 2026 & PDF Generator | Computer Science Teacher", "description": "Free browser-based Bihar Teacher Salary Arrear Calculator (BPSC TRE, Niyojit, Vishisht, HM/HT) with DA/HRA breakdown, received arrear deduction, CSV export, and A4 PDF print.", "isPartOf": {"@id": "https://computerscienceteacher.in/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://computerscienceteacher.in/"}, {"@type": "ListItem", "position": 2, "name": "Bihar Teacher Arrear Calculator", "item": "https://computerscienceteacher.in/bihar-teacher-arrear-calculator.html"}]}]}</script>
+
 </head>
 <body>
 
@@ -2419,17 +2436,18 @@
           'Drawn Basic', 'Drawn DA', 'Drawn HRA', 'Drawn Med', 'Drawn NPS', 'Drawn GIS', 'Drawn NET',
           'Arrear NET Diff', 'Arrear NPS Diff'
         ];
-        const lines = [headers.join(',')];
+        const safeCsvCell = (v) => { let s = String(v == null ? '' : v); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
+        const lines = [headers.map(safeCsvCell).join(',')];
         state.rows.forEach((r, i) => {
           const c = r.claim, dr = r.drawn;
           lines.push([
-            i + 1, `"${r.label}"`, `${r.workingDays}/${r.totalDays}`,
+            i + 1, r.label, `${r.workingDays}/${r.totalDays}`,
             c.basic, c.da, c.daPer, c.hra, c.hraPer, c.med, c.nps, c.gis, c.net,
             dr.basic, dr.da, dr.hra, dr.med, dr.nps, dr.gis, dr.net,
             c.net - dr.net, c.nps - dr.nps
-          ].join(','));
+          ].map(safeCsvCell).join(','));
         });
-        const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+        const blob = new Blob(['\uFEFF' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;

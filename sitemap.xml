@@ -1,252 +1,424 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://computerscienceteacher.in/</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/index.html</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/about.html</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/noticeboard.html</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/importantlink.html</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/teacher.html</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/gallery.html</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download.html</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/contact.html</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/disclaimer.html</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/privacypolicy.html</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/COMPUTERSCIENCEPRACTICALCOPY.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/bsebcs25.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/interexam.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/metricexam.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/frsmanual.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/HolidaysCalendar.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/SchoolTimetable.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/csbook6-8.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/ComputerFundamentals.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/cssyllabus.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/Syllabus9-12.PDF</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/accountmgmt.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/ecoclub.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/allleaveletter.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/chhatipurti.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/letterfaq.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/seniorityrule.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/cstseniority.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/Clearwork1.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/internet.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/crcmargdarshika.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/StudentfeeStructure9-12.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/udiseform.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/EshikshaRegistrationForm.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/APAARIDForm.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/ElectionFormTeacher.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/workallteachers.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/noc.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/LPCinoutForm.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/hrmsform.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/pran.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/pranshift.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/biharsevasanhita.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/tre3result.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/tre2result.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/download/tre1result.pdf</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://computerscienceteacher.in/contact</loc>
-  <lastmod>2026-01-18T12:13:28+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://computerscienceteacher.in/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/study-material.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/teacher-salary-calculator-bihar.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/importantlink.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/deo.html</loc>
+    <lastmod>2026-08-21</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/rdd.html</loc>
+    <lastmod>2026-08-21</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/bihar-teacher-assets-liabilities.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/test.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/headquater.html</loc>
+    <lastmod>2026-08-21</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/school-marksheet/</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/noticeboard.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/about.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/blog.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/contact.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/school-id-card/</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/school-certificate/</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/teacher.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/privacypolicy.html</loc>
+    <lastmod>2026-08-21</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/image-tool.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/gallery.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/disclaimer.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/bihar-teacher-application-maker.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/digital-tools.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/bihar-mdm-calculator.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/bihar-teacher-absentee-bill-generator.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/bihar-teacher-arrear-calculator.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/eco-club-gathan-bihar.html</loc>
+    <lastmod>2026-09-05</lastmod>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/biharsevasanhita.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/leaverule.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/COMPUTERSCIENCEPRACTICALCOPY.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/udiseform.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/ecoclub.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/frssolution.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/EshikshaRegistrationForm.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/accountmgmt.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/seniorityrule.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/letterfaq.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/cspractical27.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/cs-mutual-transfer.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/StudentfeeStructure9-12.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/HolidaysCalendar.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/computersciencepracticalcopy11th.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/variyatanirdharan.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/crcmargdarshika.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/frsmanual.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/reg-form-2027.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/cstmutual.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/1000247934.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/APAARIDForm.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Clearwork1.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/metricregform.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/tdsform26.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/TeacherSOP.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/stet_notes_bihar.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/sikayatsamiti.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Vocational-Ex-Student.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/CSPracticalExamQuestion25.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/morningschooltime.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/metriccompart26.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/csbook6-8.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/soppiramal.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Syllabus9-12.PDF</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/interexam.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/cssyllabus.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/internet2.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/admissionform.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Ex-Student_Form.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/chhatipurti.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/metricexam.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Daily_ICT_Lab_Monitoring_Format.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/smdc.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/ComputerFundamentals.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/School_Timetable.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/noc.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/ElectionFormTeacher.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/LPCinoutForm.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/internet.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/workallteachers.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Art-Ex-Student.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Commerce-Ex-Student.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Compartmental_Arts_2026.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Compartmental_Commerce_2026.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Compartmental_Science_2026.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Ex-Student_Exam_Form.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Science-Ex-Student.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/allleaveletter.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/bpsc_tre-1.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/bpsc_tre-2.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/bpsc_tre-3.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/bsebcs25.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/cspracticalsyllabus.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/cstseniority.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/eservicebook.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/excel_important_question.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/holidayscalendar27.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/hrmsform.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/leavesop.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/metricappform.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/ms_excel_practical_sheet.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/ms_office_notes.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/pran.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/pranshift.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/tre-4_syllabus.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/tre1result.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/tre2result.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/tre3result.pdf</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/absentee.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/11th%20attendence%20sheet.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/tds.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/intersentup26.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/matricnonsentup26.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/matricsentup26.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/assetdec.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/9th%20attendence%20sheet.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/padsthapna.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/internonsentup26.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/10thnonsentup.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/12thnonsentup.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/BSEBINTER-METRICINVIGILATOR.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Metric%20Sent%20Up.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/annualincrement.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/11th%20Half%20Yearly%20Examination%20Report.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/11th_Annual_Exam_Report26.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/12th_Quarterly_ExamReport.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/9th%20Quarterly%20Examination%20Report.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/9th_Quarterly_ExamReport.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/Inter%20SENTUP.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/RoutineClass09-10.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/RoutineClass11-12.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/tds.docx</loc>
+  </url>
+  <url>
+    <loc>https://computerscienceteacher.in/download/ASSETSform.docx</loc>
+  </url>
 </urlset>
