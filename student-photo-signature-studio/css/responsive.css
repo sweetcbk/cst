@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Responsive Layout Rules (Laptop, Tablet, Mobile)
+   ========================================================================== */
+
+@media (max-width: 1280px) {
+  .kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .quick-actions-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .studio-layout,
+  .sig-layout {
+    grid-template-columns: 280px minmax(0, 1fr);
+  }
+  .studio-layout > :nth-child(3),
+  .sig-layout > :nth-child(3) {
+    grid-column: 1 / -1;
+  }
+  .bulk-upload-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .app-sidebar {
+    transform: translateX(-100%);
+    width: var(--sidebar-width) !important;
+  }
+  .app-shell.mobile-sidebar-open .app-sidebar {
+    transform: translateX(0);
+  }
+  .app-shell.mobile-sidebar-open .sidebar-overlay {
+    display: block;
+  }
+  .app-main,
+  .app-shell.sidebar-collapsed .app-main {
+    margin-left: 0;
+  }
+  .app-shell.sidebar-collapsed .sidebar-brand-text,
+  .app-shell.sidebar-collapsed .nav-label,
+  .app-shell.sidebar-collapsed .nav-badge,
+  .app-shell.sidebar-collapsed .sidebar-section-label {
+    display: initial;
+  }
+  .dash-lower-grid,
+  .settings-grid,
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .studio-layout,
+  .sig-layout {
+    grid-template-columns: 1fr;
+  }
+  .batch-selector-grid {
+    grid-template-columns: 1fr;
+  }
+  .validation-summary-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .app-topbar {
+    padding: 0 12px;
+  }
+  .app-workspace {
+    padding: 14px 12px 24px;
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .quick-actions-grid {
+    grid-template-columns: 1fr;
+  }
+  .bulk-upload-grid {
+    grid-template-columns: 1fr;
+  }
+  .topbar-right .hide-mobile {
+    display: none;
+  }
+  .dash-hero {
+    padding: 16px;
+  }
+  .dash-hero h2 {
+    font-size: 18px;
+  }
+}

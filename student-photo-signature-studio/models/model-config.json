@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "runtime": {
+    "library": "@huggingface/transformers",
+    "cdnModuleUrl": "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.1.2/dist/transformers.min.js",
+    "fallbackCdnModuleUrl": "https://esm.sh/@huggingface/transformers@3.1.2",
+    "executionProviders": ["webgpu", "wasm"],
+    "cacheStrategy": "browser-cache-api",
+    "notes": "Models download once directly from Hugging Face CDN to your browser cache and run 100% locally via ONNX Runtime Web (WebGPU or WebAssembly). Student images never leave your device."
+  },
+  "photoSegmentationModels": {
+    "fast": {
+      "id": "Xenova/modnet",
+      "name": "MODNet Portrait Matting (Memory-Friendly)",
+      "task": "background-removal",
+      "approxSizeMB": 25,
+      "description": "Fast, lightweight human portrait matting model tuned for headshots, hair, and shoulders. Recommended for bulk batches and standard laptops.",
+      "dtype": "fp32",
+      "recommendedForBulk": true
+    },
+    "high": {
+      "id": "briaai/RMBG-1.4",
+      "name": "RMBG-1.4 High-Precision Segmentation",
+      "task": "background-removal",
+      "approxSizeMB": 44,
+      "description": "High-accuracy foreground segmentation with fine hair and edge detail. Recommended for individual studio edits or WebGPU-capable devices.",
+      "dtype": "fp32",
+      "recommendedForBulk": false
+    }
+  },
+  "signatureProcessing": {
+    "engine": "local-document-ink-worker",
+    "workerPath": "js/workers/signature-worker.js",
+    "description": "Dedicated browser-side adaptive illumination normalization and HSV black/blue ink preservation engine. Never uses portrait segmentation models and never fabricates strokes."
+  }
+}

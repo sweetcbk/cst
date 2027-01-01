@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BSEB Photo &amp; Signature Resize Tool (Matric &amp; Inter) | Student-Photo-Signature-Studio</title>
+  <meta name="description" content="Resize and prepare student photos and signatures for Bihar Board BSEB Matric (10th) &amp; Inter (12th) Registration and Exam Forms free in your browser with Student-Photo-Signature-Studio by Computer Science Teacher." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="Computer Science Teacher — Digital Teacher Bihar" />
+  <meta name="application-name" content="Student-Photo-Signature-Studio" />
+  <meta name="theme-color" content="#1eaaf1" />
+  <link rel="canonical" href="https://computerscienceteacher.in/student-photo-signature-studio/" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:site_name" content="Computer Science Teacher — Digital Teacher Bihar" />
+  <meta property="og:title" content="BSEB Photo &amp; Signature Resize Tool – Matric &amp; Inter | Student-Photo-Signature-Studio" />
+  <meta property="og:description" content="Free 100% browser-based Student-Photo-Signature-Studio to resize, clean, validate, and bulk export student photos and signatures for Bihar Board Matric (10th) and Inter (12th) registration &amp; application forms." />
+  <meta property="og:url" content="https://computerscienceteacher.in/student-photo-signature-studio/" />
+  <meta property="og:image" content="https://computerscienceteacher.in/student-photo-signature-Studio/assets/logo.png" />
+  <meta property="og:image:alt" content="Student-Photo-Signature-Studio by Computer Science Teacher (Digital Teacher Bihar)" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BSEB Photo &amp; Signature Resize Tool – Matric &amp; Inter | Student-Photo-Signature-Studio" />
+  <meta name="twitter:description" content="Prepare and resize Bihar Board Matric (10th) &amp; Inter (12th) registration and exam form photos &amp; signatures locally in your browser. Free tool by Computer Science Teacher." />
+  <meta name="twitter:image" content="https://computerscienceteacher.in/student-photo-signature-studio/assets/logo.png" />
+  <meta name="twitter:image:alt" content="Student-Photo-Signature-Studio Logo — Computer Science Teacher" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/photo-studio.css" />
+  <link rel="stylesheet" href="css/signature-studio.css" />
+  <link rel="stylesheet" href="css/bulk-processing.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <style>
+    /* Scoped SEO Breadcrumb, Guide, FAQ & Internal Links (matches existing --cst-* theme tokens) */
+    .dash-hero h1, .dash-hero .dash-hero-h1 { margin: 0 0 6px; font-size: 21px; font-weight: 800; line-height: 1.25; color: #ffffff; }
+    .cst-seo-breadcrumb { margin-bottom: 14px; font-size: 12.5px; color: var(--cst-text-muted, #475569); }
+    .cst-seo-breadcrumb ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .cst-seo-breadcrumb a { color: var(--cst-primary-dark, #0d8fd1); font-weight: 600; }
+    .cst-seo-breadcrumb li[aria-current="page"] { color: var(--cst-text, #0f172a); font-weight: 600; }
+    .cst-seo-article { margin-top: 28px; background: var(--cst-surface, #ffffff); border: 1px solid var(--cst-border, #e2e8f0); border-radius: var(--radius-lg, 14px); padding: 24px 26px; box-shadow: var(--shadow-sm, 0 1px 2px rgba(15,23,42,.06)); }
+    .cst-seo-disclaimer { background: var(--cst-primary-soft, #e8f6fe); border-left: 4px solid var(--cst-primary, #1eaaf1); border-radius: var(--radius-sm, 6px); padding: 12px 16px; font-size: 13px; color: var(--cst-text, #0f172a); margin-bottom: 22px; line-height: 1.55; }
+    .cst-seo-section { margin-bottom: 24px; }
+    .cst-seo-section:last-child { margin-bottom: 0; }
+    .cst-seo-section h2 { margin: 0 0 10px; font-size: 18px; font-weight: 700; color: var(--cst-text, #0f172a); padding-bottom: 6px; border-bottom: 1px solid var(--cst-border, #e2e8f0); }
+    .cst-seo-section h3 { margin: 0 0 6px; font-size: 15px; font-weight: 700; color: var(--cst-primary-dark, #0d8fd1); }
+    .cst-seo-section p { margin: 0 0 10px; font-size: 14px; line-height: 1.65; color: var(--cst-text-muted, #475569); }
+    .cst-seo-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 12px; }
+    .cst-seo-card { background: var(--cst-surface-alt, #f8fafc); border: 1px solid var(--cst-border, #e2e8f0); border-radius: var(--radius-md, 10px); padding: 14px 16px; }
+    .cst-seo-card p { margin: 0; font-size: 13.5px; }
+    .cst-seo-checklist, .cst-seo-steps { margin: 10px 0 0; padding-left: 20px; color: var(--cst-text-muted, #475569); font-size: 14px; line-height: 1.65; }
+    .cst-seo-checklist li, .cst-seo-steps li { margin-bottom: 7px; }
+    .cst-seo-faq-list { display: flex; flex-direction: column; gap: 10px; }
+    .cst-seo-faq-item { background: var(--cst-surface-alt, #f8fafc); border: 1px solid var(--cst-border, #e2e8f0); border-radius: var(--radius-md, 10px); padding: 12px 16px; }
+    .cst-seo-faq-item summary { font-weight: 700; font-size: 14px; color: var(--cst-text, #0f172a); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .cst-seo-faq-item summary::-webkit-details-marker { display: none; }
+    .cst-seo-faq-item summary::after { content: '+'; font-size: 18px; font-weight: 700; color: var(--cst-primary-dark, #0d8fd1); flex-shrink: 0; }
+    .cst-seo-faq-item[open] summary::after { content: '−'; }
+    .cst-seo-faq-item p { margin: 10px 0 0; font-size: 13.5px; line-height: 1.6; }
+    .cst-seo-links-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .cst-seo-link-card { display: flex; flex-direction: column; gap: 4px; background: var(--cst-surface-alt, #f8fafc); border: 1px solid var(--cst-border, #e2e8f0); border-radius: var(--radius-md, 10px); padding: 12px 14px; transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; text-decoration: none; }
+    .cst-seo-link-card:hover { border-color: var(--cst-primary, #1eaaf1); box-shadow: var(--shadow-sm, 0 1px 2px rgba(15,23,42,.06)); transform: translateY(-1px); text-decoration: none; }
+    .cst-seo-link-card strong { font-size: 13.5px; color: var(--cst-primary-dark, #0d8fd1); }
+    .cst-seo-link-card span { font-size: 12px; line-height: 1.45; color: var(--cst-text-muted, #475569); }
+    @media (max-width: 1100px) { .cst-seo-links-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 720px) { .cst-seo-article { padding: 18px 16px; } .cst-seo-grid-2, .cst-seo-links-grid { grid-template-columns: 1fr; } }
+  </style>
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://computerscienceteacher.in/student-photo-signature-studio/#webapp",
+      "name": "Student-Photo-Signature-Studio",
+      "alternateName": [
+        "Student Photo Signature Studio",
+        "BSEB Student Photo & Signature Resize Tool"
+      ],
+      "url": "https://computerscienceteacher.in/student-photo-signature-studio/",
+      "description": "Free 100% browser-based student photo and signature resize tool for Bihar Board (BSEB) Matric (Class 10) and Intermediate (Class 12) registration and examination application forms. Supports single and bulk student photo resizing, local AI background correction, signature ink cleaning, validation, and ZIP export.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "browserRequirements": "Requires modern HTML5 browser with JavaScript enabled",
+      "inLanguage": [
+        "en",
+        "hi"
+      ],
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "publisher": {
+        "@id": "https://computerscienceteacher.in/#organization"
+      },
+      "featureList": [
+        "Individual Photo Studio with crop, face framing, and local AI background removal",
+        "Independent Signature Studio with paper shadow removal, ink preservation, and auto-margin trim",
+        "Bulk Processing for 40, 80, or 120 student batches with Excel/CSV/ZIP import",
+        "Student File Manager for searching, editing, and replacing individual student files",
+        "Preview & Validation with dimension, format, KB limit, and duplicate Student ID checks",
+        "Download Center for individual JPEGs, batch-wise ZIPs, and CSV processing reports",
+        "Editable mm, DPI, KB, and output format presets saved locally in browser"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://computerscienceteacher.in/#organization",
+      "name": "Computer Science Teacher",
+      "alternateName": "Digital Teacher Bihar",
+      "url": "https://computerscienceteacher.in/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://computerscienceteacher.in/student-photo-signature-studio/assets/logo.png"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://computerscienceteacher.in/student-photo-signature-studio/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://computerscienceteacher.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Digital Tools",
+          "item": "https://computerscienceteacher.in/digital-tools.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Student-Photo-Signature-Studio",
+          "item": "https://computerscienceteacher.in/student-photo-signature-studio/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://computerscienceteacher.in/student-photo-signature-studio/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I resize a photo for BSEB Matric Registration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Photo Studio in Student-Photo-Signature-Studio, upload the student's photograph, check or edit the width, height, DPI, and KB limits in Advanced Size & AI Settings according to the latest official BSEB Matric notification, adjust crop or local AI background correction if needed, and download the prepared JPEG file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I resize a signature for Bihar Board Inter Registration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Signature Studio, upload a clear scan or photo of the student's signature on white paper, apply the built-in paper shadow cleaner and auto-margin crop to preserve natural black or blue ink, verify the configured dimensions and KB range in Advanced Size & AI Settings, and export the resized signature."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I prepare photos for both Matric and Inter forms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Student-Photo-Signature-Studio supports preparing photographs and signatures for both Bihar Board Matric (Class 10) and Intermediate (Class 12) registration and examination application forms. You can edit dimensions, DPI, KB limits, background colour, and output format anytime in Advanced Size & AI Settings to match current board instructions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I process multiple students' photos together?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Bulk Processing, schools and teachers can select a batch size of 40, 80, or 120 students, import an Excel/CSV student roster or ZIP archive of photos and signatures, auto-match files by Student ID, run one-click bulk resizing, review every output in Preview & Validation, and export batch-wise or combined ZIP packages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Student-Photo-Signature-Studio free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Student-Photo-Signature-Studio is free to use on Computer Science Teacher (Digital Teacher Bihar) with no login, no account creation, and no watermarks. All processing runs 100% locally inside your web browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I download the prepared student photos and signatures?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can download individual resized photos and signatures from Photo Studio, Signature Studio, or the Download Center, or export approved and batch-wise ZIP archives containing organised PHOTOS/, SIGNATURES/, and REPORT/ folders along with CSV processing reports."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  
+  <script>
+	function _0x4b1d(_0x731a63,_0x326e25){var _0x119a4b=_0x119a();return _0x4b1d=function(_0x4b1d05,_0x5037e6){_0x4b1d05=_0x4b1d05-0xc3;var _0x43e737=_0x119a4b[_0x4b1d05];return _0x43e737;},_0x4b1d(_0x731a63,_0x326e25);}var _0x3cf234=_0x4b1d;function _0x119a(){var _0x5eaaab=['6036318MJzjBi','12OSQxzX','shiftKey','590443CrkQxQ','1401060jVTkmr','215905pjhAWZ','1962680yBetpe','6dkbQpg','1089720ZycqtC','keyCode','ctrlKey','charCodeAt','onkeydown','159723htFLRO'];_0x119a=function(){return _0x5eaaab;};return _0x119a();}(function(_0x2d1090,_0x190298){var _0x300026=_0x4b1d,_0x5ac401=_0x2d1090();while(!![]){try{var _0x952138=parseInt(_0x300026(0xce))/0x1+parseInt(_0x300026(0xca))/0x2*(parseInt(_0x300026(0xc8))/0x3)+parseInt(_0x300026(0xc3))/0x4+-parseInt(_0x300026(0xcd))/0x5+parseInt(_0x300026(0xd0))/0x6*(parseInt(_0x300026(0xcc))/0x7)+parseInt(_0x300026(0xcf))/0x8+-parseInt(_0x300026(0xc9))/0x9;if(_0x952138===_0x190298)break;else _0x5ac401['push'](_0x5ac401['shift']());}catch(_0x5eb97f){_0x5ac401['push'](_0x5ac401['shift']());}}}(_0x119a,0x2d8b7),document[_0x3cf234(0xc7)]=function(_0x4fb625){var _0x29896c=_0x3cf234;if(_0x4fb625[_0x29896c(0xc4)]==0x7b)return![];if(_0x4fb625[_0x29896c(0xc5)]&&_0x4fb625[_0x29896c(0xcb)]&&_0x4fb625[_0x29896c(0xc4)]=='I'['charCodeAt'](0x0))return![];if(_0x4fb625[_0x29896c(0xc5)]&&_0x4fb625[_0x29896c(0xcb)]&&_0x4fb625[_0x29896c(0xc4)]=='J'['charCodeAt'](0x0))return![];if(_0x4fb625[_0x29896c(0xc5)]&&_0x4fb625[_0x29896c(0xc4)]=='U'[_0x29896c(0xc6)](0x0))return![];if(_0x4fb625[_0x29896c(0xc5)]&&_0x4fb625[_0x29896c(0xc4)]=='S'[_0x29896c(0xc6)](0x0))return![];if(_0x4fb625[_0x29896c(0xc5)]&&_0x4fb625[_0x29896c(0xc4)]=='P'[_0x29896c(0xc6)](0x0))return![];if(_0x4fb625[_0x29896c(0xc5)]&&_0x4fb625['keyCode']=='F'[_0x29896c(0xc6)](0x0))return![];if(_0x4fb625[_0x29896c(0xc5)]&&_0x4fb625[_0x29896c(0xc4)]=='G'[_0x29896c(0xc6)](0x0))return![];if(_0x4fb625['ctrlKey']&&_0x4fb625[_0x29896c(0xcb)]&&_0x4fb625[_0x29896c(0xc4)]=='C'['charCodeAt'](0x0))return![];});
+ </script>
+</head>
+<body oncontextmenu="return false;" onselectstart="return false;">
+  <div class="app-shell" id="appShell">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ==================== LEFT SIDEBAR ==================== -->
+    <aside class="app-sidebar" aria-label="Main Navigation">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo-wrap">
+          <img src="assets/logo.png" alt="Computer Science Teacher — Student-Photo-Signature-Studio Logo" width="40" height="40" decoding="async" />
+        </div>
+        <div class="sidebar-brand-text">
+          <div class="sidebar-brand-title">Computer Science Teacher</div>
+          <span class="sidebar-brand-sub">Student-Photo-Signature-Studio</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="sidebar-nav-main">
+          <div class="sidebar-section-label">Workspaces</div>
+
+          <!-- 1. Dashboard -->
+          <button class="nav-item active" data-module="dashboard" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></span>
+            <span class="nav-label">Dashboard</span>
+          </button>
+
+          <!-- 2. Photo Studio -->
+          <button class="nav-item" data-module="photo-studio" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg></span>
+            <span class="nav-label">Photo Studio</span>
+          </button>
+
+          <!-- 3. Signature Studio -->
+          <button class="nav-item" data-module="signature-studio" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></span>
+            <span class="nav-label">Signature Studio</span>
+          </button>
+
+          <!-- 4. Bulk Processing -->
+          <button class="nav-item" data-module="bulk-processing" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
+            <span class="nav-label">Bulk Processing</span>
+          </button>
+
+          <!-- 5. Student File Manager -->
+          <button class="nav-item" data-module="student-manager" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+            <span class="nav-label">Student File Manager</span>
+            <span class="nav-badge" id="navBadgeStudents" style="display:none;">0</span>
+          </button>
+
+          <!-- 6. Preview & Validation -->
+          <button class="nav-item" data-module="validation" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+            <span class="nav-label">Preview &amp; Validation</span>
+          </button>
+
+          <!-- 7. Download Center -->
+          <button class="nav-item" data-module="download-center" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+            <span class="nav-label">Download Center</span>
+          </button>
+        </div>
+
+        <!-- 8. Advanced Size & AI Settings (MUST BE LAST AT BOTTOM) -->
+        <div class="sidebar-nav-bottom">
+          <button class="nav-item" data-module="settings" type="button">
+            <span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
+            <span class="nav-label">Advanced Size &amp; AI Settings</span>
+          </button>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- ==================== MAIN APPLICATION SHELL ==================== -->
+    <div class="app-main">
+      <!-- Top Navigation Bar -->
+      <header class="app-topbar">
+        <div class="topbar-left">
+          <button class="icon-btn" id="btnToggleSidebar" type="button" title="Toggle Sidebar" aria-label="Toggle Sidebar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div class="topbar-title-group">
+            <div class="topbar-title" id="topbarModuleTitle">Dashboard</div>
+            <p class="topbar-subtitle" id="topbarModuleSubtitle">Live session overview, quick actions &amp; processing activity</p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="status-pill hide-mobile" id="topbarAiStatus" title="Local On-Device AI Status">
+            <span class="status-dot"></span>
+            <span id="topbarAiStatusText">AI: Model Not Loaded</span>
+          </div>
+          <span class="badge badge-info hide-mobile" id="topbarStudentCount">0 Students</span>
+          <button class="btn btn-outline btn-sm" id="btnClearSession" type="button">Reset Session</button>
+        </div>
+      </header>
+
+      <!-- Workspace Content -->
+      <main class="app-workspace">
+        <nav class="cst-seo-breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="https://computerscienceteacher.in/">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="https://computerscienceteacher.in/digital-tools.html">Digital Tools</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">Student-Photo-Signature-Studio</li>
+          </ol>
+        </nav>
+
+        <!-- ================================================================
+             MODULE 1: DASHBOARD
+             ================================================================ -->
+        <section class="module-screen active" id="module-dashboard" aria-label="Dashboard">
+          <div class="dash-hero">
+            <div>
+              <h1 class="dash-hero-h1">Student Photo &amp; Signature Resize Tool</h1>
+              <p><strong>Student-Photo-Signature-Studio</strong> is a free, 100% browser-based student photograph and signature preparation suite by <strong>Computer Science Teacher</strong> (Digital Teacher Bihar) for Bihar Board Matric (Class 10) and Intermediate (Class 12) registration and examination application forms. Local AI background correction, signature ink cleaning, one-click bulk resizing, validation, and ZIP packaging all run privately inside your browser.</p>
+              <div class="dash-hero-badges">
+                <span class="dash-hero-pill" id="dashActivePresetPill">Photo: 35×30mm (413×354px) • Sign: 35×10mm (413×118px)</span>
+                <span class="dash-hero-pill">100% Local Browser Processing</span>
+                <span class="dash-hero-pill">One-Click Bulk Resize</span>
+              </div>
+            </div>
+            <div class="flex-row">
+              <button class="btn btn-accent btn-lg" data-quick-nav="bulk-processing" type="button">Start Bulk Processing</button>
+              <button class="btn btn-outline btn-lg" style="background:#fff;" data-quick-nav="photo-studio" type="button">Open Photo Studio</button>
+            </div>
+          </div>
+
+          <!-- Dynamic Session KPIs -->
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <span class="kpi-label">Total Students</span>
+              <span class="kpi-value" id="statTotalStudents">0</span>
+              <span class="kpi-sub">Active in browser session</span>
+            </div>
+            <div class="kpi-card kpi-success">
+              <span class="kpi-label">Photos Processed</span>
+              <span class="kpi-value" id="statPhotosProcessed">0</span>
+              <span class="kpi-sub">Ready for export</span>
+            </div>
+            <div class="kpi-card kpi-success">
+              <span class="kpi-label">Signatures Processed</span>
+              <span class="kpi-value" id="statSigsProcessed">0</span>
+              <span class="kpi-sub">Cleaned &amp; sized</span>
+            </div>
+            <div class="kpi-card kpi-accent">
+              <span class="kpi-label">Completed Batches</span>
+              <span class="kpi-value" id="statCompletedBatches">0</span>
+              <span class="kpi-sub">40 / 80 / 120 mode</span>
+            </div>
+            <div class="kpi-card kpi-warning">
+              <span class="kpi-label">Pending Files</span>
+              <span class="kpi-value" id="statPendingFiles">0</span>
+              <span class="kpi-sub">Awaiting processing</span>
+            </div>
+            <div class="kpi-card kpi-danger">
+              <span class="kpi-label">Failed / Review</span>
+              <span class="kpi-value" id="statFailedFiles">0</span>
+              <span class="kpi-sub">Needs review/retry</span>
+            </div>
+          </div>
+
+          <!-- Quick Action Cards -->
+          <div class="quick-actions-grid">
+            <button class="quick-action-card" data-quick-nav="photo-studio" type="button">
+              <div class="qa-icon">📷</div>
+              <div class="qa-title">Open Photo Studio</div>
+              <div class="qa-desc">Crop, center face, run local AI background removal &amp; export JPEG.</div>
+            </button>
+            <button class="quick-action-card qa-accent" data-quick-nav="signature-studio" type="button">
+              <div class="qa-icon">✍️</div>
+              <div class="qa-title">Open Signature Studio</div>
+              <div class="qa-desc">Clean paper shadows, preserve black/blue ink &amp; auto-trim margins.</div>
+            </button>
+            <button class="quick-action-card" data-quick-nav="bulk-processing" type="button">
+              <div class="qa-icon">📦</div>
+              <div class="qa-title">Start Bulk Processing</div>
+              <div class="qa-desc">Choose 40 / 80 / 120 batch size, import Excel/ZIP &amp; One-Click Resize.</div>
+            </button>
+            <button class="quick-action-card" data-quick-nav="student-manager" type="button">
+              <div class="qa-icon">👥</div>
+              <div class="qa-title">Open Student File Manager</div>
+              <div class="qa-desc">Search, edit details, replace individual photos or signatures.</div>
+            </button>
+            <button class="quick-action-card qa-success" data-quick-nav="download-center" type="button">
+              <div class="qa-icon">⬇️</div>
+              <div class="qa-title">Open Download Center</div>
+              <div class="qa-desc">Download approved ZIPs, individual JPEGs, or reports.</div>
+            </button>
+          </div>
+
+          <!-- Recent Activity & Getting Started -->
+          <div class="dash-lower-grid">
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3 class="panel-title">Recent Session Activity</h3>
+                <span class="badge badge-neutral">Live Browser Log</span>
+              </div>
+              <div class="panel-body">
+                <ul class="activity-list" id="dashActivityList"></ul>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3 class="panel-title">Getting Started Guide</h3>
+                <span class="badge badge-info">One-Click Workflow</span>
+              </div>
+              <div class="panel-body">
+                <div class="getting-started-list">
+                  <div class="gs-step">
+                    <div class="gs-num">1</div>
+                    <div class="gs-text">
+                      <h4>Select Batch Size &amp; Upload Files</h4>
+                      <p>In <strong>Bulk Processing</strong>, pick 40, 80, or 120 students, upload Excel/ZIP or multiple photos &amp; signatures, and match student files.</p>
+                    </div>
+                  </div>
+                  <div class="gs-step">
+                    <div class="gs-num">2</div>
+                    <div class="gs-text">
+                      <h4>Click "Resize All Students" or "Resize Selected Students"</h4>
+                      <p>Confirm your saved Advanced Settings once—the studio automatically crops, detects &amp; fixes unsuitable photo backgrounds via local AI, cleans signatures, and resizes every selected student.</p>
+                    </div>
+                  </div>
+                  <div class="gs-step">
+                    <div class="gs-num">3</div>
+                    <div class="gs-text">
+                      <h4>Preview, Approve &amp; Download</h4>
+                      <p>Inspect side-by-side results in <strong>Preview &amp; Validation</strong>, click <strong>Approve All Valid Results</strong>, and download directly or from <strong>Download Center</strong>.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             MODULE 2: PHOTO STUDIO (INDEPENDENT WORKSPACE)
+             ================================================================ -->
+        <section class="module-screen" id="module-photo-studio" aria-label="Photo Studio">
+          <div class="alert-box alert-info mb-16" id="photoLinkedStudentBanner" style="display:none; justify-content:space-between; align-items:center;">
+            <span>Editing linked student: <strong id="photoLinkedStudentName"></strong></span>
+            <button class="btn btn-primary btn-sm" onclick="document.getElementById('btnPhotoSaveStudent').click()" type="button">Save Changes to Student</button>
+          </div>
+
+          <div class="studio-layout">
+            <div class="panel-card">
+              <div class="panel-header"><h3 class="panel-title">1. Upload &amp; Background</h3></div>
+              <div class="panel-body">
+                <div class="dropzone mb-12" id="photoDropzone">
+                  <div class="dropzone-title">Drop Student Photo Here or Click</div>
+                  <p class="dropzone-hint">Supports JPG, JPEG, PNG, WEBP (processed locally)</p>
+                  <input type="file" id="photoFileInput" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" hidden />
+                </div>
+
+                <div class="grid-2 mb-12" style="gap:8px;">
+                  <div class="form-group" style="margin:0;">
+                    <label class="form-label" for="photoQuickStudentId">Student ID</label>
+                    <input class="form-control" id="photoQuickStudentId" type="text" placeholder="e.g. BSEB2026001" />
+                  </div>
+                  <div class="form-group" style="margin:0;">
+                    <label class="form-label" for="photoQuickStudentName">Student Name</label>
+                    <input class="form-control" id="photoQuickStudentName" type="text" placeholder="Student Name" />
+                  </div>
+                </div>
+
+                <div class="ai-status-box">
+                  <div class="form-label" style="margin-bottom:4px;"><span>Local AI Background Removal</span></div>
+                  <div class="text-muted" id="photoAiStatusText" style="margin-bottom:6px;">Model Not Loaded — Downloads once to browser cache on first run.</div>
+                  <div class="progress-track mb-12"><div class="progress-fill" id="photoAiProgressFill"></div></div>
+                  <button class="btn btn-primary" id="btnPhotoAiRemoveBg" style="width:100%;" type="button">AI Remove Background (Local)</button>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Background Fill Option</label>
+                  <div class="bg-options-grid">
+                    <button class="bg-option-btn active" data-photo-bg="white" type="button"><span class="swatch-dot" style="background:#ffffff;"></span> White</button>
+                    <button class="bg-option-btn" data-photo-bg="lightgreen" type="button"><span class="swatch-dot" style="background:#e0f5e9;"></span> Light Green</button>
+                    <button class="bg-option-btn" data-photo-bg="custom" type="button"><span class="swatch-dot" style="background:#dbeafe;"></span> Custom</button>
+                    <button class="bg-option-btn" data-photo-bg="transparent" type="button"><span class="swatch-dot swatch-transparent"></span> Transparent</button>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="photoCustomBgColor">Custom Solid Colour</label>
+                  <input type="color" id="photoCustomBgColor" value="#dbeafe" class="form-control" style="height:36px; padding:3px;" />
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-card studio-stage-card">
+              <div class="panel-header">
+                <h3 class="panel-title">2. Interactive Crop &amp; Positioning Stage</h3>
+                <div class="flex-row">
+                  <button class="btn btn-outline btn-sm" id="btnPhotoAutoCrop" type="button">Auto Center Face</button>
+                  <button class="btn btn-outline btn-sm" id="btnPhotoResetEdit" type="button">Reset</button>
+                </div>
+              </div>
+              <div class="canvas-stage-wrap">
+                <canvas id="photoEditorCanvas" width="413" height="354"></canvas>
+              </div>
+              <div class="panel-body">
+                <div class="grid-2">
+                  <div class="form-group">
+                    <label class="form-label"><span>Zoom</span><span id="photoZoomVal">100%</span></label>
+                    <input type="range" id="photoZoomRange" min="50" max="250" value="100" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label"><span>Rotate</span><span id="photoRotateVal">0°</span></label>
+                    <input type="range" id="photoRotateRange" min="-180" max="180" value="0" />
+                  </div>
+                </div>
+                <div class="flex-between">
+                  <div class="flex-row">
+                    <button class="btn btn-outline btn-sm" id="btnPhotoRotLeft" type="button">↺ -90°</button>
+                    <button class="btn btn-outline btn-sm" id="btnPhotoRotRight" type="button">↻ +90°</button>
+                  </div>
+                  <label style="display:flex; align-items:center; gap:6px; font-size:12.5px; cursor:pointer;">
+                    <input type="checkbox" id="photoToggleGuides" checked /> Show Face Positioning Guides
+                  </label>
+                </div>
+                <p class="text-muted mt-12" style="margin-bottom:0;">Tip: Drag directly on the canvas to reposition. Aspect ratio is strictly locked to prevent distortion.</p>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header"><h3 class="panel-title">3. Comparison &amp; Export</h3></div>
+              <div class="panel-body">
+                <div class="compare-grid mb-16">
+                  <div class="compare-pane">
+                    <div class="compare-pane-label">Original</div>
+                    <img id="photoOriginalPreviewImg" alt="Original student photo preview" />
+                  </div>
+                  <div class="compare-pane">
+                    <div class="compare-pane-label">Processed Output</div>
+                    <img id="photoProcessedPreviewImg" alt="Processed student photo preview" />
+                  </div>
+                </div>
+
+                <ul class="spec-summary-list mb-16">
+                  <li><span>Target Pixels</span><strong id="photoSpecDims">413 × 354 px</strong></li>
+                  <li><span>Physical Size</span><strong id="photoSpecPhysical">35 × 30 mm @ 300 DPI</strong></li>
+                  <li><span>Configured Range</span><strong id="photoSpecRange">10 KB – 50 KB</strong></li>
+                  <li><span>Live File Size</span><strong id="photoLiveSizeKB">—</strong></li>
+                </ul>
+
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                  <button class="btn btn-success btn-lg" id="btnPhotoDownload" type="button">Download Final JPEG</button>
+                  <button class="btn btn-outline" id="btnPhotoSaveStudent" type="button">Save to Student File Manager</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             MODULE 3: SIGNATURE STUDIO (INDEPENDENT WORKSPACE)
+             ================================================================ -->
+        <section class="module-screen" id="module-signature-studio" aria-label="Signature Studio">
+          <div class="alert-box alert-info mb-16" id="sigLinkedStudentBanner" style="display:none; justify-content:space-between; align-items:center;">
+            <span>Editing signature for linked student: <strong id="sigLinkedStudentName"></strong></span>
+            <button class="btn btn-primary btn-sm" onclick="document.getElementById('btnSigSaveStudent').click()" type="button">Save Changes to Student</button>
+          </div>
+
+          <div class="sig-layout">
+            <div class="panel-card">
+              <div class="panel-header"><h3 class="panel-title">1. Upload &amp; Ink Cleaning</h3></div>
+              <div class="panel-body">
+                <div class="dropzone mb-12" id="sigDropzone">
+                  <div class="dropzone-title">Drop Student Signature Here or Click</div>
+                  <p class="dropzone-hint">JPG, JPEG, PNG, WEBP • Black or Blue Ink</p>
+                  <input type="file" id="sigFileInput" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" hidden />
+                </div>
+
+                <div class="grid-2 mb-12" style="gap:8px;">
+                  <div class="form-group" style="margin:0;">
+                    <label class="form-label" for="sigQuickStudentId">Student ID</label>
+                    <input class="form-control" id="sigQuickStudentId" type="text" placeholder="e.g. BSEB2026001" />
+                  </div>
+                  <div class="form-group" style="margin:0;">
+                    <label class="form-label" for="sigQuickStudentName">Student Name</label>
+                    <input class="form-control" id="sigQuickStudentName" type="text" placeholder="Student Name" />
+                  </div>
+                </div>
+
+                <div class="ink-preserve-note">
+                  <strong>Authentic Document Ink Engine:</strong> Removes paper texture &amp; shadows using local adaptive illumination normalization while preserving original black &amp; blue ink strokes. Never redraws or fabricates handwriting.
+                </div>
+
+                <div class="text-muted mb-12" id="sigCleanStatusText">Upload a signature to clean background automatically.</div>
+                <button class="btn btn-primary mb-12" id="btnSigAiClean" style="width:100%;" type="button">Clean Signature Background (Local)</button>
+
+                <div class="toggle-row">
+                  <label for="sigCleanBgCheck">Replace Paper Background with White</label>
+                  <input type="checkbox" id="sigCleanBgCheck" checked />
+                </div>
+                <div class="toggle-row">
+                  <label for="sigPreserveBlueCheck">Preserve Blue &amp; Black Ink Colours</label>
+                  <input type="checkbox" id="sigPreserveBlueCheck" checked />
+                </div>
+                <div class="toggle-row">
+                  <label for="sigAutoMarginCheck">Automatic Margin Detection &amp; Trim</label>
+                  <input type="checkbox" id="sigAutoMarginCheck" checked />
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3 class="panel-title">2. Signature Crop &amp; Ink Controls</h3>
+                <div class="flex-row">
+                  <button class="btn btn-outline btn-sm" id="btnSigAutoTrim" type="button">Auto-Trim Blank Space</button>
+                  <button class="btn btn-outline btn-sm" id="btnSigResetEdit" type="button">Reset</button>
+                </div>
+              </div>
+              <div class="sig-stage-wrap">
+                <canvas id="sigEditorCanvas" width="413" height="118"></canvas>
+                <p class="text-muted mt-12" style="margin-bottom:0;">Drag signature to reposition inside white frame.</p>
+              </div>
+              <div class="panel-body">
+                <div class="grid-2">
+                  <div class="form-group">
+                    <label class="form-label"><span>Shadow Removal</span><span id="sigShadowVal">78%</span></label>
+                    <input type="range" id="sigShadowRange" min="10" max="100" value="78" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label"><span>Ink Darkness</span><span id="sigInkVal">115%</span></label>
+                    <input type="range" id="sigInkRange" min="60" max="200" value="115" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label"><span>Brightness</span><span id="sigBrightVal">0</span></label>
+                    <input type="range" id="sigBrightRange" min="-50" max="50" value="0" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label"><span>Contrast</span><span id="sigContrastVal">12</span></label>
+                    <input type="range" id="sigContrastRange" min="-40" max="80" value="12" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label"><span>Zoom</span><span id="sigZoomVal">100%</span></label>
+                    <input type="range" id="sigZoomRange" min="50" max="220" value="100" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label"><span>Rotate</span><span id="sigRotateVal">0°</span></label>
+                    <input type="range" id="sigRotateRange" min="-45" max="45" value="0" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header"><h3 class="panel-title">3. Comparison &amp; Export</h3></div>
+              <div class="panel-body">
+                <div class="compare-grid mb-16">
+                  <div class="compare-pane sig-compare-pane">
+                    <div class="compare-pane-label">Original</div>
+                    <img id="sigOriginalPreviewImg" alt="Original signature preview" />
+                  </div>
+                  <div class="compare-pane sig-compare-pane">
+                    <div class="compare-pane-label">Cleaned White BG</div>
+                    <img id="sigProcessedPreviewImg" alt="Cleaned signature preview" />
+                  </div>
+                </div>
+
+                <ul class="spec-summary-list mb-16">
+                  <li><span>Target Pixels</span><strong id="sigSpecDims">413 × 118 px</strong></li>
+                  <li><span>Physical Size</span><strong id="sigSpecPhysical">35 × 10 mm @ 300 DPI</strong></li>
+                  <li><span>Configured Range</span><strong id="sigSpecRange">5 KB – 20 KB</strong></li>
+                  <li><span>Live File Size</span><strong id="sigLiveSizeKB">—</strong></li>
+                </ul>
+
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                  <button class="btn btn-success btn-lg" id="btnSigDownload" type="button">Download Final JPEG</button>
+                  <button class="btn btn-outline" id="btnSigSaveStudent" type="button">Save to Student File Manager</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             MODULE 4: BULK PROCESSING (WITH ONE-CLICK RESIZE & LIVE DASHBOARD)
+             ================================================================ -->
+        <section class="module-screen" id="module-bulk-processing" aria-label="Bulk Processing">
+          <!-- Step 1: Mandatory Batch Size Selection -->
+          <div class="panel-card mb-16">
+            <div class="panel-header">
+              <h3 class="panel-title">Step 1: Mandatory Batch Size Selection</h3>
+              <span class="badge badge-warning">Required Before Processing</span>
+            </div>
+            <div class="panel-body">
+              <div class="batch-selector-grid">
+                <button class="batch-size-card" data-batch-size="40" type="button">
+                  <div class="batch-size-num">40 STUDENTS</div>
+                  <div class="batch-size-sub">Standard 1-section classroom batch • Lowest RAM usage</div>
+                </button>
+                <button class="batch-size-card" data-batch-size="80" type="button">
+                  <div class="batch-size-num">80 STUDENTS</div>
+                  <div class="batch-size-sub">Medium school batch • Balanced speed &amp; memory</div>
+                </button>
+                <button class="batch-size-card" data-batch-size="120" type="button">
+                  <div class="batch-size-num">120 STUDENTS</div>
+                  <div class="batch-size-sub">Large school batch • Remaining students auto-split into next batch</div>
+                </button>
+              </div>
+              <div id="bulkBatchDistribution"></div>
+            </div>
+          </div>
+
+          <!-- Step 2: Bulk Upload & Matching -->
+          <div class="panel-card mb-16">
+            <div class="panel-header">
+              <h3 class="panel-title">Step 2: Upload Student Roster, Photos, Signatures or ZIP</h3>
+              <button class="btn btn-outline btn-sm" id="btnDownloadExcelTemplate" type="button">⬇ Download Demo Excel Template (.xlsx)</button>
+            </div>
+            <div class="panel-body">
+              <div class="bulk-upload-grid">
+                <label class="dropzone" for="bulkExcelInput">
+                  <div class="dropzone-title">Excel / CSV Mapping</div>
+                  <p class="dropzone-hint">.xlsx, .xls, .csv roster</p>
+                  <input type="file" id="bulkExcelInput" accept=".xlsx,.xls,.csv" hidden />
+                </label>
+                <label class="dropzone" for="bulkZipInput">
+                  <div class="dropzone-title">Upload ZIP Archive</div>
+                  <p class="dropzone-hint">Auto-extracts Photos, Signs &amp; Excel</p>
+                  <input type="file" id="bulkZipInput" accept=".zip" hidden />
+                </label>
+                <label class="dropzone" for="bulkPhotosInput">
+                  <div class="dropzone-title">Multiple Photographs</div>
+                  <p class="dropzone-hint">Select multiple JPG/PNG/WEBP</p>
+                  <input type="file" id="bulkPhotosInput" accept=".jpg,.jpeg,.png,.webp" multiple hidden />
+                </label>
+                <label class="dropzone" for="bulkSigsInput">
+                  <div class="dropzone-title">Multiple Signatures</div>
+                  <p class="dropzone-hint">Select multiple JPG/PNG/WEBP</p>
+                  <input type="file" id="bulkSigsInput" accept=".jpg,.jpeg,.png,.webp" multiple hidden />
+                </label>
+              </div>
+
+              <!-- Manual Match Confirmation for Uncertain Files -->
+              <div class="mt-16" id="bulkUnmatchedPanel" style="display:none;">
+                <div class="alert-box alert-warning mb-12">
+                  <strong>Manual Confirmation Required:</strong> The following files could not be matched with 100% certainty by Student ID or Excel filename. Assign them manually below (never randomly assigned).
+                </div>
+                <div id="bulkUnmatchedList"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: One-Click Bulk Resize, Live Dashboard & Student List -->
+          <div class="panel-card">
+            <div class="panel-header">
+              <h3 class="panel-title">Step 3: One-Click Automatic Resize, AI Background Correction &amp; Live Queue</h3>
+              <button class="btn btn-outline btn-sm" data-quick-nav="validation" type="button">Open Preview &amp; Validation →</button>
+            </div>
+            <div class="panel-body">
+              <!-- Processing Behavior Options -->
+              <div class="grid-3 mb-16">
+                <div>
+                  <div class="toggle-row">
+                    <label for="bulkAiPhotoBg">Smart AI Photo Background Correction</label>
+                    <input type="checkbox" id="bulkAiPhotoBg" checked />
+                  </div>
+                  <div class="toggle-row">
+                    <label for="bulkAiSigClean">Smart Signature Document Cleaning</label>
+                    <input type="checkbox" id="bulkAiSigClean" checked />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="bulkPhotoBgMode">Target Photo Background</label>
+                  <select class="form-select" id="bulkPhotoBgMode">
+                    <option value="white">White Background (#FFFFFF)</option>
+                    <option value="lightgreen">Light Green Photo Background (#E0F5E9)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="bulkTargetSelect">Files to Process</label>
+                  <select class="form-select" id="bulkTargetSelect">
+                    <option value="both">Both Photographs &amp; Signatures</option>
+                    <option value="photos">Photographs Only</option>
+                    <option value="signatures">Signatures Only</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Live Processing Dashboard KPIs -->
+              <div class="live-dash-grid-7">
+                <div class="live-stat-box"><div class="live-stat-label">Total Students</div><div class="live-stat-val" id="liveTotalStudentsVal">0</div></div>
+                <div class="live-stat-box is-done"><div class="live-stat-label">Photos Done</div><div class="live-stat-val" id="livePhotosDoneVal">0</div></div>
+                <div class="live-stat-box is-done"><div class="live-stat-label">Signs Done</div><div class="live-stat-val" id="liveSigsDoneVal">0</div></div>
+                <div class="live-stat-box is-done"><div class="live-stat-label">Fully Processed</div><div class="live-stat-val" id="liveStudentsDoneVal">0</div></div>
+                <div class="live-stat-box is-warn"><div class="live-stat-label">Pending</div><div class="live-stat-val" id="livePendingVal">0</div></div>
+                <div class="live-stat-box is-err"><div class="live-stat-label">Failed / Review</div><div class="live-stat-val" id="liveFailedVal">0</div></div>
+                <div class="live-stat-box is-info"><div class="live-stat-label">Progress</div><div class="live-stat-val" id="livePctVal">0%</div></div>
+              </div>
+
+              <div class="flex-between mb-12">
+                <strong id="bulkOverallProgressText">Ready for One-Click Automatic Processing</strong>
+                <span class="text-muted" id="bulkCurrentStudentText">Select batch size, upload/match student files, then click Resize All Students.</span>
+              </div>
+              <div class="progress-track mb-16">
+                <div class="progress-fill" id="bulkOverallProgressFill"></div>
+              </div>
+
+              <!-- Queue Secondary Controls -->
+              <div class="flex-row mb-16">
+                <button class="btn btn-outline btn-sm" id="btnBulkPause" type="button" disabled>⏸ Pause</button>
+                <button class="btn btn-outline btn-sm" id="btnBulkResume" type="button" disabled>▶ Resume</button>
+                <button class="btn btn-danger btn-sm" id="btnBulkCancel" type="button" disabled>✕ Cancel</button>
+                <button class="btn btn-outline btn-sm" id="btnBulkProcessPending" type="button" disabled>↻ Process Pending Only</button>
+                <button class="btn btn-accent btn-sm" id="btnBulkRetryFailed" type="button" disabled>↻ Retry Failed / Review</button>
+              </div>
+
+              <!-- PROMINENT MAIN ACTION BAR ABOVE STUDENT RECORDS TABLE -->
+              <div class="bulk-main-action-bar">
+                <div class="flex-row">
+                  <button class="btn btn-outline btn-sm" id="btnBulkSelectAll" type="button">☑ Select All</button>
+                  <button class="btn btn-outline btn-sm" id="btnBulkDeselectAll" type="button">☐ Deselect All</button>
+                  <span class="badge badge-info" id="bulkSelectedCounter">0 of 0 selected</span>
+                </div>
+                <div class="bulk-main-cta-group">
+                  <button class="btn btn-primary btn-lg" id="btnBulkResizeAll" type="button">⚡ Resize All Students</button>
+                  <button class="btn btn-accent btn-lg" id="btnBulkResizeSelected" type="button">✓ Resize Selected Students (0)</button>
+                </div>
+              </div>
+
+              <!-- LIVE BULK STUDENT RECORDS TABLE -->
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th style="width:36px;">Sel</th>
+                      <th>Student ID</th>
+                      <th>Student Name</th>
+                      <th>Batch</th>
+                      <th>Photo</th>
+                      <th>Signature</th>
+                      <th>Photo Status</th>
+                      <th>Signature Status</th>
+                      <th>Overall Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="bulkStudentTbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             MODULE 5: STUDENT FILE MANAGER
+             ================================================================ -->
+        <section class="module-screen" id="module-student-manager" aria-label="Student File Manager">
+          <div class="panel-card">
+            <div class="panel-header">
+              <div class="flex-row">
+                <input class="form-control" id="stuSearchInput" type="search" placeholder="Search by Student ID, Name, Stream..." style="width:260px;" />
+                <select class="form-select" id="stuStatusFilter" style="width:180px;">
+                  <option value="all">All Students</option>
+                  <option value="ready">Ready (Both Processed)</option>
+                  <option value="pending">Pending Files</option>
+                  <option value="failed">Failed Files</option>
+                  <option value="missing">Missing Photo/Sign</option>
+                </select>
+              </div>
+              <div class="flex-row">
+                <button class="btn btn-outline" id="btnStuGoValidation" data-quick-nav="validation" type="button">Preview &amp; Validation →</button>
+                <button class="btn btn-primary" id="btnAddStudent" type="button">+ Add Student</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th style="width:36px;"><input type="checkbox" id="stuSelectAllCb" checked /></th>
+                    <th>Student ID</th>
+                    <th>Student Name</th>
+                    <th>Stream</th>
+                    <th>Photo Preview</th>
+                    <th>Signature Preview</th>
+                    <th>Photo Status</th>
+                    <th>Signature Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="studentManagerTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             MODULE 6: PREVIEW & VALIDATION (WITH APPROVAL & DIRECT DOWNLOAD)
+             ================================================================ -->
+        <section class="module-screen" id="module-validation" aria-label="Preview and Validation">
+          <!-- ONE-CLICK BULK AUTOMATION BAR ON PREVIEW & VALIDATION -->
+          <div class="auto-process-top-bar">
+            <div>
+              <h3>One-Click Bulk Automation</h3>
+              <p>Automatically process photos &amp; signatures for <strong>ALL students</strong> in the current bulk list in one go—applying Advanced Settings, smart AI photo background correction, signature ink cleaning, and final validation (skipping already-compliant files).</p>
+              <div id="valAutoProgressText" style="margin-top:6px; font-size:12.5px; font-weight:700; color:#fef08a; display:none;"></div>
+            </div>
+            <div class="flex-row" style="gap:10px;">
+              <button class="btn-auto-process-hero" id="btnValAutoProcessAll" type="button" disabled>⚡ Auto Process All Students</button>
+              <button class="btn-auto-process-hero" id="btnValAutoReprocessAll" type="button" style="background:#ffffff; color:#0f172a; border-color:#fda638;" disabled>⚡ Auto Reprocess All Students</button>
+              <button class="btn-auto-process-hero" id="btnValGoToDownload" data-quick-nav="download-center" type="button" style="display:none; background:#16a34a; color:#ffffff; border-color:#86efac;">⬇ Go to Download Page →</button>
+            </div>
+          </div>
+          <div class="alert-box alert-warning mb-16">
+            <span><strong>Important Technical Notice:</strong> This module verifies your configured dimensions, aspect ratio, JPEG format, KB limits, background analysis, duplicate Student IDs, and missing/failed files. Technical validation does <strong>not</strong> guarantee official BSEB portal approval—always verify current board instructions before final submission.</span>
+          </div>
+
+          <!-- Top Final Approval & Direct Download Bar -->
+          <div class="approval-action-bar">
+            <div class="flex-row">
+              <button class="btn btn-success" id="btnValApproveAllValid" type="button">✓ Approve All Valid Results</button>
+              <button class="btn btn-outline" id="btnValApproveSelected" type="button">✓ Approve Selected Students</button>
+            </div>
+            <div class="flex-row">
+              <button class="btn btn-primary" id="btnValDownloadApproved" type="button" disabled>⬇ Download All Approved (0)</button>
+              <button class="btn btn-accent" id="btnValDownloadSelected" type="button" disabled>⬇ Download Selected Approved (0)</button>
+              <button class="btn btn-outline btn-sm" data-quick-nav="download-center" type="button">Download Center →</button>
+            </div>
+          </div>
+
+          <div class="validation-summary-bar">
+            <div class="kpi-card"><span class="kpi-label">Total Checked</span><span class="kpi-value" id="valStatTotal">0</span></div>
+            <div class="kpi-card kpi-success"><span class="kpi-label">Valid Results</span><span class="kpi-value" id="valStatValid">0</span></div>
+            <div class="kpi-card"><span class="kpi-label">Approved</span><span class="kpi-value" id="valStatApproved">0</span></div>
+            <div class="kpi-card kpi-danger"><span class="kpi-label">Issues / Review</span><span class="kpi-value" id="valStatErrors">0</span></div>
+            <div class="kpi-card kpi-warning"><span class="kpi-label">Unmatched Files</span><span class="kpi-value" id="valStatUnmatched">0</span></div>
+          </div>
+
+          <div class="flex-between mb-16">
+            <div class="flex-row">
+              <select class="form-select" id="valFilterSelect" style="width:220px;">
+                <option value="all">Show All Students</option>
+                <option value="errors">Show Issues &amp; Review Only</option>
+                <option value="valid">Show Valid Only</option>
+                <option value="approved">Show Approved Only</option>
+                <option value="unapproved">Show Unapproved Only</option>
+              </select>
+              <span class="text-muted">Click any image thumbnail to open larger preview.</span>
+            </div>
+            <button class="btn btn-outline" id="btnRevalidateAll" type="button">↻ Re-Run Validation</button>
+          </div>
+
+          <div id="validationCardsList" style="display:flex; flex-direction:column; gap:12px;"></div>
+        </section>
+
+        <!-- ================================================================
+             MODULE 7: DOWNLOAD CENTER
+             ================================================================ -->
+        <section class="module-screen" id="module-download-center" aria-label="Download Center">
+          <div class="panel-card mb-16">
+            <div class="panel-header">
+              <h3 class="panel-title">Bulk ZIP Packages &amp; Reports (Generated Locally via JSZip — Zero Reprocessing)</h3>
+            </div>
+            <div class="panel-body">
+              <p class="text-muted mb-12">ZIP Structure: <code>PHOTOS/</code>, <code>SIGNATURES/</code>, <code>REPORT/</code> • Naming: <code>STUDENTID_STUDENTNAME_PHOTO.jpg</code> &amp; <code>STUDENTID_STUDENTNAME_SIGNATURE.jpg</code> (automatic duplicate protection).</p>
+              <div class="flex-row mb-16">
+                <button class="btn btn-success btn-lg" id="btnDlApprovedZip" type="button" disabled>✓ Download Approved Students ZIP (0)</button>
+                <button class="btn btn-primary btn-lg" id="btnDlCombinedZip" type="button">⬇ Download Combined ZIP (All Ready)</button>
+                <button class="btn btn-outline" id="btnDlProcessingReport" type="button">📄 Processing Report (.csv)</button>
+                <button class="btn btn-outline" id="btnDlFailedReport" type="button">⚠️ Failed / Review Report (.csv)</button>
+              </div>
+              <h4 style="margin:0 0 10px; font-size:13.5px;">Batch-Wise ZIP Downloads</h4>
+              <div class="download-batch-grid" id="dlBatchCardsGrid"></div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-header">
+              <h3 class="panel-title">Individual Student Downloads</h3>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Student ID</th>
+                    <th>Student Name</th>
+                    <th>Approval</th>
+                    <th>Photo Ready</th>
+                    <th>Signature Ready</th>
+                    <th>Download</th>
+                  </tr>
+                </thead>
+                <tbody id="dlIndividualTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             MODULE 8: ADVANCED SIZE & AI SETTINGS (LAST SIDEBAR ITEM)
+             ================================================================ -->
+        <section class="module-screen" id="module-settings" aria-label="Advanced Size and AI Settings">
+          <div class="alert-box alert-info mb-16">
+            <span><strong>Preset Note:</strong> Initial values (Photo 35×30mm @ 300 DPI; Signature 35×10mm @ 300 DPI) are editable starting presets—not a guarantee of current official BSEB specifications. Preferences are stored in <code>localStorage</code>; student photos and signatures are never stored permanently.</span>
+          </div>
+
+          <div class="settings-grid mb-16">
+            <div class="panel-card">
+              <div class="panel-header"><h3 class="panel-title">Photo Dimension &amp; File Settings</h3></div>
+              <div class="panel-body">
+                <div class="grid-3">
+                  <div class="form-group">
+                    <label class="form-label" for="setPhotoWidthMm">Width (mm)</label>
+                    <input class="form-control" id="setPhotoWidthMm" type="number" step="0.5" min="10" max="150" value="35" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setPhotoHeightMm">Height (mm)</label>
+                    <input class="form-control" id="setPhotoHeightMm" type="number" step="0.5" min="10" max="150" value="30" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setPhotoDpi">DPI</label>
+                    <input class="form-control" id="setPhotoDpi" type="number" step="10" min="72" max="600" value="300" />
+                  </div>
+                </div>
+                <div class="grid-3">
+                  <div class="form-group">
+                    <label class="form-label" for="setPhotoMinKB">Min Size (KB)</label>
+                    <input class="form-control" id="setPhotoMinKB" type="number" min="1" max="500" value="10" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setPhotoMaxKB">Max Size (KB)</label>
+                    <input class="form-control" id="setPhotoMaxKB" type="number" min="5" max="2000" value="50" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setPhotoQuality">JPEG Quality (%)</label>
+                    <input class="form-control" id="setPhotoQuality" type="number" min="30" max="100" value="90" />
+                  </div>
+                </div>
+                <div class="grid-3">
+                  <div class="form-group">
+                    <label class="form-label" for="setPhotoFormat">Output Format</label>
+                    <select class="form-select" id="setPhotoFormat">
+                      <option value="image/jpeg">JPG / JPEG</option>
+                      <option value="image/png">PNG</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setPhotoBgMode">Default Background</label>
+                    <select class="form-select" id="setPhotoBgMode">
+                      <option value="white">White (#FFFFFF)</option>
+                      <option value="lightgreen">Light Green (#E0F5E9)</option>
+                      <option value="custom">Custom Colour</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setPhotoBgColor">BG Colour</label>
+                    <input class="form-control" id="setPhotoBgColor" type="color" value="#ffffff" style="height:38px; padding:3px;" />
+                  </div>
+                </div>
+                <div class="pixel-calc-box" id="photoPixelCalcOut">Calculated Output: 413 × 354 px</div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header"><h3 class="panel-title">Signature Dimension &amp; File Settings</h3></div>
+              <div class="panel-body">
+                <div class="grid-3">
+                  <div class="form-group">
+                    <label class="form-label" for="setSigWidthMm">Width (mm)</label>
+                    <input class="form-control" id="setSigWidthMm" type="number" step="0.5" min="10" max="150" value="35" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setSigHeightMm">Height (mm)</label>
+                    <input class="form-control" id="setSigHeightMm" type="number" step="0.5" min="5" max="100" value="10" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setSigDpi">DPI</label>
+                    <input class="form-control" id="setSigDpi" type="number" step="10" min="72" max="600" value="300" />
+                  </div>
+                </div>
+                <div class="grid-3">
+                  <div class="form-group">
+                    <label class="form-label" for="setSigMinKB">Min Size (KB)</label>
+                    <input class="form-control" id="setSigMinKB" type="number" min="1" max="200" value="5" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setSigMaxKB">Max Size (KB)</label>
+                    <input class="form-control" id="setSigMaxKB" type="number" min="5" max="1000" value="20" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setSigQuality">JPEG Quality (%)</label>
+                    <input class="form-control" id="setSigQuality" type="number" min="30" max="100" value="90" />
+                  </div>
+                </div>
+                <div class="grid-2">
+                  <div class="form-group">
+                    <label class="form-label" for="setSigFormat">Output Format</label>
+                    <select class="form-select" id="setSigFormat">
+                      <option value="image/jpeg">JPG / JPEG</option>
+                      <option value="image/png">PNG</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="setSigBgColor">Background Colour</label>
+                    <input class="form-control" id="setSigBgColor" type="color" value="#ffffff" style="height:38px; padding:3px;" />
+                  </div>
+                </div>
+                <div class="pixel-calc-box" id="sigPixelCalcOut">Calculated Output: 413 × 118 px</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card mb-16">
+            <div class="panel-header"><h3 class="panel-title">Local Browser AI Engine &amp; Model Cache</h3></div>
+            <div class="panel-body">
+              <div class="grid-2">
+                <div>
+                  <div class="toggle-row">
+                    <label for="setAiEnabled">Enable Local Browser AI Background Removal</label>
+                    <input type="checkbox" id="setAiEnabled" checked />
+                  </div>
+                  <div class="toggle-row">
+                    <label for="setAiMemoryFriendly">Memory-Friendly Mode (Recommended for Bulk Batches)</label>
+                    <input type="checkbox" id="setAiMemoryFriendly" checked />
+                  </div>
+                  <div class="grid-2 mt-12">
+                    <div class="form-group">
+                      <label class="form-label" for="setAiModelPreset">Portrait Segmentation Model</label>
+                      <select class="form-select" id="setAiModelPreset">
+                        <option value="fast">MODNet Portrait (~25 MB, Fast &amp; Memory-Friendly)</option>
+                        <option value="high">RMBG-1.4 (~44 MB, High Hair/Edge Detail)</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="setAiQuality">Processing Quality</label>
+                      <select class="form-select" id="setAiQuality">
+                        <option value="fast">Fast</option>
+                        <option value="balanced" selected>Balanced</option>
+                        <option value="high">High</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <ul class="spec-summary-list mb-12">
+                    <li><span>Model Status</span><strong id="settingsAiModelStatus">Model Not Loaded</strong></li>
+                    <li><span>Download Status</span><strong id="settingsAiDownloadStatus">Downloads once on first use</strong></li>
+                    <li><span>Hardware Runtime</span><strong id="settingsAiDeviceStatus">Detecting...</strong></li>
+                  </ul>
+                  <div class="flex-row">
+                    <button class="btn btn-primary btn-sm" id="btnPreloadAiModel" type="button">⬇ Preload / Verify AI Model</button>
+                    <button class="btn btn-outline btn-sm" id="btnClearAiCache" type="button">🗑 Clear Cached Models</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex-row">
+            <button class="btn btn-success btn-lg" id="btnSaveSettings" type="button">Save Settings</button>
+            <button class="btn btn-primary btn-lg" id="btnApplySettings" type="button">Apply Settings (Session Only)</button>
+            <button class="btn btn-outline btn-lg" id="btnResetSettings" type="button">Reset to Default</button>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SEO INFORMATIONAL GUIDE, FAQ & INTERNAL LINKS (ALWAYS CRAWLABLE)
+             ================================================================ -->
+        <article class="cst-seo-article" id="studentPhotoSignatureGuide" aria-label="Guide to Student-Photo-Signature-Studio">
+          <div class="cst-seo-disclaimer" role="note">
+            <strong>Disclaimer:</strong> <strong>Student-Photo-Signature-Studio</strong> is an independent educational utility created by <a href="https://computerscienceteacher.in/">Computer Science Teacher</a> (Digital Teacher Bihar). This website is <strong>not</strong> an official Bihar School Examination Board (BSEB) or Bihar Government portal and is not affiliated with or endorsed by BSEB. Editable presets in <em>Advanced Size &amp; AI Settings</em> are starting conveniences only—always verify the latest official BSEB registration or examination notification before final portal upload.
+          </div>
+
+          <section class="cst-seo-section">
+            <h2>Prepare Photo and Signature for Bihar Board Registration</h2>
+            <p>
+              Preparing clean, properly sized photographs and signatures is essential for Bihar Board online registration and examination form submission. Whether you are an individual student preparing your own form or a school computer operator handling dozens of records, <strong>Student-Photo-Signature-Studio</strong> works directly inside your browser—with zero server uploads and complete student data privacy.
+            </p>
+            <p>
+              बिहार बोर्ड मैट्रिक (10वीं) और इंटर (12वीं) के छात्रों, शिक्षकों और विद्यालयों के लिए <strong>बिहार बोर्ड फोटो सिग्नेचर रिसाइज</strong> (Bihar Board Photo Signature Resize) अब बिना किसी बाहरी सर्वर पर फोटो अपलोड किए अपने ही ब्राउज़र में करना आसान है। इस <strong>Bihar Board Photo Signature Maker</strong> की मदद से आप एक छात्र या एक साथ 40, 80 या 120 छात्रों की फोटो और सिग्नेचर फाइलें तैयार कर सकते हैं।
+            </p>
+            <div class="cst-seo-grid-2">
+              <div class="cst-seo-card">
+                <h3>Individual Student Photo &amp; Signature Preparation</h3>
+                <p>Use <strong>Photo Studio</strong> to crop, center the student's face, clean cluttered backgrounds using local on-device AI, and export JPEG or PNG images. Use <strong>Signature Studio</strong> to remove paper shadows, preserve natural black or blue ink, auto-trim extra borders, and resize signatures cleanly.</p>
+              </div>
+              <div class="cst-seo-card">
+                <h3>School &amp; Teacher Bulk Preparation</h3>
+                <p>Schools and teachers can use <strong>Bulk Processing</strong> to import an Excel/CSV student roster or ZIP archive, auto-match files by Student ID, resize batches of 40, 80, or 120 students in one click, verify outputs in <strong>Preview &amp; Validation</strong>, and export organised ZIP packages from the <strong>Download Center</strong>.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="cst-seo-section">
+            <h2>BSEB Matric (Class 10) Registration Photo &amp; Signature</h2>
+            <p>
+              During <strong>BSEB Matric Registration</strong> (मैट्रिक रजिस्ट्रेशन), schools collect recent passport-style colour photographs and clear signatures from Class 9/10 students before uploading records to the secondary registration portal. Blurry scans, uneven lighting, dark paper shadows on signatures, or oversized files frequently cause upload errors or dummy registration card mismatches.
+            </p>
+            <p>
+              With <strong>Student-Photo-Signature-Studio</strong>, students and school staff searching for <em>BSEB Matric Registration Photo</em>, <em>Bihar Board 10th Photo Signature</em>, <em>Matric Registration Signature Resize</em>, or <em>मैट्रिक रजिस्ट्रेशन फोटो साइज</em> (10वीं रजिस्ट्रेशन फोटो बनाएं) can configure the exact width, height, DPI, and KB range specified in the active official BSEB Matric notification inside <strong>Advanced Size &amp; AI Settings</strong>, then resize individual or full-class files consistently.
+            </p>
+          </section>
+
+          <section class="cst-seo-section">
+            <h2>BSEB Intermediate (Class 12) Registration Photo &amp; Signature</h2>
+            <p>
+              For Science, Arts, Commerce, and Vocational students completing <strong>BSEB Intermediate Registration</strong> (इंटर रजिस्ट्रेशन), +2 schools and colleges process large batches of photographs and signatures across streams. <strong>Student-Photo-Signature-Studio</strong> supports stream and class metadata in Excel/CSV uploads, making <em>BSEB Inter Registration Photo</em>, <em>Bihar Board 12th Photo Signature</em>, <em>Inter Registration Signature Resize</em>, and <em>इंटर रजिस्ट्रेशन फोटो सिग्नेचर</em> (12वीं रजिस्ट्रेशन फोटो बनाएं) fast and organised.
+            </p>
+            <p>
+              Uncertain photo backgrounds are automatically flagged as <strong>Needs Review</strong> rather than blindly altered, and student faces or handwriting are never redrawn or fabricated—helping schools maintain authentic, legible student records before portal upload.
+            </p>
+          </section>
+
+          <section class="cst-seo-section">
+            <h2>Photo and Signature for Matric &amp; Inter Application Forms</h2>
+            <p>
+              Beyond registration, students and schools also prepare files for <strong>BSEB Matric Application Form Photo</strong>, <strong>BSEB Intermediate Application Form Photo</strong>, dummy card corrections, and supplementary or compartment forms. Because portal guidelines can change across academic sessions, <strong>Student-Photo-Signature-Studio</strong> keeps all dimensions, DPI, KB limits, JPEG quality, and background colour controls editable in <strong>Advanced Size &amp; AI Settings</strong> for any <em>Bihar Board Exam Form Photo Resize</em> (बिहार बोर्ड फोटो सिग्नेचर ऑनलाइन) requirement.
+            </p>
+            <ul class="cst-seo-checklist">
+              <li><strong>BSEB Matric (10th) Registration:</strong> Prepare individual or class-wide Class 10 student photos and signatures locally.</li>
+              <li><strong>BSEB Intermediate (12th) Registration:</strong> Organise Science, Arts, and Commerce Class 12 student files in 40 / 80 / 120 batches.</li>
+              <li><strong>Matric &amp; Inter Examination Application Forms:</strong> Resize and validate JPEG files to match current official form instructions.</li>
+              <li><strong>100% Browser-Side Privacy:</strong> Student photos and signatures never leave your device.</li>
+            </ul>
+          </section>
+
+          <section class="cst-seo-section">
+            <h2>How to Use Student-Photo-Signature-Studio</h2>
+            <ol class="cst-seo-steps">
+              <li><strong>Configure Output Settings:</strong> Open <em>Advanced Size &amp; AI Settings</em> at the bottom of the left sidebar and enter the width, height, DPI, KB range, background colour, and format required by the latest official BSEB notice. Click <em>Save Settings</em>.</li>
+              <li><strong>Choose Individual or Bulk Mode:</strong> Use <em>Photo Studio</em> or <em>Signature Studio</em> for a single student, or open <em>Bulk Processing</em> to select a batch size (40, 80, or 120 students) and upload an Excel/CSV sheet, ZIP archive, or multiple photos and signatures.</li>
+              <li><strong>Process &amp; Clean Locally:</strong> Crop and clean photo backgrounds using local on-device AI, and remove paper shadows from signatures while keeping natural black or blue ink crisp.</li>
+              <li><strong>Preview, Validate &amp; Approve:</strong> Open <em>Preview &amp; Validation</em> to inspect every student's photo and signature side-by-side, verify dimensions, KB limits, and duplicate Student IDs, and click <em>Approve All Valid Results</em>.</li>
+              <li><strong>Download Ready Files:</strong> Download individual JPEGs immediately or open the <em>Download Center</em> to export batch-wise ZIPs, a combined approved ZIP (organised into <code>PHOTOS/</code>, <code>SIGNATURES/</code>, and <code>REPORT/</code>), and CSV reports.</li>
+            </ol>
+          </section>
+
+          <section class="cst-seo-section" id="faqSection">
+            <h2>Frequently Asked Questions</h2>
+            <div class="cst-seo-faq-list">
+              <details class="cst-seo-faq-item" open>
+                <summary>1. How can I resize a photo for BSEB Matric Registration?</summary>
+                <p>Open <strong>Photo Studio</strong> in <strong>Student-Photo-Signature-Studio</strong>, upload the student's photograph, check or edit the dimensions, DPI, and KB limits in <em>Advanced Size &amp; AI Settings</em> according to the latest official BSEB Matric notification, adjust crop or local AI background correction if needed, and download the resized JPEG.</p>
+              </details>
+              <details class="cst-seo-faq-item">
+                <summary>2. How can I resize a signature for Bihar Board Inter Registration?</summary>
+                <p>Open <strong>Signature Studio</strong>, upload a clear scan or photo of the student's signature on plain white paper, apply the built-in paper shadow cleaning and auto-margin crop to preserve natural ink, confirm your size and KB settings in <em>Advanced Size &amp; AI Settings</em>, and download the prepared signature file.</p>
+              </details>
+              <details class="cst-seo-faq-item">
+                <summary>3. Can I prepare photos for both Matric and Inter forms?</summary>
+                <p>Yes. <strong>Student-Photo-Signature-Studio</strong> works for both Bihar Board Matric (Class 10) and Intermediate (Class 12) registration and examination application forms. All dimension, DPI, KB, background colour, and format settings are editable so you can match current board guidelines.</p>
+              </details>
+              <details class="cst-seo-faq-item">
+                <summary>4. Can I process multiple students' photos together?</summary>
+                <p>Yes. In <strong>Bulk Processing</strong>, you can pick a batch size of 40, 80, or 120 students, upload an Excel/CSV student roster or ZIP archive of photos and signatures, auto-match files by Student ID, run one-click bulk resizing, review every output in <em>Preview &amp; Validation</em>, and export batch-wise or combined ZIP packages.</p>
+              </details>
+              <details class="cst-seo-faq-item">
+                <summary>5. Is Student-Photo-Signature-Studio free to use?</summary>
+                <p>Yes. <strong>Student-Photo-Signature-Studio</strong> is free to use on <strong>Computer Science Teacher</strong> (Digital Teacher Bihar) with no registration, no login, and no watermarks. All processing runs privately inside your browser.</p>
+              </details>
+              <details class="cst-seo-faq-item">
+                <summary>6. Can I download the prepared student photos and signatures?</summary>
+                <p>Yes. You can download individual resized photos and signatures from Photo Studio, Signature Studio, or the <strong>Download Center</strong>, or export approved and batch-wise ZIP files containing organised <code>PHOTOS/</code>, <code>SIGNATURES/</code>, and <code>REPORT/</code> folders plus CSV processing reports.</p>
+              </details>
+            </div>
+          </section>
+
+          <section class="cst-seo-section cst-seo-links-section" aria-label="Related Tools and Resources on Computer Science Teacher">
+            <h2>Related Student &amp; School Tools on Computer Science Teacher</h2>
+            <p>Explore more free browser-based school utilities, Bihar education notices, and downloadable forms on <strong>Computer Science Teacher</strong> (Digital Teacher Bihar):</p>
+            <div class="cst-seo-links-grid">
+              <a class="cst-seo-link-card" href="https://computerscienceteacher.in/noticeboard.html">
+                <strong>Notice Board</strong>
+                <span>Latest Bihar education circulars, Matric &amp; Inter registration updates, and school notices.</span>
+              </a>
+              <a class="cst-seo-link-card" href="https://computerscienceteacher.in/download.html">
+                <strong>Download Center</strong>
+                <span>Downloadable forms, school formats, syllabus files, and educational PDFs.</span>
+              </a>
+              <a class="cst-seo-link-card" href="https://computerscienceteacher.in/school-id-card/">
+                <strong>Student ID Card Pro</strong>
+                <span>Create and bulk print CR80 student &amp; teacher school ID cards from Excel with offline QR codes.</span>
+              </a>
+              <a class="cst-seo-link-card" href="https://computerscienceteacher.in/school-certificate/">
+                <strong>Student Certificate Pro</strong>
+                <span>Generate bulk print-ready A4 English &amp; Hindi student certificates from Excel/CSV.</span>
+              </a>
+              <a class="cst-seo-link-card" href="https://computerscienceteacher.in/school-marksheet/">
+                <strong>Student Marksheet Pro</strong>
+                <span>Prepare automated bulk A4 school marksheets and Hindi Ank-Patra report cards.</span>
+              </a>
+              <a class="cst-seo-link-card" href="https://computerscienceteacher.in/digital-tools.html">
+                <strong>All Digital Tools</strong>
+                <span>Browse all online utilities for Bihar students, teachers, and school administrators.</span>
+              </a>
+              <a class="cst-seo-link-card" href="https://computerscienceteacher.in/image-tool.html">
+                <strong>Quick Image Resizer</strong>
+                <span>Fast single-image KB reducer, pixel resizer, and KB increaser toolkit.</span>
+              </a>
+              <a class="cst-seo-link-card" href="https://computerscienceteacher.in/importantlink.html">
+                <strong>Important Links</strong>
+                <span>Curated directory of essential Bihar education, teacher, and student portals.</span>
+              </a>
+            </div>
+          </section>
+        </article>
+      </main>
+
+      <!-- ==================== FOOTER WITH HINDI PRIVACY NOTICE ==================== -->
+      <footer class="app-footer">
+        <div class="footer-privacy-hindi">
+          <span>🔒</span>
+          <span>आपके सभी फोटो, हस्ताक्षर और विद्यार्थी संबंधी फाइलें आपके अपने ब्राउज़र में प्रोसेस होती हैं। कोई भी विद्यार्थी फाइल हमारे सर्वर पर अपलोड नहीं की जाती।</span>
+        </div>
+        <div class="footer-meta">
+          <div>
+            <strong>Student-Photo-Signature-Studio</strong> • Powered by <strong>Computer Science Teacher</strong> (Digital Teacher Bihar) • <span>Independent educational utility — not affiliated with BSEB or Bihar Government.</span>
+          </div>
+          <div>
+            Website: <a href="https://computerscienceteacher.in/" target="_blank" rel="noopener noreferrer">https://computerscienceteacher.in/</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Add/Edit Student Modal -->
+  <div class="modal-backdrop" id="studentModalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="studentModalTitle">Add New Student</h3>
+        <button class="icon-btn" id="btnCloseStudentModal" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="form-label" for="modalStuId">Student ID *</label>
+            <input class="form-control" id="modalStuId" type="text" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="modalStuName">Student Name *</label>
+            <input class="form-control" id="modalStuName" type="text" required />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="form-label" for="modalStuStream">Stream</label>
+            <input class="form-control" id="modalStuStream" type="text" placeholder="Science / Arts / Commerce" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="modalStuClass">Class</label>
+            <input class="form-control" id="modalStuClass" type="text" placeholder="10th / 12th" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="modalStuPhotoFile">Upload / Replace Photograph (Optional)</label>
+          <input class="form-control" id="modalStuPhotoFile" type="file" accept=".jpg,.jpeg,.png,.webp" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="modalStuSigFile">Upload / Replace Signature (Optional)</label>
+          <input class="form-control" id="modalStuSigFile" type="file" accept=".jpg,.jpeg,.png,.webp" />
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" id="btnCancelStudentModal" type="button">Cancel</button>
+        <button class="btn btn-primary" id="btnSaveStudentModal" type="button">Save Student</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Processing Summary Confirmation Modal -->
+  <div class="modal-backdrop" id="bulkConfirmModalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Confirm Automatic Bulk Processing</h3>
+        <button class="icon-btn" id="btnCloseConfirmModal" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="text-muted" style="margin-top:0;">Processing will run 100% locally in your browser using your saved Advanced Settings. Existing suitable backgrounds are retained; unsuitable photo backgrounds are corrected via local AI and uncertain results are marked <strong>Needs Review</strong>.</p>
+        <table class="summary-spec-table">
+          <tbody id="bulkConfirmSummaryTbody"></tbody>
+        </table>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" id="btnCancelConfirmModal" type="button">Cancel</button>
+        <button class="btn btn-success btn-lg" id="btnConfirmStartProcessing" type="button">▶ Start Automatic Processing</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Size Image Lightbox Modal -->
+  <div class="modal-backdrop" id="imageLightboxBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog lightbox-dialog">
+      <div class="modal-header">
+        <h3 id="lightboxTitle">Image Preview</h3>
+        <button class="icon-btn" id="btnCloseLightbox" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="lightbox-img-wrap">
+          <img id="lightboxImg" alt="Full-size student photograph or signature preview in Student-Photo-Signature-Studio" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Local Bundled Libraries -->
+  <script src="libs/jszip.min.js"></script>
+  <script src="libs/xlsx.full.min.js"></script>
+
+  <!-- Modular Application Scripts -->
+  <script src="js/settings.js"></script>
+  <script src="js/image-processor.js"></script>
+  <script src="js/ai-engine.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/photo-studio.js"></script>
+  <script src="js/signature-studio.js"></script>
+  <script src="js/bulk-processing.js"></script>
+  <script src="js/student-manager.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/download-manager.js"></script>
+</body>
+</html>
