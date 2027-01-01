@@ -75,6 +75,68 @@
           "item": "https://computerscienceteacher.in/importantlink.html"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://computerscienceteacher.in/importantlink.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the Computer Science Teacher Important Links page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Important Links page on Computer Science Teacher (Digital Teacher Bihar) is a curated directory of frequently used official portals and utility links for Bihar school teachers, principals, and students. Computer Science Teacher is an independent educational resource platform and is not officially affiliated with any government department or board."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What types of Bihar school and teacher portals are available on this page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This page brings together direct links to Bihar Education Department and school administration portals, BSEB Matric and Intermediate examination and registration portals, teacher service portals, student scholarship and admission portals, ICT Lab tracking, and helpful tools like the Bihar Teacher Assets & Liabilities Online Form and Salary Calculator."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can Bihar government teachers access e-Shikshakosh, Bihar FRS, UDISE+, HRMS, and NPS portals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bihar government teachers and school heads can open direct links to e-Shikshakosh, Bihar FRS Attendance Portal, UDISE+, HRMS Bihar, National Pension Portal (NPS), PRASHAST Teacher Registration, iGOT Karmayogi AI Course for Teachers, Tracker (ICT Lab), SHVR School Self Rating, Secondary and Senior Secondary Teacher Directories, and Constituency Portals right on this page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are BSEB Matric and Intermediate registration, admit card, and examination portals listed here?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. This page lists direct official links for BSEB Matric and Intermediate Registration portals, Application Form portals, Dummy Registration Card and Dummy Admit Card download and correction, Matric and Inter Theory and Practical Admit Cards, Compartmental Form portals, and Copy Evaluation Appointment Letters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which student scholarship, admission, and learning portals can be accessed from this page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Students and schools can access direct links to OFSS BSEB 11th Admission Portal, Post Matric Scholarship (PMS) Bihar Portal, Inspire Award Student Registration, Pariksha Par Charcha, Eco Club Portal, Vidyanjali, E-LOTS, Vidyabodh, Mashaal Sports Portal, Nasha Mukt Vidyalay, and Bihar Live Classes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I quickly find and open a specific portal or check active dates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the search bar at the top of the Important Links page to filter cards by typing keywords such as FRS, UDISE, OFSS, e-Shikshakosh, HRMS, Admit Card, or Registration, then click any portal title to open it in a new tab. Time-bound portals also display automatic Active, Upcoming, or Expired status badges with start and end dates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the listed links free to access, and how can I report a broken or outdated link?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, all links listed on the Important Links page are completely free to access. Since official government and board portals occasionally update their web addresses, you can report any broken or outdated link through our Contact page or by emailing info@computerscienceteacher.in."
+          }
+        }
+      ]
     }
   ]
 }
@@ -238,7 +300,9 @@ font-weight:bold;
 				<div class="row justify-content-center mb-5 pb-2">
           <div class="col-md-8 text-center heading-section ftco-animate">
             <h2 class="mb-4"><span>Important</span>  Links</h2>
-            <p>Most Important Website Links: This is mostly used for school works.</p>
+            <p>Important Links provides quick access to essential educational websites, Bihar Government teacher portals, student services, and school-related resources.
+
+Simplify your daily teaching and school-related tasks with carefully organised links for Bihar teachers, students, and educational institutions.</p>
           </div>
 				</div>
 				
@@ -1033,6 +1097,144 @@ card.style.display = text.includes(filter) ? "" : "none";
 </script> 
 
 		
+
+    <!-- ==================== IMPORTANT LINKS FAQ SECTION ==================== -->
+    <style>
+      #cstImportantFaq {
+        padding: 48px 0 60px;
+        background: #f8fafc;
+        border-top: 1px solid #e6ecf5;
+      }
+      #cstImportantFaq .cst-imp-faq-heading {
+        margin-bottom: 28px;
+      }
+      #cstImportantFaq .cst-imp-faq-heading h2 {
+        font-size: 30px;
+        font-weight: 700;
+        color: #1a202c;
+        margin-bottom: 8px;
+      }
+      #cstImportantFaq .cst-imp-faq-heading h2 span {
+        color: #1eaaf1;
+      }
+      #cstImportantFaq .cst-imp-faq-heading p {
+        color: #555;
+        font-size: 15px;
+        margin-bottom: 0;
+      }
+      #cstImportantFaq .cst-imp-faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      #cstImportantFaq .cst-imp-faq-item {
+        background: #ffffff;
+        border: 1px solid #dce6f5;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(15, 36, 80, 0.04);
+        overflow: hidden;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      }
+      #cstImportantFaq .cst-imp-faq-item[open] {
+        border-color: #1eaaf1;
+        box-shadow: 0 4px 14px rgba(30, 170, 241, 0.12);
+      }
+      #cstImportantFaq .cst-imp-faq-q {
+        list-style: none;
+        cursor: pointer;
+        padding: 16px 20px;
+        font-weight: 600;
+        font-size: 16px;
+        color: #0f2450;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        margin: 0;
+      }
+      #cstImportantFaq .cst-imp-faq-q::-webkit-details-marker {
+        display: none;
+      }
+      #cstImportantFaq .cst-imp-faq-q::after {
+        content: "+";
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 1;
+        color: #1eaaf1;
+        flex-shrink: 0;
+      }
+      #cstImportantFaq .cst-imp-faq-item[open] .cst-imp-faq-q::after {
+        content: "−";
+      }
+      #cstImportantFaq .cst-imp-faq-a {
+        padding: 0 20px 16px;
+        border-top: 1px solid #eef3fa;
+      }
+      #cstImportantFaq .cst-imp-faq-a p {
+        margin: 12px 0 0;
+        font-size: 15px;
+        line-height: 1.7;
+        color: #4a5568;
+      }
+      @media (max-width: 576px) {
+        #cstImportantFaq {
+          padding: 36px 0 44px;
+        }
+        #cstImportantFaq .cst-imp-faq-heading h2 {
+          font-size: 24px;
+        }
+        #cstImportantFaq .cst-imp-faq-q {
+          font-size: 15px;
+          padding: 14px 16px;
+        }
+        #cstImportantFaq .cst-imp-faq-a {
+          padding: 0 16px 14px;
+        }
+      }
+    </style>
+    <section id="cstImportantFaq" aria-label="Frequently Asked Questions">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10 col-md-12">
+            <div class="text-center cst-imp-faq-heading">
+              <h2><span>Frequently Asked</span> Questions</h2>
+              <p>Quick answers about official Bihar school portals, BSEB links, teacher services, and how to use this directory.</p>
+            </div>
+            <div class="cst-imp-faq-list">
+              <details class="cst-imp-faq-item" open>
+                <summary class="cst-imp-faq-q">What is the Computer Science Teacher Important Links page?</summary>
+                <div class="cst-imp-faq-a"><p>The Important Links page on Computer Science Teacher (Digital Teacher Bihar) is a curated directory of frequently used official portals and utility links for Bihar school teachers, principals, and students. Computer Science Teacher is an independent educational resource platform and is not officially affiliated with any government department or board.</p></div>
+              </details>
+              <details class="cst-imp-faq-item">
+                <summary class="cst-imp-faq-q">What types of Bihar school and teacher portals are available on this page?</summary>
+                <div class="cst-imp-faq-a"><p>This page brings together direct links to Bihar Education Department and school administration portals, BSEB Matric and Intermediate examination and registration portals, teacher service portals, student scholarship and admission portals, ICT Lab tracking, and helpful tools like the Bihar Teacher Assets & Liabilities Online Form and Salary Calculator.</p></div>
+              </details>
+              <details class="cst-imp-faq-item">
+                <summary class="cst-imp-faq-q">Where can Bihar government teachers access e-Shikshakosh, Bihar FRS, UDISE+, HRMS, and NPS portals?</summary>
+                <div class="cst-imp-faq-a"><p>Bihar government teachers and school heads can open direct links to e-Shikshakosh, Bihar FRS Attendance Portal, UDISE+, HRMS Bihar, National Pension Portal (NPS), PRASHAST Teacher Registration, iGOT Karmayogi AI Course for Teachers, Tracker (ICT Lab), SHVR School Self Rating, Secondary and Senior Secondary Teacher Directories, and Constituency Portals right on this page.</p></div>
+              </details>
+              <details class="cst-imp-faq-item">
+                <summary class="cst-imp-faq-q">Are BSEB Matric and Intermediate registration, admit card, and examination portals listed here?</summary>
+                <div class="cst-imp-faq-a"><p>Yes. This page lists direct official links for BSEB Matric and Intermediate Registration portals, Application Form portals, Dummy Registration Card and Dummy Admit Card download and correction, Matric and Inter Theory and Practical Admit Cards, Compartmental Form portals, and Copy Evaluation Appointment Letters.</p></div>
+              </details>
+              <details class="cst-imp-faq-item">
+                <summary class="cst-imp-faq-q">Which student scholarship, admission, and learning portals can be accessed from this page?</summary>
+                <div class="cst-imp-faq-a"><p>Students and schools can access direct links to OFSS BSEB 11th Admission Portal, Post Matric Scholarship (PMS) Bihar Portal, Inspire Award Student Registration, Pariksha Par Charcha, Eco Club Portal, Vidyanjali, E-LOTS, Vidyabodh, Mashaal Sports Portal, Nasha Mukt Vidyalay, and Bihar Live Classes.</p></div>
+              </details>
+              <details class="cst-imp-faq-item">
+                <summary class="cst-imp-faq-q">How can I quickly find and open a specific portal or check active dates?</summary>
+                <div class="cst-imp-faq-a"><p>Use the search bar at the top of the Important Links page to filter cards by typing keywords such as FRS, UDISE, OFSS, e-Shikshakosh, HRMS, Admit Card, or Registration, then click any portal title to open it in a new tab. Time-bound portals also display automatic Active, Upcoming, or Expired status badges with start and end dates.</p></div>
+              </details>
+              <details class="cst-imp-faq-item">
+                <summary class="cst-imp-faq-q">Are the listed links free to access, and how can I report a broken or outdated link?</summary>
+                <div class="cst-imp-faq-a"><p>Yes, all links listed on the Important Links page are completely free to access. Since official government and board portals occasionally update their web addresses, you can report any broken or outdated link through our Contact page or by emailing info@computerscienceteacher.in.</p></div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <footer class="ftco-footer ftco-bg-dark ftco-section">
       <div class="container">
         <div class="row mb-5">
