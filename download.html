@@ -75,6 +75,52 @@
           "item": "https://computerscienceteacher.in/download.html"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://computerscienceteacher.in/download.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What types of files and educational resources are available on the Download page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This Download page provides free educational resources for Bihar teachers, schools, and students, including Bihar Board Matric and Intermediate Excel Sheets, BSEB Computer Science Practical Copy and syllabus PDFs, Bihar Teacher Forms, Result Sheets, attendance sheets, school routines, Hindi Fonts, and direct links for Admit Cards, Model Question Papers, and Results."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can teachers download Bihar Board Matric and Intermediate Excel sheets and result sheets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Teachers can download Bihar Board Matric Excel Sheets and Bihar Board Inter Excel Sheets directly from this page, including Matric and Inter Sent-up and Non Sent-up Excel Sheets, Class 9th and 12th Quarterly Exam Result Sheets, Class 11th Half Yearly and Annual Exam Result Sheets, Attendance Sheets, BSEB Invigilator Report sheets, and Class 09–10 and 11–12 routine Excel sheets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are BSEB Computer Science Practical Copy, syllabus, and admit card resources available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Students and teachers can directly download the Class 11th and Class 12th BSEB Computer Science Practical Copy PDFs along with the Class 12th Computer Science Practical Syllabus PDF. Direct links to official portals for Matric and Inter Admit Cards, Inter Practical Admit Card, Model Question Papers, and BSEB Results are also listed here."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Bihar teachers download teacher forms and school documents in Excel, Word, and PDF formats?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Available files on this page are provided in Excel (.xlsx), Word (.docx), PDF (.pdf), and ZIP (.zip) formats depending on the document. Bihar Teacher Forms and School Documents include Assets Declaration Forms (Word and Excel), TDS Forms (Excel and Word), Annual Increment Excel Sheet, Absentee Excel Sheet for BPSC/HM-HT/Exclusive/Niyojit teachers, Padsthapna Vivarni Excel Sheet, and Hindi Fonts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I find a specific document or report a broken download link?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the search bar at the top of the Download page to filter files instantly by typing keywords like Matric, Inter, Practical, TDS, Assets, Routine, or Absentee. All listed resources are free to download. If any file link is broken or unavailable, please report it through our Contact page or email info@computerscienceteacher.in."
+          }
+        }
+      ]
     }
   ]
 }
@@ -937,6 +983,136 @@ card.style.display = text.includes(filter) ? "" : "none";
 </script> 
 		
 		
+
+    <!-- ==================== DOWNLOAD PAGE FAQ SECTION ==================== -->
+    <style>
+      #cstDownloadFaq {
+        padding: 48px 0 60px;
+        background: #f8fafc;
+        border-top: 1px solid #e6ecf5;
+      }
+      #cstDownloadFaq .cst-dl-faq-heading {
+        margin-bottom: 28px;
+      }
+      #cstDownloadFaq .cst-dl-faq-heading h2 {
+        font-size: 30px;
+        font-weight: 700;
+        color: #1a202c;
+        margin-bottom: 8px;
+      }
+      #cstDownloadFaq .cst-dl-faq-heading h2 span {
+        color: #1eaaf1;
+      }
+      #cstDownloadFaq .cst-dl-faq-heading p {
+        color: #555;
+        font-size: 15px;
+        margin-bottom: 0;
+      }
+      #cstDownloadFaq .cst-dl-faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      #cstDownloadFaq .cst-dl-faq-item {
+        background: #ffffff;
+        border: 1px solid #dce6f5;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(15, 36, 80, 0.04);
+        overflow: hidden;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      }
+      #cstDownloadFaq .cst-dl-faq-item[open] {
+        border-color: #1eaaf1;
+        box-shadow: 0 4px 14px rgba(30, 170, 241, 0.12);
+      }
+      #cstDownloadFaq .cst-dl-faq-q {
+        list-style: none;
+        cursor: pointer;
+        padding: 16px 20px;
+        font-weight: 600;
+        font-size: 16px;
+        color: #0f2450;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        margin: 0;
+      }
+      #cstDownloadFaq .cst-dl-faq-q::-webkit-details-marker {
+        display: none;
+      }
+      #cstDownloadFaq .cst-dl-faq-q::after {
+        content: "+";
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 1;
+        color: #1eaaf1;
+        flex-shrink: 0;
+      }
+      #cstDownloadFaq .cst-dl-faq-item[open] .cst-dl-faq-q::after {
+        content: "−";
+      }
+      #cstDownloadFaq .cst-dl-faq-a {
+        padding: 0 20px 16px;
+        border-top: 1px solid #eef3fa;
+      }
+      #cstDownloadFaq .cst-dl-faq-a p {
+        margin: 12px 0 0;
+        font-size: 15px;
+        line-height: 1.7;
+        color: #4a5568;
+      }
+      @media (max-width: 576px) {
+        #cstDownloadFaq {
+          padding: 36px 0 44px;
+        }
+        #cstDownloadFaq .cst-dl-faq-heading h2 {
+          font-size: 24px;
+        }
+        #cstDownloadFaq .cst-dl-faq-q {
+          font-size: 15px;
+          padding: 14px 16px;
+        }
+        #cstDownloadFaq .cst-dl-faq-a {
+          padding: 0 16px 14px;
+        }
+      }
+    </style>
+    <section id="cstDownloadFaq" aria-label="Frequently Asked Questions">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10 col-md-12">
+            <div class="text-center cst-dl-faq-heading">
+              <h2><span>Frequently Asked</span> Questions</h2>
+              <p>Quick answers about Bihar Board Excel Sheets, BSEB Practical Copies, Teacher Forms, and School Documents available on this page.</p>
+            </div>
+            <div class="cst-dl-faq-list">
+              <details class="cst-dl-faq-item" open>
+                <summary class="cst-dl-faq-q">What types of files and educational resources are available on the Download page?</summary>
+                <div class="cst-dl-faq-a"><p>This Download page provides free educational resources for Bihar teachers, schools, and students, including Bihar Board Matric and Intermediate Excel Sheets, BSEB Computer Science Practical Copy and syllabus PDFs, Bihar Teacher Forms, Result Sheets, attendance sheets, school routines, Hindi Fonts, and direct links for Admit Cards, Model Question Papers, and Results.</p></div>
+              </details>
+              <details class="cst-dl-faq-item">
+                <summary class="cst-dl-faq-q">Where can teachers download Bihar Board Matric and Intermediate Excel sheets and result sheets?</summary>
+                <div class="cst-dl-faq-a"><p>Teachers can download Bihar Board Matric Excel Sheets and Bihar Board Inter Excel Sheets directly from this page, including Matric and Inter Sent-up and Non Sent-up Excel Sheets, Class 9th and 12th Quarterly Exam Result Sheets, Class 11th Half Yearly and Annual Exam Result Sheets, Attendance Sheets, BSEB Invigilator Report sheets, and Class 09–10 and 11–12 routine Excel sheets.</p></div>
+              </details>
+              <details class="cst-dl-faq-item">
+                <summary class="cst-dl-faq-q">Are BSEB Computer Science Practical Copy, syllabus, and admit card resources available?</summary>
+                <div class="cst-dl-faq-a"><p>Yes. Students and teachers can directly download the Class 11th and Class 12th BSEB Computer Science Practical Copy PDFs along with the Class 12th Computer Science Practical Syllabus PDF. Direct links to official portals for Matric and Inter Admit Cards, Inter Practical Admit Card, Model Question Papers, and BSEB Results are also listed here.</p></div>
+              </details>
+              <details class="cst-dl-faq-item">
+                <summary class="cst-dl-faq-q">Can Bihar teachers download teacher forms and school documents in Excel, Word, and PDF formats?</summary>
+                <div class="cst-dl-faq-a"><p>Yes. Available files on this page are provided in Excel (.xlsx), Word (.docx), PDF (.pdf), and ZIP (.zip) formats depending on the document. Bihar Teacher Forms and School Documents include Assets Declaration Forms (Word and Excel), TDS Forms (Excel and Word), Annual Increment Excel Sheet, Absentee Excel Sheet for BPSC/HM-HT/Exclusive/Niyojit teachers, Padsthapna Vivarni Excel Sheet, and Hindi Fonts.</p></div>
+              </details>
+              <details class="cst-dl-faq-item">
+                <summary class="cst-dl-faq-q">How can I find a specific document or report a broken download link?</summary>
+                <div class="cst-dl-faq-a"><p>Use the search bar at the top of the Download page to filter files instantly by typing keywords like Matric, Inter, Practical, TDS, Assets, Routine, or Absentee. All listed resources are free to download. If any file link is broken or unavailable, please report it through our Contact page or email info@computerscienceteacher.in.</p></div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <footer class="ftco-footer ftco-bg-dark ftco-section">
       <div class="container">
         <div class="row mb-5">
