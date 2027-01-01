@@ -74,6 +74,84 @@
           "item": "https://computerscienceteacher.in/digital-tools.html"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://computerscienceteacher.in/digital-tools.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the Computer Science Teacher Digital Tools platform?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Digital Tools page on Computer Science Teacher (Digital Teacher Bihar) brings together practical browser-based online tools for Bihar teachers, headmasters/head teachers (HM/HT), students, and schools in one place. Computer Science Teacher is an independent educational resource platform and is not officially affiliated with any government department or board."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which online tools are available for Bihar teachers, HM/HT, and schools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The page currently offers 11 Bihar Teacher Digital Tools and school management utilities across five categories: Assets & Liabilities Online Form, Bihar Teacher & HM/HT Application Maker, Teacher, HM/HT & Clerk Absentee Bill Generator, MDM Calculator (PM POSHAN), Student Bonafide Certificate Pro, Student ID Card Pro, Student Certificate Pro, Student Marksheet Pro, Bihar Teacher Salary Calculator, Image Resizer, and Computer Test."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can teachers prepare leave applications and official declaration forms online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Teachers and HM/HT can use the Bihar Teacher & HM/HT Application Maker to prepare CL, SL, EL, Medical, and other official applications online, and use the Assets & Liabilities Online Form to prepare and fill the Bihar teacher assets and liabilities declaration form."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can schools generate student ID cards, bonafide certificates, certificates, and marksheets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Under Student Tools, schools can use Student ID Card Pro for print-ready student identity cards, Student Bonafide Certificate Pro for customized bonafide certificates, Student Certificate Pro for achievement and event certificates, and Student Marksheet Pro for formatted school examination marksheets and result cards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a Bihar Teacher Salary Calculator available here?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Bihar Teacher Salary Calculator under the Salary & Financial category helps calculate Bihar government teacher salary with DA, HRA, and pay matrix details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can teachers and school heads prepare monthly absentee bills online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Teacher, HM/HT & Clerk Absentee Bill Generator allows schools to generate accurate monthly absentee bills for teachers, headmasters, head teachers, and clerks quickly and easily."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is an MDM (PM POSHAN) Calculator available for Bihar schools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The MDM Calculator (PM POSHAN) under Teacher Tools helps calculate PM POSHAN food requirements and daily Mid-Day Meal (MDM) consumption quickly and accurately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can users resize student and teacher photographs and signatures or practice computer tests?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can use the Image Resizer tool under Image Tools to resize and optimize student or teacher photos and signatures for online forms, and use the Computer Test tool under Computer Science & Education to practice computer science questions and test digital literacy skills online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these digital tools free to use and accessible on mobile phones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All online tools listed on the Computer Science Teacher Digital Tools page are free to access directly in your web browser on mobile phones, tablets, and desktop computers. You can also use the search bar and category filter buttons at the top of the page to find any tool quickly."
+          }
+        }
+      ]
     }
   ]
 }
@@ -287,7 +365,11 @@
 				<div class="row justify-content-center mb-4 pb-2">
           <div class="col-md-8 text-center heading-section ftco-animate">
             <h1 class="mb-3"><span>Digital</span> Tools</h1>
-            <p>All useful online tools for Bihar teachers, HM/HT, students, and schools in one place.</p>
+            <p>Explore free online digital tools for Bihar teachers, schools, and students.
+
+Create ID Cards, Certificates, Marksheets, Salary Calculations, Official Forms and more with ease.
+
+Simplify your daily school and teaching tasks.</p>
           </div>
 				</div>
 
@@ -497,6 +579,152 @@
 
 			</div>
 		</section>
+
+
+    <!-- ==================== DIGITAL TOOLS FAQ SECTION ==================== -->
+    <style>
+      #cstToolsFaq {
+        padding: 48px 0 60px;
+        background: #f8fafc;
+        border-top: 1px solid #e6ecf5;
+      }
+      #cstToolsFaq .cst-tools-faq-heading {
+        margin-bottom: 28px;
+      }
+      #cstToolsFaq .cst-tools-faq-heading h2 {
+        font-size: 30px;
+        font-weight: 700;
+        color: #1a202c;
+        margin-bottom: 8px;
+      }
+      #cstToolsFaq .cst-tools-faq-heading h2 span {
+        color: #1eaaf1;
+      }
+      #cstToolsFaq .cst-tools-faq-heading p {
+        color: #555;
+        font-size: 15px;
+        margin-bottom: 0;
+      }
+      #cstToolsFaq .cst-tools-faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      #cstToolsFaq .cst-tools-faq-item {
+        background: #ffffff;
+        border: 1px solid #dce6f5;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(15, 36, 80, 0.04);
+        overflow: hidden;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      }
+      #cstToolsFaq .cst-tools-faq-item[open] {
+        border-color: #1eaaf1;
+        box-shadow: 0 4px 14px rgba(30, 170, 241, 0.12);
+      }
+      #cstToolsFaq .cst-tools-faq-q {
+        list-style: none;
+        cursor: pointer;
+        padding: 16px 20px;
+        font-weight: 600;
+        font-size: 16px;
+        color: #0f2450;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        margin: 0;
+      }
+      #cstToolsFaq .cst-tools-faq-q::-webkit-details-marker {
+        display: none;
+      }
+      #cstToolsFaq .cst-tools-faq-q::after {
+        content: "+";
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 1;
+        color: #1eaaf1;
+        flex-shrink: 0;
+      }
+      #cstToolsFaq .cst-tools-faq-item[open] .cst-tools-faq-q::after {
+        content: "−";
+      }
+      #cstToolsFaq .cst-tools-faq-a {
+        padding: 0 20px 16px;
+        border-top: 1px solid #eef3fa;
+      }
+      #cstToolsFaq .cst-tools-faq-a p {
+        margin: 12px 0 0;
+        font-size: 15px;
+        line-height: 1.7;
+        color: #4a5568;
+      }
+      @media (max-width: 576px) {
+        #cstToolsFaq {
+          padding: 36px 0 44px;
+        }
+        #cstToolsFaq .cst-tools-faq-heading h2 {
+          font-size: 24px;
+        }
+        #cstToolsFaq .cst-tools-faq-q {
+          font-size: 15px;
+          padding: 14px 16px;
+        }
+        #cstToolsFaq .cst-tools-faq-a {
+          padding: 0 16px 14px;
+        }
+      }
+    </style>
+    <section id="cstToolsFaq" aria-label="Frequently Asked Questions">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10 col-md-12">
+            <div class="text-center cst-tools-faq-heading">
+              <h2><span>Frequently Asked</span> Questions</h2>
+              <p>Quick answers about Bihar Teacher Digital Tools, Student Tools, Salary &amp; Financial calculators, and online school utilities.</p>
+            </div>
+            <div class="cst-tools-faq-list">
+              <details class="cst-tools-faq-item" open>
+                <summary class="cst-tools-faq-q">What is the Computer Science Teacher Digital Tools platform?</summary>
+                <div class="cst-tools-faq-a"><p>The Digital Tools page on Computer Science Teacher (Digital Teacher Bihar) brings together practical browser-based online tools for Bihar teachers, headmasters/head teachers (HM/HT), students, and schools in one place. Computer Science Teacher is an independent educational resource platform and is not officially affiliated with any government department or board.</p></div>
+              </details>
+              <details class="cst-tools-faq-item">
+                <summary class="cst-tools-faq-q">Which online tools are available for Bihar teachers, HM/HT, and schools?</summary>
+                <div class="cst-tools-faq-a"><p>The page currently offers 11 Bihar Teacher Digital Tools and school management utilities across five categories: Assets & Liabilities Online Form, Bihar Teacher & HM/HT Application Maker, Teacher, HM/HT & Clerk Absentee Bill Generator, MDM Calculator (PM POSHAN), Student Bonafide Certificate Pro, Student ID Card Pro, Student Certificate Pro, Student Marksheet Pro, Bihar Teacher Salary Calculator, Image Resizer, and Computer Test.</p></div>
+              </details>
+              <details class="cst-tools-faq-item">
+                <summary class="cst-tools-faq-q">Can teachers prepare leave applications and official declaration forms online?</summary>
+                <div class="cst-tools-faq-a"><p>Yes. Teachers and HM/HT can use the Bihar Teacher & HM/HT Application Maker to prepare CL, SL, EL, Medical, and other official applications online, and use the Assets & Liabilities Online Form to prepare and fill the Bihar teacher assets and liabilities declaration form.</p></div>
+              </details>
+              <details class="cst-tools-faq-item">
+                <summary class="cst-tools-faq-q">Can schools generate student ID cards, bonafide certificates, certificates, and marksheets?</summary>
+                <div class="cst-tools-faq-a"><p>Yes. Under Student Tools, schools can use Student ID Card Pro for print-ready student identity cards, Student Bonafide Certificate Pro for customized bonafide certificates, Student Certificate Pro for achievement and event certificates, and Student Marksheet Pro for formatted school examination marksheets and result cards.</p></div>
+              </details>
+              <details class="cst-tools-faq-item">
+                <summary class="cst-tools-faq-q">Is there a Bihar Teacher Salary Calculator available here?</summary>
+                <div class="cst-tools-faq-a"><p>Yes. The Bihar Teacher Salary Calculator under the Salary & Financial category helps calculate Bihar government teacher salary with DA, HRA, and pay matrix details.</p></div>
+              </details>
+              <details class="cst-tools-faq-item">
+                <summary class="cst-tools-faq-q">Can teachers and school heads prepare monthly absentee bills online?</summary>
+                <div class="cst-tools-faq-a"><p>Yes. The Teacher, HM/HT & Clerk Absentee Bill Generator allows schools to generate accurate monthly absentee bills for teachers, headmasters, head teachers, and clerks quickly and easily.</p></div>
+              </details>
+              <details class="cst-tools-faq-item">
+                <summary class="cst-tools-faq-q">Is an MDM (PM POSHAN) Calculator available for Bihar schools?</summary>
+                <div class="cst-tools-faq-a"><p>Yes. The MDM Calculator (PM POSHAN) under Teacher Tools helps calculate PM POSHAN food requirements and daily Mid-Day Meal (MDM) consumption quickly and accurately.</p></div>
+              </details>
+              <details class="cst-tools-faq-item">
+                <summary class="cst-tools-faq-q">Can users resize student and teacher photographs and signatures or practice computer tests?</summary>
+                <div class="cst-tools-faq-a"><p>Yes. You can use the Image Resizer tool under Image Tools to resize and optimize student or teacher photos and signatures for online forms, and use the Computer Test tool under Computer Science & Education to practice computer science questions and test digital literacy skills online.</p></div>
+              </details>
+              <details class="cst-tools-faq-item">
+                <summary class="cst-tools-faq-q">Are these digital tools free to use and accessible on mobile phones?</summary>
+                <div class="cst-tools-faq-a"><p>Yes. All online tools listed on the Computer Science Teacher Digital Tools page are free to access directly in your web browser on mobile phones, tablets, and desktop computers. You can also use the search bar and category filter buttons at the top of the page to find any tool quickly.</p></div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <footer class="ftco-footer ftco-bg-dark ftco-section">
       <div class="container">
